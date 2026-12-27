@@ -7,7 +7,8 @@
   "sector": "Public Enterprise & Municipal Markets",
   "category": "Corporate Communication",
   "year": "WTK Archive",
-  "style": "pure_visual_full_bleed",
+  "style": "single_subject_pure_full_bleed",
+  "ai_metadata_stripped": true,
   "format": "carousel",
   "dimensions": "1080x1350",
   "slide_count": 5,
@@ -46,5 +47,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-27T05:59:25.222881+00:00"
+  "generated_at": "2026-12-27T06:39:35.827694+00:00"
 }

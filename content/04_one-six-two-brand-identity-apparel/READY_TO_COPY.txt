@@ -5,7 +5,7 @@ WEBSITE WTK 1 PORTFOLIO SOCIAL PACK (PURE VISUAL) — PROYEK #04 / 28
 Judul Proyek : ONE SIX TWO — Streetwear Brand Identity & Social Campaign
 Klien        : ONE SIX TWO
 Kategori     : Digital Campaign (2023)
-Format IG    : CAROUSEL (5 slide · 1080x1350 sRGB JPEG · Pure Visual Full-Bleed)
+Format IG    : CAROUSEL (8 slide · 1080x1350 sRGB JPEG · Pure Visual Full-Bleed)
 Website WTK  : https://website-wtk.vercel.app/work/one-six-two-brand-identity-apparel
 Status       : review (AUTO_PUBLISH=false · Manual Posting)
 
@@ -15,6 +15,9 @@ Slide 02: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/
 Slide 03: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_03.jpg
 Slide 04: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_04.jpg
 Slide 05: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_05.jpg
+Slide 06: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_06.jpg
+Slide 07: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_07.jpg
+Slide 08: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_08.jpg
 
 --------------------------------------------------------------------
 CAPTION INDONESIA (SIAP COPY-PASTE — SEMUA TEKS DI CAPTION)

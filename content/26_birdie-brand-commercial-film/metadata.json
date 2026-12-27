@@ -7,7 +7,8 @@
   "sector": "Golf Apparel & Lifestyle",
   "category": "Videography",
   "year": "2024",
-  "style": "pure_visual_full_bleed",
+  "style": "single_subject_pure_full_bleed",
+  "ai_metadata_stripped": true,
   "format": "feed_square",
   "dimensions": "1080x1080",
   "slide_count": 1,
@@ -38,5 +39,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-27T06:00:21.557069+00:00"
+  "generated_at": "2026-12-27T06:39:50.511352+00:00"
 }

@@ -7,7 +7,8 @@
   "sector": "Industrial Automation & Technology",
   "category": "Corporate Communication",
   "year": "2023",
-  "style": "pure_visual_full_bleed",
+  "style": "single_subject_pure_full_bleed",
+  "ai_metadata_stripped": true,
   "format": "carousel",
   "dimensions": "1080x1350",
   "slide_count": 2,
@@ -39,5 +40,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-27T05:59:25.600559+00:00"
+  "generated_at": "2026-12-27T06:39:36.225759+00:00"
 }

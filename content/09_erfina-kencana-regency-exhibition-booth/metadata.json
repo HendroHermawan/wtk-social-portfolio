@@ -7,7 +7,8 @@
   "sector": "Property & Real Estate",
   "category": "Branding & Identity",
   "year": "2023",
-  "style": "pure_visual_full_bleed",
+  "style": "single_subject_pure_full_bleed",
+  "ai_metadata_stripped": true,
   "format": "feed_square",
   "dimensions": "1080x1080",
   "slide_count": 1,
@@ -37,5 +38,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-27T05:59:24.610192+00:00"
+  "generated_at": "2026-12-27T06:39:35.132778+00:00"
 }

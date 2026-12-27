@@ -7,24 +7,31 @@
   "sector": "Financial Services & Corporate Event",
   "category": "Branding & Identity",
   "year": "2022",
-  "style": "pure_visual_full_bleed",
+  "style": "single_subject_pure_full_bleed",
+  "ai_metadata_stripped": true,
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 5,
+  "slide_count": 8,
   "source_image_count": 4,
   "files": [
     "wtk_01_bni-loyalty-golf-tournament_slide_01.jpg",
     "wtk_01_bni-loyalty-golf-tournament_slide_02.jpg",
     "wtk_01_bni-loyalty-golf-tournament_slide_03.jpg",
     "wtk_01_bni-loyalty-golf-tournament_slide_04.jpg",
-    "wtk_01_bni-loyalty-golf-tournament_slide_05.jpg"
+    "wtk_01_bni-loyalty-golf-tournament_slide_05.jpg",
+    "wtk_01_bni-loyalty-golf-tournament_slide_06.jpg",
+    "wtk_01_bni-loyalty-golf-tournament_slide_07.jpg",
+    "wtk_01_bni-loyalty-golf-tournament_slide_08.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/01_bni-loyalty-golf-tournament/wtk_01_bni-loyalty-golf-tournament_slide_01.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/01_bni-loyalty-golf-tournament/wtk_01_bni-loyalty-golf-tournament_slide_02.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/01_bni-loyalty-golf-tournament/wtk_01_bni-loyalty-golf-tournament_slide_03.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/01_bni-loyalty-golf-tournament/wtk_01_bni-loyalty-golf-tournament_slide_04.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/01_bni-loyalty-golf-tournament/wtk_01_bni-loyalty-golf-tournament_slide_05.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/01_bni-loyalty-golf-tournament/wtk_01_bni-loyalty-golf-tournament_slide_05.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/01_bni-loyalty-golf-tournament/wtk_01_bni-loyalty-golf-tournament_slide_06.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/01_bni-loyalty-golf-tournament/wtk_01_bni-loyalty-golf-tournament_slide_07.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/01_bni-loyalty-golf-tournament/wtk_01_bni-loyalty-golf-tournament_slide_08.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/bni-loyalty-golf-tournament",
   "deliverables": [
@@ -47,5 +54,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-27T05:58:35.342627+00:00"
+  "generated_at": "2026-12-27T06:39:28.294359+00:00"
 }

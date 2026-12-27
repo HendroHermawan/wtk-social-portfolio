@@ -5,7 +5,7 @@ WEBSITE WTK 1 PORTFOLIO SOCIAL PACK (PURE VISUAL) — PROYEK #19 / 28
 Judul Proyek : PT Sumbawa Timur Mining (STM) — Integrated Brand Identity System
 Klien        : PT Sumbawa Timur Mining (STM)
 Kategori     : Branding & Identity (2026)
-Format IG    : CAROUSEL (8 slide · 1080x1350 sRGB JPEG · Pure Visual Full-Bleed)
+Format IG    : CAROUSEL (10 slide · 1080x1350 sRGB JPEG · Pure Visual Full-Bleed)
 Website WTK  : https://website-wtk.vercel.app/work/pt-sumbawa-timur-mining-corporate-identity
 Status       : review (AUTO_PUBLISH=false · Manual Posting)
 
@@ -18,6 +18,8 @@ Slide 05: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/
 Slide 06: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_06.jpg
 Slide 07: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_07.jpg
 Slide 08: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_08.jpg
+Slide 09: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_09.jpg
+Slide 10: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_10.jpg
 
 --------------------------------------------------------------------
 CAPTION INDONESIA (SIAP COPY-PASTE — SEMUA TEKS DI CAPTION)

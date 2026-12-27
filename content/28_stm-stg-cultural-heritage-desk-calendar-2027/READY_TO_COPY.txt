@@ -5,7 +5,7 @@ WEBSITE WTK 1 PORTFOLIO SOCIAL PACK (PURE VISUAL) — PROYEK #28 / 28
 Judul Proyek : PT Sumbawa Timur Mining & Geothermal — 2027 Cultural Heritage Desk Calendar
 Klien        : PT Sumbawa Timur Mining & PT Sumbawa Timur Geothermal
 Kategori     : Editorial & Publication (2026)
-Format IG    : CAROUSEL (6 slide · 1080x1350 sRGB JPEG · Pure Visual Full-Bleed)
+Format IG    : CAROUSEL (10 slide · 1080x1350 sRGB JPEG · Pure Visual Full-Bleed)
 Website WTK  : https://website-wtk.vercel.app/work/stm-stg-cultural-heritage-desk-calendar-2027
 Status       : review (AUTO_PUBLISH=false · Manual Posting)
 
@@ -16,6 +16,10 @@ Slide 03: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/
 Slide 04: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_04.jpg
 Slide 05: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg
 Slide 06: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_06.jpg
+Slide 07: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_07.jpg
+Slide 08: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_08.jpg
+Slide 09: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_09.jpg
+Slide 10: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_10.jpg
 
 --------------------------------------------------------------------
 CAPTION INDONESIA (SIAP COPY-PASTE — SEMUA TEKS DI CAPTION)

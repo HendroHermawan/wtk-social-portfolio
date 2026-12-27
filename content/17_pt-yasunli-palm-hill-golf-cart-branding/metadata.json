@@ -7,18 +7,21 @@
   "sector": "Industrial Manufacturing & Out-of-Home Branding",
   "category": "Digital Campaign",
   "year": "2017",
-  "style": "pure_visual_full_bleed",
+  "style": "single_subject_pure_full_bleed",
+  "ai_metadata_stripped": true,
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 2,
+  "slide_count": 3,
   "source_image_count": 2,
   "files": [
     "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_01.jpg",
-    "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_02.jpg"
+    "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_02.jpg",
+    "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_03.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_01.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_02.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_02.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_03.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/pt-yasunli-palm-hill-golf-cart-branding",
   "deliverables": [
@@ -39,5 +42,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-27T05:59:44.217209+00:00"
+  "generated_at": "2026-12-27T06:39:42.305110+00:00"
 }

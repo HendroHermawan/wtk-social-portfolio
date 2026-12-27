@@ -7,18 +7,29 @@
   "sector": "Hospitality & Architectural Signage",
   "category": "Branding & Identity",
   "year": "2023",
-  "style": "pure_visual_full_bleed",
+  "style": "single_subject_pure_full_bleed",
+  "ai_metadata_stripped": true,
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 2,
+  "slide_count": 7,
   "source_image_count": 2,
   "files": [
     "wtk_15_hospitality-wood-brass-sign-system_slide_01.jpg",
-    "wtk_15_hospitality-wood-brass-sign-system_slide_02.jpg"
+    "wtk_15_hospitality-wood-brass-sign-system_slide_02.jpg",
+    "wtk_15_hospitality-wood-brass-sign-system_slide_03.jpg",
+    "wtk_15_hospitality-wood-brass-sign-system_slide_04.jpg",
+    "wtk_15_hospitality-wood-brass-sign-system_slide_05.jpg",
+    "wtk_15_hospitality-wood-brass-sign-system_slide_06.jpg",
+    "wtk_15_hospitality-wood-brass-sign-system_slide_07.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_01.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_02.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_02.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_03.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_04.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_05.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_06.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_07.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/hospitality-wood-brass-sign-system",
   "deliverables": [
@@ -39,5 +50,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-27T05:59:38.035994+00:00"
+  "generated_at": "2026-12-27T06:39:41.673410+00:00"
 }

@@ -7,10 +7,11 @@
   "sector": "Mining & Mineral Exploration",
   "category": "Branding & Identity",
   "year": "2026",
-  "style": "pure_visual_full_bleed",
+  "style": "single_subject_pure_full_bleed",
+  "ai_metadata_stripped": true,
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 8,
+  "slide_count": 10,
   "source_image_count": 7,
   "files": [
     "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_01.jpg",
@@ -20,7 +21,9 @@
     "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_05.jpg",
     "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_06.jpg",
     "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_07.jpg",
-    "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_08.jpg"
+    "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_08.jpg",
+    "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_09.jpg",
+    "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_10.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_01.jpg",
@@ -30,7 +33,9 @@
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_05.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_06.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_07.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_08.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_08.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_09.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_10.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/pt-sumbawa-timur-mining-corporate-identity",
   "deliverables": [
@@ -54,5 +59,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-27T05:59:59.473854+00:00"
+  "generated_at": "2026-12-27T06:39:45.054644+00:00"
 }

@@ -7,20 +7,35 @@
   "sector": "Food & Beverage",
   "category": "Digital Campaign",
   "year": "2023",
-  "style": "pure_visual_full_bleed",
+  "style": "single_subject_pure_full_bleed",
+  "ai_metadata_stripped": true,
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 3,
+  "slide_count": 10,
   "source_image_count": 3,
   "files": [
     "wtk_14_pisangnoona-fnb-branding-social-content_slide_01.jpg",
     "wtk_14_pisangnoona-fnb-branding-social-content_slide_02.jpg",
-    "wtk_14_pisangnoona-fnb-branding-social-content_slide_03.jpg"
+    "wtk_14_pisangnoona-fnb-branding-social-content_slide_03.jpg",
+    "wtk_14_pisangnoona-fnb-branding-social-content_slide_04.jpg",
+    "wtk_14_pisangnoona-fnb-branding-social-content_slide_05.jpg",
+    "wtk_14_pisangnoona-fnb-branding-social-content_slide_06.jpg",
+    "wtk_14_pisangnoona-fnb-branding-social-content_slide_07.jpg",
+    "wtk_14_pisangnoona-fnb-branding-social-content_slide_08.jpg",
+    "wtk_14_pisangnoona-fnb-branding-social-content_slide_09.jpg",
+    "wtk_14_pisangnoona-fnb-branding-social-content_slide_10.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_01.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_02.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_03.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_03.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_04.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_05.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_06.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_07.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_08.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_09.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_10.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/pisangnoona-fnb-branding-social-content",
   "deliverables": [
@@ -42,5 +57,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-27T05:59:31.492675+00:00"
+  "generated_at": "2026-12-27T06:39:39.076767+00:00"
 }
