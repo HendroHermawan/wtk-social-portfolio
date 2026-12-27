@@ -7,22 +7,20 @@
   "sector": "Food & Beverage",
   "category": "Digital Campaign",
   "year": "2023",
-  "theme": "dark",
+  "style": "pure_visual_full_bleed",
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 4,
+  "slide_count": 3,
   "source_image_count": 3,
   "files": [
     "wtk_14_pisangnoona-fnb-branding-social-content_slide_01.jpg",
     "wtk_14_pisangnoona-fnb-branding-social-content_slide_02.jpg",
-    "wtk_14_pisangnoona-fnb-branding-social-content_slide_03.jpg",
-    "wtk_14_pisangnoona-fnb-branding-social-content_slide_04.jpg"
+    "wtk_14_pisangnoona-fnb-branding-social-content_slide_03.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_01.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_02.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_03.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_04.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_03.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/pisangnoona-fnb-branding-social-content",
   "deliverables": [
@@ -31,8 +29,8 @@
     "Product & Food Photography Cards",
     "Instagram Story & Promo Campaigns"
   ],
-  "caption_id": "[PORTFOLIO WTK #14] Pisangnoona — F&B Brand Visuals, Café Collateral & Social Media\n\nUntuk Pisangnoona Karawang, WTK merancang menu signage akrilik, flyer promosi meja A5, kartu visual foto produk, serta rangkaian konten promo Instagram Story & Feed yang seragam.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Café Acrylic Menu Signage\n• A5 Promotional Flyers\n• Product & Food Photography Cards\n• Instagram Story & Promo Campaigns\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pisangnoona-fnb-branding-social-content\n\nSedang merencanakan proyek digital campaign untuk perusahaan atau brand Anda? Kirim DM \"FNB\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-  "caption_en": "Pisangnoona — F&B Brand Visuals, Café Collateral & Social Media — Vibrant F&B visual branding covering café acrylic menu signage, A5 promotional table flyers, food photography layouts, and Instagram promo campaigns for Pisangnoona. Explore the full case study on our official website: https://website-wtk.vercel.app/work/pisangnoona-fnb-branding-social-content DM \"FNB\" to @warnatimurkreasindo to start a conversation.",
+  "caption_id": "Pisangnoona — F&B Brand Visuals, Café Collateral & Social Media\nKlien: Pisangnoona Karawang · Digital Campaign (2023)\n\nUntuk Pisangnoona Karawang, WTK merancang menu signage akrilik, flyer promosi meja A5, kartu visual foto produk, serta rangkaian konten promo Instagram Story & Feed yang seragam.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Café Acrylic Menu Signage\n• A5 Promotional Flyers\n• Product & Food Photography Cards\n• Instagram Story & Promo Campaigns\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pisangnoona-fnb-branding-social-content\n\nIngin mendiskusikan proyek digital campaign untuk perusahaan atau brand Anda? Kirim DM \"FNB\" ke @warnatimurkreasindo.",
+  "caption_en": "Pisangnoona — F&B Brand Visuals, Café Collateral & Social Media (Pisangnoona Karawang, 2023) — Vibrant F&B visual branding covering café acrylic menu signage, A5 promotional table flyers, food photography layouts, and Instagram promo campaigns for Pisangnoona. Full case study on our website: https://website-wtk.vercel.app/work/pisangnoona-fnb-branding-social-content DM \"FNB\" to @warnatimurkreasindo.",
   "hashtags": [
     "#WarnaTimurKreasindo",
     "#CreativeInnovationSpace",
@@ -44,5 +42,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-26T18:27:58.676600+00:00"
+  "generated_at": "2026-12-27T05:59:31.492675+00:00"
 }

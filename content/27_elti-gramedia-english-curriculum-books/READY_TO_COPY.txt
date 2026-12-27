@@ -1,11 +1,11 @@
 ====================================================================
 PT WARNA TIMUR KREASINDO (@warnatimurkreasindo)
-WEBSITE WTK 1 PORTFOLIO SOCIAL PACK — PROYEK #27 / 28
+WEBSITE WTK 1 PORTFOLIO SOCIAL PACK (PURE VISUAL) — PROYEK #27 / 28
 ====================================================================
 Judul Proyek : ELTI Gramedia — 49-Volume English Curriculum Publishing System
 Klien        : ELTI Gramedia
 Kategori     : Editorial & Publication (2025)
-Format IG    : CAROUSEL (5 slide · 1080x1350 sRGB JPEG)
+Format IG    : CAROUSEL (6 slide · 1080x1350 sRGB JPEG · Pure Visual Full-Bleed)
 Website WTK  : https://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books
 Status       : review (AUTO_PUBLISH=false · Manual Posting)
 
@@ -15,15 +15,17 @@ Slide 02: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/
 Slide 03: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_03.jpg
 Slide 04: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_04.jpg
 Slide 05: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg
+Slide 06: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_06.jpg
 
 --------------------------------------------------------------------
-CAPTION INDONESIA (SIAP COPY-PASTE)
+CAPTION INDONESIA (SIAP COPY-PASTE — SEMUA TEKS DI CAPTION)
 --------------------------------------------------------------------
-[PORTFOLIO WTK #27] ELTI Gramedia — 49-Volume English Curriculum Publishing System
+ELTI Gramedia — 49-Volume English Curriculum Publishing System
+Klien: ELTI Gramedia · Editorial & Publication (2025)
 
-Untuk ELTI Gramedia, PT Warna Timur Kreasindo merancang sistem sampul 49 volume, kode warna & punggung buku 7 jenjang, ilustrasi karakter & landmark kustom, tata letak isi akademik, hingga persiapan pracetak siap naik mesin.
+Untuk ELTI Gramedia, PT Warna Timur Kreasindo merancang arsitektur sampul 49 jilid buku kurikulum bahasa Inggris dari TK hingga TOEFL®, kode warna & punggung buku 7 jenjang, ilustrasi karakter kustom, tata letak isi akademik, hingga persiapan pracetak.
 
-Geser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.
+Geser untuk melihat rangkaian visual pengerjaannya secara utuh.
 
 Ruang lingkup pengerjaan:
 • 49-Volume Cover Architecture
@@ -35,11 +37,11 @@ Ruang lingkup pengerjaan:
 Lihat studi kasus & galeri lengkapnya di website resmi WTK:
 https://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books
 
-Sedang merencanakan proyek editorial & publication untuk perusahaan atau brand Anda? Kirim DM "EDITORIAL" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.
+Ingin mendiskusikan proyek editorial & publication untuk perusahaan atau brand Anda? Kirim DM "EDITORIAL" ke @warnatimurkreasindo.
 
 #WarnaTimurKreasindo #CreativeInnovationSpace #BookDesign #EditorialIllustration #PublishingSystem #ELTIGramedia #PortfolioWTK
 
 --------------------------------------------------------------------
 ENGLISH COPY (OPSIONAL)
 --------------------------------------------------------------------
-ELTI Gramedia — 49-Volume English Curriculum Publishing System — End-to-end cover architecture, bespoke character illustration, color-coded progression system, and academic editorial layout across 49 English learning volumes from Kindergarten to TOEFL® Preparation. Explore the full case study on our official website: https://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books DM "EDITORIAL" to @warnatimurkreasindo to start a conversation.
+ELTI Gramedia — 49-Volume English Curriculum Publishing System (ELTI Gramedia, 2025) — End-to-end cover architecture, bespoke character illustration, color-coded progression system, and academic editorial layout across 49 English learning volumes from Kindergarten to TOEFL® Preparation. Full case study on our website: https://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books DM "EDITORIAL" to @warnatimurkreasindo.

@@ -7,22 +7,24 @@
   "sector": "Streetwear & Youth Lifestyle",
   "category": "Digital Campaign",
   "year": "2023",
-  "theme": "dark",
+  "style": "pure_visual_full_bleed",
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 4,
+  "slide_count": 5,
   "source_image_count": 5,
   "files": [
     "wtk_04_one-six-two-brand-identity-apparel_slide_01.jpg",
     "wtk_04_one-six-two-brand-identity-apparel_slide_02.jpg",
     "wtk_04_one-six-two-brand-identity-apparel_slide_03.jpg",
-    "wtk_04_one-six-two-brand-identity-apparel_slide_04.jpg"
+    "wtk_04_one-six-two-brand-identity-apparel_slide_04.jpg",
+    "wtk_04_one-six-two-brand-identity-apparel_slide_05.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_01.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_02.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_03.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_04.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_04.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_05.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/one-six-two-brand-identity-apparel",
   "deliverables": [
@@ -32,8 +34,8 @@
     "Apparel & Skateboard Graphics",
     "Packaging & Branded Tape"
   ],
-  "caption_id": "[PORTFOLIO WTK #04] ONE SIX TWO — Streetwear Brand Identity & Social Campaign\n\nUntuk ONE SIX TWO, WTK merancang sistem identitas brand yang berani—diterapkan pada signage gedung, emblem emboss, grid kampanye media sosial, grafis apparel, papan skateboard, hingga packaging dan lakban bermerek.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Brand Identity & Emblem\n• Building Signage\n• Social Media Campaign Grid\n• Apparel & Skateboard Graphics\n• Packaging & Branded Tape\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/one-six-two-brand-identity-apparel\n\nSedang merencanakan proyek digital campaign untuk perusahaan atau brand Anda? Kirim DM \"BRAND\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-  "caption_en": "ONE SIX TWO — Streetwear Brand Identity & Social Campaign — Bold streetwear brand identity covering architectural store signage, embossed emblem, social media campaign grid, apparel graphics, skateboard deck, and shipping packaging. Explore the full case study on our official website: https://website-wtk.vercel.app/work/one-six-two-brand-identity-apparel DM \"BRAND\" to @warnatimurkreasindo to start a conversation.",
+  "caption_id": "ONE SIX TWO — Streetwear Brand Identity & Social Campaign\nKlien: ONE SIX TWO · Digital Campaign (2023)\n\nUntuk ONE SIX TWO, WTK merancang sistem identitas streetwear yang berani—diterapkan pada signage gedung, emblem emboss, kampanye media sosial, grafis apparel, papan skateboard, hingga packaging dan lakban bermerek.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Brand Identity & Emblem\n• Building Signage\n• Social Media Campaign Grid\n• Apparel & Skateboard Graphics\n• Packaging & Branded Tape\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/one-six-two-brand-identity-apparel\n\nIngin mendiskusikan proyek digital campaign untuk perusahaan atau brand Anda? Kirim DM \"BRAND\" ke @warnatimurkreasindo.",
+  "caption_en": "ONE SIX TWO — Streetwear Brand Identity & Social Campaign (ONE SIX TWO, 2023) — Bold streetwear brand identity covering architectural store signage, embossed emblem, social media campaign grid, apparel graphics, skateboard deck, and shipping packaging. Full case study on our website: https://website-wtk.vercel.app/work/one-six-two-brand-identity-apparel DM \"BRAND\" to @warnatimurkreasindo.",
   "hashtags": [
     "#WarnaTimurKreasindo",
     "#CreativeInnovationSpace",
@@ -45,5 +47,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-26T18:27:01.748952+00:00"
+  "generated_at": "2026-12-27T05:59:13.930517+00:00"
 }

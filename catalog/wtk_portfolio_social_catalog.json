@@ -1,16 +1,17 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
+  "style": "pure_visual_full_bleed_with_tactile_mockups",
   "source_website_repo": "HendroHermawan/Website-WTK",
   "portfolio_social_repo": "HendroHermawan/wtk-social-portfolio",
   "brand": "PT Warna Timur Kreasindo (@warnatimurkreasindo)",
-  "generated_at": "2026-12-26T18:29:56.763263+00:00",
+  "generated_at": "2026-12-27T06:00:33.631475+00:00",
   "auto_publish": false,
   "total_projects": 28,
-  "total_rendered_images": 94,
+  "total_rendered_images": 108,
   "format_summary": {
-    "carousel_4x5": 19,
-    "feed_portrait_4x5": 7,
-    "feed_cinema_square_1x1": 2
+    "carousel_4x5": 22,
+    "feed_portrait_4x5": 3,
+    "feed_square_1x1": 3
   },
   "projects": [
     {
@@ -22,7 +23,7 @@
       "sector": "Financial Services & Corporate Event",
       "category": "Branding & Identity",
       "year": "2022",
-      "theme": "light",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
       "slide_count": 5,
@@ -49,8 +50,8 @@
         "Embroidered Towels & Umbrellas",
         "VIP Paper Bags & Gloves"
       ],
-      "caption_id": "[PORTFOLIO WTK #01] BNI Asset Management Golf Tournament 2022\n\nPT Warna Timur Kreasindo merancang sistem identitas acara yang utuh untuk BNI Asset Management Golf Tournament 2022 di Sentul Highlands Golf Club—menyatukan curved backdrop, meja registrasi, polo & apparel, hingga merchandise eksklusif peserta.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Event Identity System\n• Curved Backdrop & Pop-Up Counter\n• Golf Polo & Apparel\n• Embroidered Towels & Umbrellas\n• VIP Paper Bags & Gloves\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/bni-loyalty-golf-tournament\n\nSedang merencanakan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "BNI Asset Management Golf Tournament 2022 — Complete event identity, curved exhibition backdrop, registration booth, and tournament merchandise suite for BNI Asset Management Golf Tournament 2022 at Sentul Highlands Golf Club. Explore the full case study on our official website: https://website-wtk.vercel.app/work/bni-loyalty-golf-tournament DM \"EVENT\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "BNI Asset Management Golf Tournament 2022\nKlien: BNI Asset Management · Branding & Identity (2022)\n\nPT Warna Timur Kreasindo merancang sistem identitas acara yang utuh untuk BNI Asset Management Golf Tournament 2022 di Sentul Highlands Golf Club—menyatukan curved backdrop, meja registrasi, polo & apparel, hingga merchandise eksklusif peserta.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Event Identity System\n• Curved Backdrop & Pop-Up Counter\n• Golf Polo & Apparel\n• Embroidered Towels & Umbrellas\n• VIP Paper Bags & Gloves\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/bni-loyalty-golf-tournament\n\nIngin mendiskusikan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo.",
+      "caption_en": "BNI Asset Management Golf Tournament 2022 (BNI Asset Management, 2022) — Complete event identity, curved exhibition backdrop, registration booth, and tournament merchandise suite for BNI Asset Management Golf Tournament 2022 at Sentul Highlands Golf Club. Full case study on our website: https://website-wtk.vercel.app/work/bni-loyalty-golf-tournament DM \"EVENT\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -62,7 +63,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:26:32.208299+00:00"
+      "generated_at": "2026-12-27T05:58:35.342627+00:00"
     },
     {
       "index": 2,
@@ -73,22 +74,26 @@
       "sector": "Lifestyle & Consumer Goods",
       "category": "Photography",
       "year": "2023",
-      "theme": "dark",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 4,
+      "slide_count": 6,
       "source_image_count": 5,
       "files": [
         "wtk_02_birdie-exhibition-booth-commercial-photography_slide_01.jpg",
         "wtk_02_birdie-exhibition-booth-commercial-photography_slide_02.jpg",
         "wtk_02_birdie-exhibition-booth-commercial-photography_slide_03.jpg",
-        "wtk_02_birdie-exhibition-booth-commercial-photography_slide_04.jpg"
+        "wtk_02_birdie-exhibition-booth-commercial-photography_slide_04.jpg",
+        "wtk_02_birdie-exhibition-booth-commercial-photography_slide_05.jpg",
+        "wtk_02_birdie-exhibition-booth-commercial-photography_slide_06.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/02_birdie-exhibition-booth-commercial-photography/wtk_02_birdie-exhibition-booth-commercial-photography_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/02_birdie-exhibition-booth-commercial-photography/wtk_02_birdie-exhibition-booth-commercial-photography_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/02_birdie-exhibition-booth-commercial-photography/wtk_02_birdie-exhibition-booth-commercial-photography_slide_03.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/02_birdie-exhibition-booth-commercial-photography/wtk_02_birdie-exhibition-booth-commercial-photography_slide_04.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/02_birdie-exhibition-booth-commercial-photography/wtk_02_birdie-exhibition-booth-commercial-photography_slide_04.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/02_birdie-exhibition-booth-commercial-photography/wtk_02_birdie-exhibition-booth-commercial-photography_slide_05.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/02_birdie-exhibition-booth-commercial-photography/wtk_02_birdie-exhibition-booth-commercial-photography_slide_06.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/birdie-exhibition-booth-commercial-photography",
       "deliverables": [
@@ -97,8 +102,8 @@
         "Commercial Lifestyle Photography",
         "Editorial Lookbook Plates"
       ],
-      "caption_id": "[PORTFOLIO WTK #02] Birdie — Exhibition Booth & Commercial Product Lookbook\n\nUntuk koleksi urban backpack Birdie, WTK menghadirkan booth pameran 3×3m, pop-up activation counter, serta seri fotografi lifestyle komersial 16:9 yang siap digunakan untuk lookbook, pameran, dan kampanye digital.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• 3x3 Exhibition Booth\n• Pop-Up Activation Counter\n• Commercial Lifestyle Photography\n• Editorial Lookbook Plates\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/birdie-exhibition-booth-commercial-photography\nTonton film lengkapnya di YouTube: https://www.youtube.com/watch?v=Q0Qm3BGFda0\n\nSedang merencanakan proyek photography untuk perusahaan atau brand Anda? Kirim DM \"BOOTH\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "Birdie — Exhibition Booth & Commercial Product Lookbook — Real-world exhibition booth, pop-up activation counter, and 16:9 editorial lifestyle product photography for Birdie's urban backpack collection. Explore the full case study on our official website: https://website-wtk.vercel.app/work/birdie-exhibition-booth-commercial-photography\nWatch the full film: https://www.youtube.com/watch?v=Q0Qm3BGFda0 DM \"BOOTH\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "Birdie — Exhibition Booth & Commercial Product Lookbook\nKlien: Birdie · Photography (2023)\n\nUntuk koleksi urban backpack Birdie, PT Warna Timur Kreasindo menghadirkan booth pameran 3×3m, pop-up activation counter, serta seri fotografi lifestyle komersial yang digunakan untuk lookbook, pameran, dan kampanye digital.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• 3x3 Exhibition Booth\n• Pop-Up Activation Counter\n• Commercial Lifestyle Photography\n• Editorial Lookbook Plates\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/birdie-exhibition-booth-commercial-photography\nTonton film lengkapnya: https://www.youtube.com/watch?v=Q0Qm3BGFda0\n\nIngin mendiskusikan proyek photography untuk perusahaan atau brand Anda? Kirim DM \"BOOTH\" ke @warnatimurkreasindo.",
+      "caption_en": "Birdie — Exhibition Booth & Commercial Product Lookbook (Birdie, 2023) — Real-world exhibition booth, pop-up activation counter, and 16:9 editorial lifestyle product photography for Birdie's urban backpack collection. Full case study on our website: https://website-wtk.vercel.app/work/birdie-exhibition-booth-commercial-photography\nWatch the full film: https://www.youtube.com/watch?v=Q0Qm3BGFda0 DM \"BOOTH\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -110,7 +115,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:26:42.697339+00:00"
+      "generated_at": "2026-12-27T05:58:36.155639+00:00"
     },
     {
       "index": 3,
@@ -121,24 +126,26 @@
       "sector": "Mining & Natural Resources",
       "category": "Corporate Communication",
       "year": "2023",
-      "theme": "light",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 5,
+      "slide_count": 6,
       "source_image_count": 6,
       "files": [
         "wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_01.jpg",
         "wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_02.jpg",
         "wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_03.jpg",
         "wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_04.jpg",
-        "wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_05.jpg"
+        "wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_05.jpg",
+        "wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_06.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/03_pt-masmindo-dwi-area-corporate-identity/wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/03_pt-masmindo-dwi-area-corporate-identity/wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/03_pt-masmindo-dwi-area-corporate-identity/wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_03.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/03_pt-masmindo-dwi-area-corporate-identity/wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_04.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/03_pt-masmindo-dwi-area-corporate-identity/wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_05.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/03_pt-masmindo-dwi-area-corporate-identity/wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_05.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/03_pt-masmindo-dwi-area-corporate-identity/wtk_03_pt-masmindo-dwi-area-corporate-identity_slide_06.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/pt-masmindo-dwi-area-corporate-identity",
       "deliverables": [
@@ -149,8 +156,8 @@
         "Merchandise & Safety Gear",
         "Operational Fleet Branding"
       ],
-      "caption_id": "[PORTFOLIO WTK #03] PT Masmindo Dwi Area — Corporate Identity & Digital System\n\nPT Warna Timur Kreasindo membangun implementasi identitas visual menyeluruh untuk PT Masmindo Dwi Area (MDA)—mencakup wall signage lobi, booth pameran, template media sosial, stationery eksekutif, perlengkapan safety, dan livery kendaraan operasional.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Lobby Wall Signage\n• Exhibition Booth Design\n• Social Media Visual System\n• Corporate Stationery Suite\n• Merchandise & Safety Gear\n• Operational Fleet Branding\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pt-masmindo-dwi-area-corporate-identity\n\nSedang merencanakan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"BRAND\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "PT Masmindo Dwi Area — Corporate Identity & Digital System — Comprehensive corporate identity rollout spanning architectural lobby signage, exhibition booth, social media template system, executive stationery, field merchandise, and operational fleet branding. Explore the full case study on our official website: https://website-wtk.vercel.app/work/pt-masmindo-dwi-area-corporate-identity DM \"BRAND\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "PT Masmindo Dwi Area — Corporate Identity & Digital System\nKlien: PT Masmindo Dwi Area (MDA) · Corporate Communication (2023)\n\nPT Warna Timur Kreasindo membangun implementasi identitas visual menyeluruh untuk PT Masmindo Dwi Area (MDA)—mencakup wall signage lobi, booth pameran, sistem media sosial, stationery eksekutif, perlengkapan safety, dan livery kendaraan operasional.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Lobby Wall Signage\n• Exhibition Booth Design\n• Social Media Visual System\n• Corporate Stationery Suite\n• Merchandise & Safety Gear\n• Operational Fleet Branding\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pt-masmindo-dwi-area-corporate-identity\n\nIngin mendiskusikan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"BRAND\" ke @warnatimurkreasindo.",
+      "caption_en": "PT Masmindo Dwi Area — Corporate Identity & Digital System (PT Masmindo Dwi Area (MDA), 2023) — Comprehensive corporate identity rollout spanning architectural lobby signage, exhibition booth, social media template system, executive stationery, field merchandise, and operational fleet branding. Full case study on our website: https://website-wtk.vercel.app/work/pt-masmindo-dwi-area-corporate-identity DM \"BRAND\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -162,7 +169,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:26:53.126205+00:00"
+      "generated_at": "2026-12-27T05:58:56.573774+00:00"
     },
     {
       "index": 4,
@@ -173,22 +180,24 @@
       "sector": "Streetwear & Youth Lifestyle",
       "category": "Digital Campaign",
       "year": "2023",
-      "theme": "dark",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 4,
+      "slide_count": 5,
       "source_image_count": 5,
       "files": [
         "wtk_04_one-six-two-brand-identity-apparel_slide_01.jpg",
         "wtk_04_one-six-two-brand-identity-apparel_slide_02.jpg",
         "wtk_04_one-six-two-brand-identity-apparel_slide_03.jpg",
-        "wtk_04_one-six-two-brand-identity-apparel_slide_04.jpg"
+        "wtk_04_one-six-two-brand-identity-apparel_slide_04.jpg",
+        "wtk_04_one-six-two-brand-identity-apparel_slide_05.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_03.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_04.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_04.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/04_one-six-two-brand-identity-apparel/wtk_04_one-six-two-brand-identity-apparel_slide_05.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/one-six-two-brand-identity-apparel",
       "deliverables": [
@@ -198,8 +207,8 @@
         "Apparel & Skateboard Graphics",
         "Packaging & Branded Tape"
       ],
-      "caption_id": "[PORTFOLIO WTK #04] ONE SIX TWO — Streetwear Brand Identity & Social Campaign\n\nUntuk ONE SIX TWO, WTK merancang sistem identitas brand yang berani—diterapkan pada signage gedung, emblem emboss, grid kampanye media sosial, grafis apparel, papan skateboard, hingga packaging dan lakban bermerek.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Brand Identity & Emblem\n• Building Signage\n• Social Media Campaign Grid\n• Apparel & Skateboard Graphics\n• Packaging & Branded Tape\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/one-six-two-brand-identity-apparel\n\nSedang merencanakan proyek digital campaign untuk perusahaan atau brand Anda? Kirim DM \"BRAND\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "ONE SIX TWO — Streetwear Brand Identity & Social Campaign — Bold streetwear brand identity covering architectural store signage, embossed emblem, social media campaign grid, apparel graphics, skateboard deck, and shipping packaging. Explore the full case study on our official website: https://website-wtk.vercel.app/work/one-six-two-brand-identity-apparel DM \"BRAND\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "ONE SIX TWO — Streetwear Brand Identity & Social Campaign\nKlien: ONE SIX TWO · Digital Campaign (2023)\n\nUntuk ONE SIX TWO, WTK merancang sistem identitas streetwear yang berani—diterapkan pada signage gedung, emblem emboss, kampanye media sosial, grafis apparel, papan skateboard, hingga packaging dan lakban bermerek.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Brand Identity & Emblem\n• Building Signage\n• Social Media Campaign Grid\n• Apparel & Skateboard Graphics\n• Packaging & Branded Tape\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/one-six-two-brand-identity-apparel\n\nIngin mendiskusikan proyek digital campaign untuk perusahaan atau brand Anda? Kirim DM \"BRAND\" ke @warnatimurkreasindo.",
+      "caption_en": "ONE SIX TWO — Streetwear Brand Identity & Social Campaign (ONE SIX TWO, 2023) — Bold streetwear brand identity covering architectural store signage, embossed emblem, social media campaign grid, apparel graphics, skateboard deck, and shipping packaging. Full case study on our website: https://website-wtk.vercel.app/work/one-six-two-brand-identity-apparel DM \"BRAND\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -211,7 +220,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:27:01.748952+00:00"
+      "generated_at": "2026-12-27T05:59:13.930517+00:00"
     },
     {
       "index": 5,
@@ -222,7 +231,7 @@
       "sector": "Golf & Sports Association",
       "category": "Branding & Identity",
       "year": "WTK Archive",
-      "theme": "light",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
       "slide_count": 5,
@@ -248,8 +257,8 @@
         "Official Delegate Apparel & Cap",
         "Tote Bag & ID Lanyard System"
       ],
-      "caption_id": "[PORTFOLIO WTK #05] ASPGI — Event Identity, Stage Backdrop & Delegate Collateral\n\nWTK dipercaya menangani identitas visual acara Asosiasi Superintendent Padang Golf Indonesia (ASPGI), mencakup backdrop panggung ballroom, buku prosiding, sertifikat, brosur, topi, apparel, tote bag, serta lanyard peserta resmi.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Ballroom Stage Backdrop\n• Event Print Collateral (Book, Certificate & Brochure)\n• Official Delegate Apparel & Cap\n• Tote Bag & ID Lanyard System\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/aspgi-golf-superintendent-seminar-identity\n\nSedang merencanakan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "ASPGI — Event Identity, Stage Backdrop & Delegate Collateral — Comprehensive event identity, ballroom stage backdrop, seminar proceedings book, certificates, brochure, and official delegate merchandise for ASPGI. Explore the full case study on our official website: https://website-wtk.vercel.app/work/aspgi-golf-superintendent-seminar-identity DM \"EVENT\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "ASPGI — Event Identity, Stage Backdrop & Delegate Collateral\nKlien: Asosiasi Superintendent Padang Golf Indonesia (ASPGI) · Branding & Identity (WTK Archive)\n\nWTK dipercaya menangani identitas visual acara Asosiasi Superintendent Padang Golf Indonesia (ASPGI), mencakup backdrop panggung ballroom, buku prosiding, sertifikat, brosur, topi, apparel, tote bag, serta lanyard peserta resmi.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Ballroom Stage Backdrop\n• Event Print Collateral (Book, Certificate & Brochure)\n• Official Delegate Apparel & Cap\n• Tote Bag & ID Lanyard System\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/aspgi-golf-superintendent-seminar-identity\n\nIngin mendiskusikan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo.",
+      "caption_en": "ASPGI — Event Identity, Stage Backdrop & Delegate Collateral (Asosiasi Superintendent Padang Golf Indonesia (ASPGI), WTK Archive) — Comprehensive event identity, ballroom stage backdrop, seminar proceedings book, certificates, brochure, and official delegate merchandise for ASPGI. Full case study on our website: https://website-wtk.vercel.app/work/aspgi-golf-superintendent-seminar-identity DM \"EVENT\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -261,7 +270,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:27:13.340376+00:00"
+      "generated_at": "2026-12-27T05:59:14.567289+00:00"
     },
     {
       "index": 6,
@@ -272,24 +281,22 @@
       "sector": "Public Utility & Government Institution",
       "category": "Editorial & Publication",
       "year": "2017",
-      "theme": "dark",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 5,
+      "slide_count": 4,
       "source_image_count": 4,
       "files": [
         "wtk_06_pdam-tirta-pakuan-corporate-calendars_slide_01.jpg",
         "wtk_06_pdam-tirta-pakuan-corporate-calendars_slide_02.jpg",
         "wtk_06_pdam-tirta-pakuan-corporate-calendars_slide_03.jpg",
-        "wtk_06_pdam-tirta-pakuan-corporate-calendars_slide_04.jpg",
-        "wtk_06_pdam-tirta-pakuan-corporate-calendars_slide_05.jpg"
+        "wtk_06_pdam-tirta-pakuan-corporate-calendars_slide_04.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/06_pdam-tirta-pakuan-corporate-calendars/wtk_06_pdam-tirta-pakuan-corporate-calendars_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/06_pdam-tirta-pakuan-corporate-calendars/wtk_06_pdam-tirta-pakuan-corporate-calendars_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/06_pdam-tirta-pakuan-corporate-calendars/wtk_06_pdam-tirta-pakuan-corporate-calendars_slide_03.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/06_pdam-tirta-pakuan-corporate-calendars/wtk_06_pdam-tirta-pakuan-corporate-calendars_slide_04.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/06_pdam-tirta-pakuan-corporate-calendars/wtk_06_pdam-tirta-pakuan-corporate-calendars_slide_05.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/06_pdam-tirta-pakuan-corporate-calendars/wtk_06_pdam-tirta-pakuan-corporate-calendars_slide_04.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/pdam-tirta-pakuan-corporate-calendars",
       "deliverables": [
@@ -298,8 +305,8 @@
         "Staff Editorial Photography & Watercolor Treatment",
         "Print Production Prep"
       ],
-      "caption_id": "[PORTFOLIO WTK #06] PDAM Tirta Pakuan Kota Bogor — Corporate Desk & Wall Calendars\n\nPT Warna Timur Kreasindo merancang Kalender Meja 20×20 cm dan Kalender Dinding dwi-bulanan 40×60 cm untuk PDAM Tirta Pakuan Kota Bogor—memadukan pemotretan editorial tim, olahan visual cat air, dan tata letak siap cetak yang rapi.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• 20x20 cm Square Desk Calendar\n• 40x60 cm Bi-Monthly Wall Calendar\n• Staff Editorial Photography & Watercolor Treatment\n• Print Production Prep\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pdam-tirta-pakuan-corporate-calendars\n\nSedang merencanakan proyek editorial & publication untuk perusahaan atau brand Anda? Kirim DM \"EDITORIAL\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "PDAM Tirta Pakuan Kota Bogor — Corporate Desk & Wall Calendars — Editorial photography, watercolor illustration treatment, and print publication design for PDAM Tirta Pakuan Kota Bogor's 20x20 cm Desk Calendar and 40x60 cm Bi-Monthly Wall Calendar. Explore the full case study on our official website: https://website-wtk.vercel.app/work/pdam-tirta-pakuan-corporate-calendars DM \"EDITORIAL\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "PDAM Tirta Pakuan Kota Bogor — Corporate Desk & Wall Calendars\nKlien: PDAM Tirta Pakuan Kota Bogor · Editorial & Publication (2017)\n\nPT Warna Timur Kreasindo merancang Kalender Meja 20×20 cm dan Kalender Dinding dwi-bulanan 40×60 cm untuk PDAM Tirta Pakuan Kota Bogor—memadukan pemotretan editorial tim, olahan visual cat air, dan tata letak siap cetak.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• 20x20 cm Square Desk Calendar\n• 40x60 cm Bi-Monthly Wall Calendar\n• Staff Editorial Photography & Watercolor Treatment\n• Print Production Prep\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pdam-tirta-pakuan-corporate-calendars\n\nIngin mendiskusikan proyek editorial & publication untuk perusahaan atau brand Anda? Kirim DM \"EDITORIAL\" ke @warnatimurkreasindo.",
+      "caption_en": "PDAM Tirta Pakuan Kota Bogor — Corporate Desk & Wall Calendars (PDAM Tirta Pakuan Kota Bogor, 2017) — Editorial photography, watercolor illustration treatment, and print publication design for PDAM Tirta Pakuan Kota Bogor's 20x20 cm Desk Calendar and 40x60 cm Bi-Monthly Wall Calendar. Full case study on our website: https://website-wtk.vercel.app/work/pdam-tirta-pakuan-corporate-calendars DM \"EDITORIAL\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -311,7 +318,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:27:23.783885+00:00"
+      "generated_at": "2026-12-27T05:59:24.219816+00:00"
     },
     {
       "index": 7,
@@ -322,7 +329,7 @@
       "sector": "Banking & Financial Services",
       "category": "Editorial & Publication",
       "year": "2021",
-      "theme": "light",
+      "style": "pure_visual_full_bleed",
       "format": "feed_portrait",
       "dimensions": "1080x1350",
       "slide_count": 1,
@@ -339,8 +346,8 @@
         "ESG Visual Storytelling",
         "Executive Print Layout"
       ],
-      "caption_id": "[PORTFOLIO WTK #07] PT Bank Rakyat Indonesia (BRI) — Sustainability Report 2021\n\nWTK mengerjakan desain editorial dan tata letak publikasi eksekutif untuk Sustainability Report 2021 PT Bank Rakyat Indonesia (Persero) Tbk.—menghadirkan struktur baca yang teratur dan penceritaan visual ESG yang mudah dipahami.\n\nRuang lingkup pengerjaan:\n• Sustainability Report Editorial Design\n• ESG Visual Storytelling\n• Executive Print Layout\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/bri-sustainability-report-2021\n\nSedang merencanakan proyek editorial & publication untuk perusahaan atau brand Anda? Kirim DM \"COMPRO\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "PT Bank Rakyat Indonesia (BRI) — Sustainability Report 2021 — Editorial layout and executive publication design for BRI's 2021 Sustainability Report, translating ESG commitments into a clear, refined corporate publication. Explore the full case study on our official website: https://website-wtk.vercel.app/work/bri-sustainability-report-2021 DM \"COMPRO\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "PT Bank Rakyat Indonesia (BRI) — Sustainability Report 2021\nKlien: PT Bank Rakyat Indonesia (Persero) Tbk. · Editorial & Publication (2021)\n\nWTK mengerjakan desain editorial dan tata letak publikasi eksekutif untuk Sustainability Report 2021 PT Bank Rakyat Indonesia (Persero) Tbk.—menghadirkan struktur baca yang teratur dan penceritaan visual ESG yang jernih.\n\nRuang lingkup pengerjaan:\n• Sustainability Report Editorial Design\n• ESG Visual Storytelling\n• Executive Print Layout\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/bri-sustainability-report-2021\n\nIngin mendiskusikan proyek editorial & publication untuk perusahaan atau brand Anda? Kirim DM \"COMPRO\" ke @warnatimurkreasindo.",
+      "caption_en": "PT Bank Rakyat Indonesia (BRI) — Sustainability Report 2021 (PT Bank Rakyat Indonesia (Persero) Tbk., 2021) — Editorial layout and executive publication design for BRI's 2021 Sustainability Report, translating ESG commitments into a clear, refined corporate publication. Full case study on our website: https://website-wtk.vercel.app/work/bri-sustainability-report-2021 DM \"COMPRO\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -352,7 +359,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:27:27.473625+00:00"
+      "generated_at": "2026-12-27T05:59:24.350224+00:00"
     },
     {
       "index": 8,
@@ -363,7 +370,7 @@
       "sector": "Central Bank & Institutional",
       "category": "Corporate Communication",
       "year": "2023",
-      "theme": "dark",
+      "style": "pure_visual_full_bleed",
       "format": "feed_portrait",
       "dimensions": "1080x1350",
       "slide_count": 1,
@@ -380,8 +387,8 @@
         "Digital Signage & Totem Display",
         "Event Communication Collateral"
       ],
-      "caption_id": "[PORTFOLIO WTK #08] Bank Indonesia — Anugerah Jurnalistik Digital Signage\n\nUntuk program Anugerah Jurnalistik Bank Indonesia, WTK merancang key visual utama serta tampilan digital signage totem dan materi komunikasi acara yang selaras dengan karakter resmi institusi.\n\nRuang lingkup pengerjaan:\n• Institutional Key Visual\n• Digital Signage & Totem Display\n• Event Communication Collateral\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/bank-indonesia-anugerah-jurnalistik\n\nSedang merencanakan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "Bank Indonesia — Anugerah Jurnalistik Digital Signage — Key visual design and freestanding digital totem presentation for Bank Indonesia's Anugerah Jurnalistik corporate awards program. Explore the full case study on our official website: https://website-wtk.vercel.app/work/bank-indonesia-anugerah-jurnalistik DM \"EVENT\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "Bank Indonesia — Anugerah Jurnalistik Digital Signage\nKlien: Bank Indonesia · Corporate Communication (2023)\n\nUntuk program Anugerah Jurnalistik Bank Indonesia, WTK merancang key visual utama serta tampilan digital signage totem dan materi komunikasi acara yang selaras dengan karakter resmi institusi.\n\nRuang lingkup pengerjaan:\n• Institutional Key Visual\n• Digital Signage & Totem Display\n• Event Communication Collateral\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/bank-indonesia-anugerah-jurnalistik\n\nIngin mendiskusikan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo.",
+      "caption_en": "Bank Indonesia — Anugerah Jurnalistik Digital Signage (Bank Indonesia, 2023) — Key visual design and freestanding digital totem presentation for Bank Indonesia's Anugerah Jurnalistik corporate awards program. Full case study on our website: https://website-wtk.vercel.app/work/bank-indonesia-anugerah-jurnalistik DM \"EVENT\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -393,7 +400,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:27:30.351085+00:00"
+      "generated_at": "2026-12-27T05:59:24.487171+00:00"
     },
     {
       "index": 9,
@@ -404,16 +411,16 @@
       "sector": "Property & Real Estate",
       "category": "Branding & Identity",
       "year": "2023",
-      "theme": "light",
-      "format": "feed_portrait",
-      "dimensions": "1080x1350",
+      "style": "pure_visual_full_bleed",
+      "format": "feed_square",
+      "dimensions": "1080x1080",
       "slide_count": 1,
       "source_image_count": 1,
       "files": [
-        "wtk_09_erfina-kencana-regency-exhibition-booth_feed_4x5.jpg"
+        "wtk_09_erfina-kencana-regency-exhibition-booth_feed_1x1.jpg"
       ],
       "public_urls": [
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/09_erfina-kencana-regency-exhibition-booth/wtk_09_erfina-kencana-regency-exhibition-booth_feed_4x5.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/09_erfina-kencana-regency-exhibition-booth/wtk_09_erfina-kencana-regency-exhibition-booth_feed_1x1.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/erfina-kencana-regency-exhibition-booth",
       "deliverables": [
@@ -421,8 +428,8 @@
         "Spatial & Environmental Graphics",
         "Property Display & Consultation Zone"
       ],
-      "caption_id": "[PORTFOLIO WTK #09] Erfina Kencana Regency — Property Exhibition Booth\n\nPT Warna Timur Kreasindo merancang custom mall exhibition booth dan grafis ruang untuk Erfina Kencana Regency—memadukan area display hunian dengan zona konsultasi yang nyaman di tengah atrium mal.\n\nRuang lingkup pengerjaan:\n• Custom Mall Exhibition Booth\n• Spatial & Environmental Graphics\n• Property Display & Consultation Zone\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/erfina-kencana-regency-exhibition-booth\n\nSedang merencanakan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"BOOTH\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "Erfina Kencana Regency — Property Exhibition Booth — Custom mall atrium exhibition booth and spatial branding for Erfina Kencana Regency residential property showcase in Indonesia. Explore the full case study on our official website: https://website-wtk.vercel.app/work/erfina-kencana-regency-exhibition-booth DM \"BOOTH\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "Erfina Kencana Regency — Property Exhibition Booth\nKlien: Erfina Kencana Regency · Branding & Identity (2023)\n\nPT Warna Timur Kreasindo merancang custom mall exhibition booth dan grafis ruang untuk Erfina Kencana Regency—memadukan area display hunian dengan zona konsultasi di tengah atrium mal.\n\nRuang lingkup pengerjaan:\n• Custom Mall Exhibition Booth\n• Spatial & Environmental Graphics\n• Property Display & Consultation Zone\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/erfina-kencana-regency-exhibition-booth\n\nIngin mendiskusikan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"BOOTH\" ke @warnatimurkreasindo.",
+      "caption_en": "Erfina Kencana Regency — Property Exhibition Booth (Erfina Kencana Regency, 2023) — Custom mall atrium exhibition booth and spatial branding for Erfina Kencana Regency residential property showcase in Indonesia. Full case study on our website: https://website-wtk.vercel.app/work/erfina-kencana-regency-exhibition-booth DM \"BOOTH\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -434,7 +441,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:27:32.678669+00:00"
+      "generated_at": "2026-12-27T05:59:24.610192+00:00"
     },
     {
       "index": 10,
@@ -445,22 +452,24 @@
       "sector": "Public Enterprise & Municipal Markets",
       "category": "Corporate Communication",
       "year": "WTK Archive",
-      "theme": "dark",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 4,
+      "slide_count": 5,
       "source_image_count": 5,
       "files": [
         "wtk_10_perumda-pasar-pakuan-jaya-environmental-graphics_slide_01.jpg",
         "wtk_10_perumda-pasar-pakuan-jaya-environmental-graphics_slide_02.jpg",
         "wtk_10_perumda-pasar-pakuan-jaya-environmental-graphics_slide_03.jpg",
-        "wtk_10_perumda-pasar-pakuan-jaya-environmental-graphics_slide_04.jpg"
+        "wtk_10_perumda-pasar-pakuan-jaya-environmental-graphics_slide_04.jpg",
+        "wtk_10_perumda-pasar-pakuan-jaya-environmental-graphics_slide_05.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/10_perumda-pasar-pakuan-jaya-environmental-graphics/wtk_10_perumda-pasar-pakuan-jaya-environmental-graphics_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/10_perumda-pasar-pakuan-jaya-environmental-graphics/wtk_10_perumda-pasar-pakuan-jaya-environmental-graphics_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/10_perumda-pasar-pakuan-jaya-environmental-graphics/wtk_10_perumda-pasar-pakuan-jaya-environmental-graphics_slide_03.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/10_perumda-pasar-pakuan-jaya-environmental-graphics/wtk_10_perumda-pasar-pakuan-jaya-environmental-graphics_slide_04.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/10_perumda-pasar-pakuan-jaya-environmental-graphics/wtk_10_perumda-pasar-pakuan-jaya-environmental-graphics_slide_04.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/10_perumda-pasar-pakuan-jaya-environmental-graphics/wtk_10_perumda-pasar-pakuan-jaya-environmental-graphics_slide_05.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/perumda-pasar-pakuan-jaya-environmental-graphics",
       "deliverables": [
@@ -469,8 +478,8 @@
         "Thematic Framed Photography Series",
         "Corridor Graphic Stripes & Wayfinding"
       ],
-      "caption_id": "[PORTFOLIO WTK #10] Perumda Pasar Pakuan Jaya — Office Interior & Environmental Graphics\n\nWTK menata interior environmental graphics kantor pusat Perumda Pasar Pakuan Jaya Kota Bogor—meliputi grafis dinding lobi resepsionis, panel visi-misi, seri fotografi tematik berbingkai, hingga garis grafis dan penunjuk arah koridor.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Reception Lobby Wall Graphics\n• Vision & Mission Display Panel\n• Thematic Framed Photography Series\n• Corridor Graphic Stripes & Wayfinding\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/perumda-pasar-pakuan-jaya-environmental-graphics\n\nSedang merencanakan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"SPATIAL\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "Perumda Pasar Pakuan Jaya — Office Interior & Environmental Graphics — Interior environmental branding, vision-mission wall panels, thematic market photography frames, and corridor graphics for Perumda Pasar Pakuan Jaya headquarters. Explore the full case study on our official website: https://website-wtk.vercel.app/work/perumda-pasar-pakuan-jaya-environmental-graphics DM \"SPATIAL\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "Perumda Pasar Pakuan Jaya — Office Interior & Environmental Graphics\nKlien: Perumda Pasar Pakuan Jaya (Kota Bogor) · Corporate Communication (WTK Archive)\n\nWTK menata interior environmental graphics kantor pusat Perumda Pasar Pakuan Jaya Kota Bogor—meliputi grafis dinding lobi resepsionis, panel visi-misi, seri fotografi tematik berbingkai, hingga grafis dan penunjuk arah koridor.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Reception Lobby Wall Graphics\n• Vision & Mission Display Panel\n• Thematic Framed Photography Series\n• Corridor Graphic Stripes & Wayfinding\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/perumda-pasar-pakuan-jaya-environmental-graphics\n\nIngin mendiskusikan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"SPATIAL\" ke @warnatimurkreasindo.",
+      "caption_en": "Perumda Pasar Pakuan Jaya — Office Interior & Environmental Graphics (Perumda Pasar Pakuan Jaya (Kota Bogor), WTK Archive) — Interior environmental branding, vision-mission wall panels, thematic market photography frames, and corridor graphics for Perumda Pasar Pakuan Jaya headquarters. Full case study on our website: https://website-wtk.vercel.app/work/perumda-pasar-pakuan-jaya-environmental-graphics DM \"SPATIAL\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -482,7 +491,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:27:43.198477+00:00"
+      "generated_at": "2026-12-27T05:59:25.222881+00:00"
     },
     {
       "index": 11,
@@ -493,7 +502,7 @@
       "sector": "Hospitality & Hotels",
       "category": "Branding & Identity",
       "year": "2023",
-      "theme": "light",
+      "style": "pure_visual_full_bleed",
       "format": "feed_portrait",
       "dimensions": "1080x1350",
       "slide_count": 1,
@@ -510,8 +519,8 @@
         "Custom Bar Counter Concept",
         "Interior Lighting & Material Direction"
       ],
-      "caption_id": "[PORTFOLIO WTK #11] Royal Hotel Bogor — Lounge Bar Spatial & Interior Design\n\nUntuk area lounge Royal Hotel Bogor, PT Warna Timur Kreasindo mengembangkan konsep desain spasial hospitality, custom bar counter, serta arahan material dan pencahayaan interior yang elegan.\n\nRuang lingkup pengerjaan:\n• Hospitality Spatial Design\n• Custom Bar Counter Concept\n• Interior Lighting & Material Direction\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/royal-hotel-bogor-lounge-bar-spatial\n\nSedang merencanakan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"SPATIAL\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "Royal Hotel Bogor — Lounge Bar Spatial & Interior Design — Warm contemporary hospitality interior and custom bar counter spatial design for Royal Hotel Bogor's lounge area. Explore the full case study on our official website: https://website-wtk.vercel.app/work/royal-hotel-bogor-lounge-bar-spatial DM \"SPATIAL\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "Royal Hotel Bogor — Lounge Bar Spatial & Interior Design\nKlien: Royal Hotel Bogor · Branding & Identity (2023)\n\nUntuk area lounge Royal Hotel Bogor, PT Warna Timur Kreasindo mengembangkan konsep desain spasial hospitality, custom bar counter, serta arahan material dan pencahayaan interior yang hangat dan modern.\n\nRuang lingkup pengerjaan:\n• Hospitality Spatial Design\n• Custom Bar Counter Concept\n• Interior Lighting & Material Direction\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/royal-hotel-bogor-lounge-bar-spatial\n\nIngin mendiskusikan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"SPATIAL\" ke @warnatimurkreasindo.",
+      "caption_en": "Royal Hotel Bogor — Lounge Bar Spatial & Interior Design (Royal Hotel Bogor, 2023) — Warm contemporary hospitality interior and custom bar counter spatial design for Royal Hotel Bogor's lounge area. Full case study on our website: https://website-wtk.vercel.app/work/royal-hotel-bogor-lounge-bar-spatial DM \"SPATIAL\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -523,7 +532,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:27:45.484887+00:00"
+      "generated_at": "2026-12-27T05:59:25.354634+00:00"
     },
     {
       "index": 12,
@@ -534,16 +543,18 @@
       "sector": "Industrial Automation & Technology",
       "category": "Corporate Communication",
       "year": "2023",
-      "theme": "dark",
-      "format": "feed_portrait",
+      "style": "pure_visual_full_bleed",
+      "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 1,
+      "slide_count": 2,
       "source_image_count": 1,
       "files": [
-        "wtk_12_omron-robotics-event-backwall_feed_4x5.jpg"
+        "wtk_12_omron-robotics-event-backwall_slide_01.jpg",
+        "wtk_12_omron-robotics-event-backwall_slide_02.jpg"
       ],
       "public_urls": [
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/12_omron-robotics-event-backwall/wtk_12_omron-robotics-event-backwall_feed_4x5.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/12_omron-robotics-event-backwall/wtk_12_omron-robotics-event-backwall_slide_01.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/12_omron-robotics-event-backwall/wtk_12_omron-robotics-event-backwall_slide_02.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/omron-robotics-event-backwall",
       "deliverables": [
@@ -551,8 +562,8 @@
         "Corporate Seminar Branding",
         "Large-Format Production Artwork"
       ],
-      "caption_id": "[PORTFOLIO WTK #12] OMRON — Industrial Robotics Event Backwall\n\nPT Warna Timur Kreasindo merancang identitas visual acara dan desain backwall panggung skala besar untuk seminar Industrial Robotics OMRON Indonesia—menjaga ketajaman pesan teknologi di ruang acara korporasi.\n\nRuang lingkup pengerjaan:\n• Event Backwall Design\n• Corporate Seminar Branding\n• Large-Format Production Artwork\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/omron-robotics-event-backwall\n\nSedang merencanakan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "OMRON — Industrial Robotics Event Backwall — Event visual identity and large-format stage backwall design for OMRON's industrial automation and robotics seminar. Explore the full case study on our official website: https://website-wtk.vercel.app/work/omron-robotics-event-backwall DM \"EVENT\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "OMRON — Industrial Robotics Event Backwall\nKlien: OMRON Indonesia · Corporate Communication (2023)\n\nPT Warna Timur Kreasindo merancang identitas visual acara dan desain backwall panggung skala besar untuk seminar Industrial Robotics OMRON Indonesia—menjaga ketajaman pesan teknologi di ruang acara korporasi.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Event Backwall Design\n• Corporate Seminar Branding\n• Large-Format Production Artwork\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/omron-robotics-event-backwall\n\nIngin mendiskusikan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo.",
+      "caption_en": "OMRON — Industrial Robotics Event Backwall (OMRON Indonesia, 2023) — Event visual identity and large-format stage backwall design for OMRON's industrial automation and robotics seminar. Full case study on our website: https://website-wtk.vercel.app/work/omron-robotics-event-backwall DM \"EVENT\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -564,7 +575,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:27:47.804320+00:00"
+      "generated_at": "2026-12-27T05:59:25.600559+00:00"
     },
     {
       "index": 13,
@@ -575,16 +586,18 @@
       "sector": "Environmental & Social Institution",
       "category": "Corporate Communication",
       "year": "2023",
-      "theme": "light",
-      "format": "feed_portrait",
+      "style": "pure_visual_full_bleed",
+      "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 1,
+      "slide_count": 2,
       "source_image_count": 1,
       "files": [
-        "wtk_13_samdhana-institute-jambore-nusantara_feed_4x5.jpg"
+        "wtk_13_samdhana-institute-jambore-nusantara_slide_01.jpg",
+        "wtk_13_samdhana-institute-jambore-nusantara_slide_02.jpg"
       ],
       "public_urls": [
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/13_samdhana-institute-jambore-nusantara/wtk_13_samdhana-institute-jambore-nusantara_feed_4x5.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/13_samdhana-institute-jambore-nusantara/wtk_13_samdhana-institute-jambore-nusantara_slide_01.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/13_samdhana-institute-jambore-nusantara/wtk_13_samdhana-institute-jambore-nusantara_slide_02.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/samdhana-institute-jambore-nusantara",
       "deliverables": [
@@ -592,8 +605,8 @@
         "Event Key Visual",
         "Standing Banners & Collateral"
       ],
-      "caption_id": "[PORTFOLIO WTK #13] The Samdhana Institute — Jambore Nusantara Stage & Event\n\nWTK mengerjakan desain main stage backdrop 5×3 meter, key visual utama, standing banner, dan kelengkapan visual acara Jambore Nusantara untuk The Samdhana Institute.\n\nRuang lingkup pengerjaan:\n• Main Stage Backdrop (5x3m)\n• Event Key Visual\n• Standing Banners & Collateral\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/samdhana-institute-jambore-nusantara\n\nSedang merencanakan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "The Samdhana Institute — Jambore Nusantara Stage & Event — Main stage backdrop and institutional event visual system for The Samdhana Institute's Jambore Nusantara gathering. Explore the full case study on our official website: https://website-wtk.vercel.app/work/samdhana-institute-jambore-nusantara DM \"EVENT\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "The Samdhana Institute — Jambore Nusantara Stage & Event\nKlien: The Samdhana Institute · Corporate Communication (2023)\n\nWTK mengerjakan desain main stage backdrop 5×3 meter, key visual utama, standing banner, dan kelengkapan visual acara Jambore Nusantara untuk The Samdhana Institute.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Main Stage Backdrop (5x3m)\n• Event Key Visual\n• Standing Banners & Collateral\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/samdhana-institute-jambore-nusantara\n\nIngin mendiskusikan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo.",
+      "caption_en": "The Samdhana Institute — Jambore Nusantara Stage & Event (The Samdhana Institute, 2023) — Main stage backdrop and institutional event visual system for The Samdhana Institute's Jambore Nusantara gathering. Full case study on our website: https://website-wtk.vercel.app/work/samdhana-institute-jambore-nusantara DM \"EVENT\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -605,7 +618,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:27:50.150403+00:00"
+      "generated_at": "2026-12-27T05:59:25.855139+00:00"
     },
     {
       "index": 14,
@@ -616,22 +629,20 @@
       "sector": "Food & Beverage",
       "category": "Digital Campaign",
       "year": "2023",
-      "theme": "dark",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 4,
+      "slide_count": 3,
       "source_image_count": 3,
       "files": [
         "wtk_14_pisangnoona-fnb-branding-social-content_slide_01.jpg",
         "wtk_14_pisangnoona-fnb-branding-social-content_slide_02.jpg",
-        "wtk_14_pisangnoona-fnb-branding-social-content_slide_03.jpg",
-        "wtk_14_pisangnoona-fnb-branding-social-content_slide_04.jpg"
+        "wtk_14_pisangnoona-fnb-branding-social-content_slide_03.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_02.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_03.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_04.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/14_pisangnoona-fnb-branding-social-content/wtk_14_pisangnoona-fnb-branding-social-content_slide_03.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/pisangnoona-fnb-branding-social-content",
       "deliverables": [
@@ -640,8 +651,8 @@
         "Product & Food Photography Cards",
         "Instagram Story & Promo Campaigns"
       ],
-      "caption_id": "[PORTFOLIO WTK #14] Pisangnoona — F&B Brand Visuals, Café Collateral & Social Media\n\nUntuk Pisangnoona Karawang, WTK merancang menu signage akrilik, flyer promosi meja A5, kartu visual foto produk, serta rangkaian konten promo Instagram Story & Feed yang seragam.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Café Acrylic Menu Signage\n• A5 Promotional Flyers\n• Product & Food Photography Cards\n• Instagram Story & Promo Campaigns\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pisangnoona-fnb-branding-social-content\n\nSedang merencanakan proyek digital campaign untuk perusahaan atau brand Anda? Kirim DM \"FNB\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "Pisangnoona — F&B Brand Visuals, Café Collateral & Social Media — Vibrant F&B visual branding covering café acrylic menu signage, A5 promotional table flyers, food photography layouts, and Instagram promo campaigns for Pisangnoona. Explore the full case study on our official website: https://website-wtk.vercel.app/work/pisangnoona-fnb-branding-social-content DM \"FNB\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "Pisangnoona — F&B Brand Visuals, Café Collateral & Social Media\nKlien: Pisangnoona Karawang · Digital Campaign (2023)\n\nUntuk Pisangnoona Karawang, WTK merancang menu signage akrilik, flyer promosi meja A5, kartu visual foto produk, serta rangkaian konten promo Instagram Story & Feed yang seragam.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Café Acrylic Menu Signage\n• A5 Promotional Flyers\n• Product & Food Photography Cards\n• Instagram Story & Promo Campaigns\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pisangnoona-fnb-branding-social-content\n\nIngin mendiskusikan proyek digital campaign untuk perusahaan atau brand Anda? Kirim DM \"FNB\" ke @warnatimurkreasindo.",
+      "caption_en": "Pisangnoona — F&B Brand Visuals, Café Collateral & Social Media (Pisangnoona Karawang, 2023) — Vibrant F&B visual branding covering café acrylic menu signage, A5 promotional table flyers, food photography layouts, and Instagram promo campaigns for Pisangnoona. Full case study on our website: https://website-wtk.vercel.app/work/pisangnoona-fnb-branding-social-content DM \"FNB\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -653,7 +664,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:27:58.676600+00:00"
+      "generated_at": "2026-12-27T05:59:31.492675+00:00"
     },
     {
       "index": 15,
@@ -664,20 +675,18 @@
       "sector": "Hospitality & Architectural Signage",
       "category": "Branding & Identity",
       "year": "2023",
-      "theme": "light",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 3,
+      "slide_count": 2,
       "source_image_count": 2,
       "files": [
         "wtk_15_hospitality-wood-brass-sign-system_slide_01.jpg",
-        "wtk_15_hospitality-wood-brass-sign-system_slide_02.jpg",
-        "wtk_15_hospitality-wood-brass-sign-system_slide_03.jpg"
+        "wtk_15_hospitality-wood-brass-sign-system_slide_02.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_01.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_02.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_03.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_02.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/hospitality-wood-brass-sign-system",
       "deliverables": [
@@ -685,8 +694,8 @@
         "Custom Pictogram Family",
         "Material & Fabrication Specification"
       ],
-      "caption_id": "[PORTFOLIO WTK #15] Hospitality Wayfinding — Wood & Brushed Brass Sign System\n\nPT Warna Timur Kreasindo merancang sistem penunjuk arah (wayfinding sign system) lengkap dengan keluarga piktogram kustom dan spesifikasi material kayu gelap serta plat kuningan untuk area resor dan perhotelan.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Wayfinding Sign System Design\n• Custom Pictogram Family\n• Material & Fabrication Specification\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/hospitality-wood-brass-sign-system\n\nSedang merencanakan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"SIGNAGE\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "Hospitality Wayfinding — Wood & Brushed Brass Sign System — Bespoke architectural wayfinding signage system crafted in dark mahogany wood grain and brushed brass plaques for premium Indonesian hospitality spaces. Explore the full case study on our official website: https://website-wtk.vercel.app/work/hospitality-wood-brass-sign-system DM \"SIGNAGE\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "Hospitality Wayfinding — Wood & Brushed Brass Sign System\nKlien: Hospitality & Resort Wayfinding · Branding & Identity (2023)\n\nPT Warna Timur Kreasindo merancang sistem penunjuk arah (wayfinding sign system) lengkap dengan keluarga piktogram kustom dan spesifikasi material kayu mahoni gelap serta plat kuningan brushed untuk area resor dan perhotelan.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Wayfinding Sign System Design\n• Custom Pictogram Family\n• Material & Fabrication Specification\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/hospitality-wood-brass-sign-system\n\nIngin mendiskusikan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"SIGNAGE\" ke @warnatimurkreasindo.",
+      "caption_en": "Hospitality Wayfinding — Wood & Brushed Brass Sign System (Hospitality & Resort Wayfinding, 2023) — Bespoke architectural wayfinding signage system crafted in dark mahogany wood grain and brushed brass plaques for premium Indonesian hospitality spaces. Full case study on our website: https://website-wtk.vercel.app/work/hospitality-wood-brass-sign-system DM \"SIGNAGE\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -698,7 +707,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:28:04.820371+00:00"
+      "generated_at": "2026-12-27T05:59:38.035994+00:00"
     },
     {
       "index": 16,
@@ -709,16 +718,18 @@
       "sector": "FMCG & Corporate Event",
       "category": "Corporate Communication",
       "year": "2019",
-      "theme": "dark",
-      "format": "feed_portrait",
+      "style": "pure_visual_full_bleed",
+      "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 1,
+      "slide_count": 2,
       "source_image_count": 1,
       "files": [
-        "wtk_16_hm-sampoerna-corporate-ramadan-gathering_feed_4x5.jpg"
+        "wtk_16_hm-sampoerna-corporate-ramadan-gathering_slide_01.jpg",
+        "wtk_16_hm-sampoerna-corporate-ramadan-gathering_slide_02.jpg"
       ],
       "public_urls": [
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/16_hm-sampoerna-corporate-ramadan-gathering/wtk_16_hm-sampoerna-corporate-ramadan-gathering_feed_4x5.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/16_hm-sampoerna-corporate-ramadan-gathering/wtk_16_hm-sampoerna-corporate-ramadan-gathering_slide_01.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/16_hm-sampoerna-corporate-ramadan-gathering/wtk_16_hm-sampoerna-corporate-ramadan-gathering_slide_02.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/hm-sampoerna-corporate-ramadan-gathering",
       "deliverables": [
@@ -726,8 +737,8 @@
         "Corporate Event Visual Direction",
         "Production Artwork"
       ],
-      "caption_id": "[PORTFOLIO WTK #16] PT HM Sampoerna Tbk. — Buka Puasa Bersama Media Stage Design\n\nWTK menyiapkan desain backdrop panggung ballroom skala besar serta arahan visual acara Buka Puasa Bersama Media PT HM Sampoerna Tbk. di Jakarta lengkap hingga artwork siap produksi.\n\nRuang lingkup pengerjaan:\n• Large-Format Ballroom Stage Backdrop\n• Corporate Event Visual Direction\n• Production Artwork\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/hm-sampoerna-corporate-ramadan-gathering\n\nSedang merencanakan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "PT HM Sampoerna Tbk. — Buka Puasa Bersama Media Stage Design — Large-format ballroom stage backdrop and corporate event visual environment for PT HM Sampoerna Tbk.'s Buka Puasa Bersama Media in Jakarta. Explore the full case study on our official website: https://website-wtk.vercel.app/work/hm-sampoerna-corporate-ramadan-gathering DM \"EVENT\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "PT HM Sampoerna Tbk. — Buka Puasa Bersama Media Stage Design\nKlien: PT HM Sampoerna Tbk. · Corporate Communication (2019)\n\nWTK menyiapkan desain backdrop panggung ballroom skala besar serta arahan visual acara Buka Puasa Bersama Media PT HM Sampoerna Tbk. di Jakarta lengkap hingga artwork siap produksi.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Large-Format Ballroom Stage Backdrop\n• Corporate Event Visual Direction\n• Production Artwork\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/hm-sampoerna-corporate-ramadan-gathering\n\nIngin mendiskusikan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo.",
+      "caption_en": "PT HM Sampoerna Tbk. — Buka Puasa Bersama Media Stage Design (PT HM Sampoerna Tbk., 2019) — Large-format ballroom stage backdrop and corporate event visual environment for PT HM Sampoerna Tbk.'s Buka Puasa Bersama Media in Jakarta. Full case study on our website: https://website-wtk.vercel.app/work/hm-sampoerna-corporate-ramadan-gathering DM \"EVENT\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -739,7 +750,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:28:07.438689+00:00"
+      "generated_at": "2026-12-27T05:59:38.296335+00:00"
     },
     {
       "index": 17,
@@ -750,20 +761,18 @@
       "sector": "Industrial Manufacturing & Out-of-Home Branding",
       "category": "Digital Campaign",
       "year": "2017",
-      "theme": "light",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 3,
+      "slide_count": 2,
       "source_image_count": 2,
       "files": [
         "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_01.jpg",
-        "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_02.jpg",
-        "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_03.jpg"
+        "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_02.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_01.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_02.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_03.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_02.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/pt-yasunli-palm-hill-golf-cart-branding",
       "deliverables": [
@@ -771,8 +780,8 @@
         "Out-of-Home Brand Placement",
         "Print & Installation Supervision"
       ],
-      "caption_id": "[PORTFOLIO WTK #17] PT Yasunli Abadi Utama Plastik — Golf Cart Fleet Branding\n\nPT Warna Timur Kreasindo menangani desain stiker kaca armada 80×20 cm, penempatan media luar ruang, hingga supervisi cetak dan pemasangan untuk branding golf cart PT Yasunli Abadi Utama Plastik di Palm Hill Golf Club Sentul.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• 80x20 cm Fleet Windshield Decal Design\n• Out-of-Home Brand Placement\n• Print & Installation Supervision\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pt-yasunli-palm-hill-golf-cart-branding\n\nSedang merencanakan proyek digital campaign untuk perusahaan atau brand Anda? Kirim DM \"BRANDING\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "PT Yasunli Abadi Utama Plastik — Golf Cart Fleet Branding — Out-of-home fleet branding across golf carts at Palm Hill Golf Club Sentul, showcasing PT Yasunli's industrial plastic pallet manufacturing capability. Explore the full case study on our official website: https://website-wtk.vercel.app/work/pt-yasunli-palm-hill-golf-cart-branding DM \"BRANDING\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "PT Yasunli Abadi Utama Plastik — Golf Cart Fleet Branding\nKlien: PT Yasunli Abadi Utama Plastik · Digital Campaign (2017)\n\nPT Warna Timur Kreasindo menangani desain stiker kaca armada 80×20 cm, penempatan media luar ruang, hingga supervisi cetak dan pemasangan untuk branding golf cart PT Yasunli Abadi Utama Plastik di Palm Hill Golf Club Sentul.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• 80x20 cm Fleet Windshield Decal Design\n• Out-of-Home Brand Placement\n• Print & Installation Supervision\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pt-yasunli-palm-hill-golf-cart-branding\n\nIngin mendiskusikan proyek digital campaign untuk perusahaan atau brand Anda? Kirim DM \"BRANDING\" ke @warnatimurkreasindo.",
+      "caption_en": "PT Yasunli Abadi Utama Plastik — Golf Cart Fleet Branding (PT Yasunli Abadi Utama Plastik, 2017) — Out-of-home fleet branding across golf carts at Palm Hill Golf Club Sentul, showcasing PT Yasunli's industrial plastic pallet manufacturing capability. Full case study on our website: https://website-wtk.vercel.app/work/pt-yasunli-palm-hill-golf-cart-branding DM \"BRANDING\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -784,7 +793,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:28:13.898134+00:00"
+      "generated_at": "2026-12-27T05:59:44.217209+00:00"
     },
     {
       "index": 18,
@@ -795,7 +804,7 @@
       "sector": "Mining & ESG Sustainability",
       "category": "Corporate Communication",
       "year": "2022",
-      "theme": "dark",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
       "slide_count": 3,
@@ -817,8 +826,8 @@
         "Custom Metallic Tumblers (3 Colorways)",
         "ESG Event Visual Identity"
       ],
-      "caption_id": "[PORTFOLIO WTK #18] PT Sumbawa Timur Mining — World Environment Day 2022\n\nUntuk peringatan World Environment Day 2022 PT Sumbawa Timur Mining, WTK merancang identitas visual ESG, plakat penghargaan akrilik melingkar, kaos kampanye, serta tumbler metalik kustom dalam tiga pilihan warna.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Circular Acrylic Award Plaques\n• Campaign T-Shirt Design\n• Custom Metallic Tumblers (3 Colorways)\n• ESG Event Visual Identity\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/sumbawa-timur-mining-world-environment-day-2022\n\nSedang merencanakan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"MERCH\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "PT Sumbawa Timur Mining — World Environment Day 2022 — Event visual identity, circular acrylic award plaques, campaign apparel, and eco-friendly metallic tumblers for PT Sumbawa Timur Mining's World Environment Day 2022 (#OnlyOneEarth). Explore the full case study on our official website: https://website-wtk.vercel.app/work/sumbawa-timur-mining-world-environment-day-2022 DM \"MERCH\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "PT Sumbawa Timur Mining — World Environment Day 2022\nKlien: PT Sumbawa Timur Mining · Corporate Communication (2022)\n\nUntuk peringatan World Environment Day 2022 PT Sumbawa Timur Mining (#OnlyOneEarth), WTK merancang identitas visual ESG, plakat penghargaan akrilik melingkar, kaos kampanye, serta tumbler metalik kustom dalam tiga pilihan warna.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Circular Acrylic Award Plaques\n• Campaign T-Shirt Design\n• Custom Metallic Tumblers (3 Colorways)\n• ESG Event Visual Identity\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/sumbawa-timur-mining-world-environment-day-2022\n\nIngin mendiskusikan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"MERCH\" ke @warnatimurkreasindo.",
+      "caption_en": "PT Sumbawa Timur Mining — World Environment Day 2022 (PT Sumbawa Timur Mining, 2022) — Event visual identity, circular acrylic award plaques, campaign apparel, and eco-friendly metallic tumblers for PT Sumbawa Timur Mining's World Environment Day 2022 (#OnlyOneEarth). Full case study on our website: https://website-wtk.vercel.app/work/sumbawa-timur-mining-world-environment-day-2022 DM \"MERCH\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -830,7 +839,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:28:20.656535+00:00"
+      "generated_at": "2026-12-27T05:59:53.373685+00:00"
     },
     {
       "index": 19,
@@ -841,24 +850,30 @@
       "sector": "Mining & Mineral Exploration",
       "category": "Branding & Identity",
       "year": "2026",
-      "theme": "light",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 5,
+      "slide_count": 8,
       "source_image_count": 7,
       "files": [
         "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_01.jpg",
         "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_02.jpg",
         "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_03.jpg",
         "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_04.jpg",
-        "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_05.jpg"
+        "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_05.jpg",
+        "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_06.jpg",
+        "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_07.jpg",
+        "wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_08.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_03.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_04.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_05.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_05.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_06.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_07.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/19_pt-sumbawa-timur-mining-corporate-identity/wtk_19_pt-sumbawa-timur-mining-corporate-identity_slide_08.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/pt-sumbawa-timur-mining-corporate-identity",
       "deliverables": [
@@ -869,8 +884,8 @@
         "Field Uniform & Safety Gear",
         "Operational Fleet & Merchandise"
       ],
-      "caption_id": "[PORTFOLIO WTK #19] PT Sumbawa Timur Mining (STM) — Integrated Brand Identity System\n\nPT Warna Timur Kreasindo mengembangkan sistem identitas menyeluruh bagi PT Sumbawa Timur Mining (STM)—mencakup stationery eksekutif, sistem UI website, majalah editorial Bune Haba, visual media sosial, seragam & helm safety lapangan, hingga branding kendaraan operasional.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Corporate Stationery Suite\n• Responsive Website UI System\n• Bune Haba Editorial Magazine\n• Social Media Visual System\n• Field Uniform & Safety Gear\n• Operational Fleet & Merchandise\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pt-sumbawa-timur-mining-corporate-identity\n\nSedang merencanakan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"BRAND\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "PT Sumbawa Timur Mining (STM) — Integrated Brand Identity System — Comprehensive corporate identity rollout for PT Sumbawa Timur Mining ('Copper Powers Progress') covering stationery, digital website, Bune Haba magazine, social media, field uniforms, safety helmets, and operational fleet. Explore the full case study on our official website: https://website-wtk.vercel.app/work/pt-sumbawa-timur-mining-corporate-identity DM \"BRAND\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "PT Sumbawa Timur Mining (STM) — Integrated Brand Identity System\nKlien: PT Sumbawa Timur Mining (STM) · Branding & Identity (2026)\n\nPT Warna Timur Kreasindo mengembangkan sistem identitas menyeluruh 'Copper Powers Progress' bagi PT Sumbawa Timur Mining (STM)—mencakup stationery eksekutif, sistem UI website, majalah editorial Bune Haba, visual media sosial, seragam & helm safety lapangan, hingga branding kendaraan operasional.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Corporate Stationery Suite\n• Responsive Website UI System\n• Bune Haba Editorial Magazine\n• Social Media Visual System\n• Field Uniform & Safety Gear\n• Operational Fleet & Merchandise\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pt-sumbawa-timur-mining-corporate-identity\n\nIngin mendiskusikan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"BRAND\" ke @warnatimurkreasindo.",
+      "caption_en": "PT Sumbawa Timur Mining (STM) — Integrated Brand Identity System (PT Sumbawa Timur Mining (STM), 2026) — Comprehensive corporate identity rollout for PT Sumbawa Timur Mining ('Copper Powers Progress') covering stationery, digital website, Bune Haba magazine, social media, field uniforms, safety helmets, and operational fleet. Full case study on our website: https://website-wtk.vercel.app/work/pt-sumbawa-timur-mining-corporate-identity DM \"BRAND\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -882,7 +897,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:28:30.915942+00:00"
+      "generated_at": "2026-12-27T05:59:59.473854+00:00"
     },
     {
       "index": 20,
@@ -893,24 +908,30 @@
       "sector": "Geothermal & Renewable Energy",
       "category": "Corporate Communication",
       "year": "2026",
-      "theme": "dark",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 5,
+      "slide_count": 8,
       "source_image_count": 7,
       "files": [
         "wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_01.jpg",
         "wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_02.jpg",
         "wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_03.jpg",
         "wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_04.jpg",
-        "wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_05.jpg"
+        "wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_05.jpg",
+        "wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_06.jpg",
+        "wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_07.jpg",
+        "wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_08.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/20_pt-sumbawa-timur-geothermal-corporate-identity/wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/20_pt-sumbawa-timur-geothermal-corporate-identity/wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/20_pt-sumbawa-timur-geothermal-corporate-identity/wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_03.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/20_pt-sumbawa-timur-geothermal-corporate-identity/wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_04.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/20_pt-sumbawa-timur-geothermal-corporate-identity/wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_05.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/20_pt-sumbawa-timur-geothermal-corporate-identity/wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_05.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/20_pt-sumbawa-timur-geothermal-corporate-identity/wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_06.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/20_pt-sumbawa-timur-geothermal-corporate-identity/wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_07.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/20_pt-sumbawa-timur-geothermal-corporate-identity/wtk_20_pt-sumbawa-timur-geothermal-corporate-identity_slide_08.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/pt-sumbawa-timur-geothermal-corporate-identity",
       "deliverables": [
@@ -921,8 +942,8 @@
         "Operational Vehicle Livery",
         "Corporate Merchandise & Editorial"
       ],
-      "caption_id": "[PORTFOLIO WTK #20] PT Sumbawa Timur Geothermal (STG) — Clean Energy Brand Identity\n\nUntuk PT Sumbawa Timur Geothermal (STG), WTK menyusun sistem identitas korporasi end-to-end meliputi stationery, website & media sosial, seragam lapangan, rompi & helm HSE, livery kendaraan site, serta merchandise korporasi.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Corporate Stationery Suite\n• Website & Social Media System\n• Field Uniforms & Safety Vest\n• HSE Helmet Branding\n• Operational Vehicle Livery\n• Corporate Merchandise & Editorial\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pt-sumbawa-timur-geothermal-corporate-identity\n\nSedang merencanakan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"BRAND\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "PT Sumbawa Timur Geothermal (STG) — Clean Energy Brand Identity — End-to-end corporate identity system for PT Sumbawa Timur Geothermal ('Nature Energizing Progress'), uniting executive stationery, digital platforms, field uniforms, HSE safety gear, and site fleet branding. Explore the full case study on our official website: https://website-wtk.vercel.app/work/pt-sumbawa-timur-geothermal-corporate-identity DM \"BRAND\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "PT Sumbawa Timur Geothermal (STG) — Clean Energy Brand Identity\nKlien: PT Sumbawa Timur Geothermal (STG) · Corporate Communication (2026)\n\nUntuk PT Sumbawa Timur Geothermal (STG) ('Nature Energizing Progress'), WTK menyusun sistem identitas korporasi end-to-end meliputi stationery, website & media sosial, seragam lapangan, rompi & helm HSE, livery kendaraan site, serta merchandise korporasi.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Corporate Stationery Suite\n• Website & Social Media System\n• Field Uniforms & Safety Vest\n• HSE Helmet Branding\n• Operational Vehicle Livery\n• Corporate Merchandise & Editorial\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/pt-sumbawa-timur-geothermal-corporate-identity\n\nIngin mendiskusikan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"BRAND\" ke @warnatimurkreasindo.",
+      "caption_en": "PT Sumbawa Timur Geothermal (STG) — Clean Energy Brand Identity (PT Sumbawa Timur Geothermal (STG), 2026) — End-to-end corporate identity system for PT Sumbawa Timur Geothermal ('Nature Energizing Progress'), uniting executive stationery, digital platforms, field uniforms, HSE safety gear, and site fleet branding. Full case study on our website: https://website-wtk.vercel.app/work/pt-sumbawa-timur-geothermal-corporate-identity DM \"BRAND\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -934,7 +955,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:28:41.165674+00:00"
+      "generated_at": "2026-12-27T06:00:05.685831+00:00"
     },
     {
       "index": 21,
@@ -945,7 +966,7 @@
       "sector": "Global Mining & Mineral Security",
       "category": "Branding & Identity",
       "year": "2025",
-      "theme": "light",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
       "slide_count": 5,
@@ -971,8 +992,8 @@
         "Environmental Graphics & Signage",
         "VIP Consultation Lounge Layout"
       ],
-      "caption_id": "[PORTFOLIO WTK #21] Vale Base Metals — Exhibition Booth & Spatial Design 2025\n\nPT Warna Timur Kreasindo merancang desain 3D exhibition booth Vale Base Metals ('Providing Mineral Security') 2025—menghadirkan dinding display melengkung, taman vertikal hijau, grafis ruang, serta area lounge konsultasi VIP.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• 3D Exhibition Booth Architecture\n• Spatial & Biophilic Wall Design\n• Environmental Graphics & Signage\n• VIP Consultation Lounge Layout\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/vale-base-metals-exhibition-booth-2025\n\nSedang merencanakan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"BOOTH\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "Vale Base Metals — Exhibition Booth & Spatial Design 2025 — Bespoke architectural exhibition pavilion for Vale Base Metals ('Providing Mineral Security'), integrating a curved nickel-pellet display wall, vertical living botanical garden, and illuminated consultation arch. Explore the full case study on our official website: https://website-wtk.vercel.app/work/vale-base-metals-exhibition-booth-2025 DM \"BOOTH\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "Vale Base Metals — Exhibition Booth & Spatial Design 2025\nKlien: Vale Base Metals · Branding & Identity (2025)\n\nPT Warna Timur Kreasindo merancang paviliun pameran arsitektural Vale Base Metals ('Providing Mineral Security') 2025—menghadirkan dinding display mineral melengkung, taman vertikal biofilik, grafis ruang, serta lounge konsultasi VIP.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• 3D Exhibition Booth Architecture\n• Spatial & Biophilic Wall Design\n• Environmental Graphics & Signage\n• VIP Consultation Lounge Layout\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/vale-base-metals-exhibition-booth-2025\n\nIngin mendiskusikan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"BOOTH\" ke @warnatimurkreasindo.",
+      "caption_en": "Vale Base Metals — Exhibition Booth & Spatial Design 2025 (Vale Base Metals, 2025) — Bespoke architectural exhibition pavilion for Vale Base Metals ('Providing Mineral Security'), integrating a curved nickel-pellet display wall, vertical living botanical garden, and illuminated consultation arch. Full case study on our website: https://website-wtk.vercel.app/work/vale-base-metals-exhibition-booth-2025 DM \"BOOTH\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -984,7 +1005,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:28:51.174314+00:00"
+      "generated_at": "2026-12-27T06:00:18.403554+00:00"
     },
     {
       "index": 22,
@@ -995,10 +1016,10 @@
       "sector": "Mining, Energy & Natural Resources",
       "category": "Photography",
       "year": "2024",
-      "theme": "dark",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 6,
+      "slide_count": 8,
       "source_image_count": 8,
       "files": [
         "wtk_22_mining-exploration-field-photography_slide_01.jpg",
@@ -1006,7 +1027,9 @@
         "wtk_22_mining-exploration-field-photography_slide_03.jpg",
         "wtk_22_mining-exploration-field-photography_slide_04.jpg",
         "wtk_22_mining-exploration-field-photography_slide_05.jpg",
-        "wtk_22_mining-exploration-field-photography_slide_06.jpg"
+        "wtk_22_mining-exploration-field-photography_slide_06.jpg",
+        "wtk_22_mining-exploration-field-photography_slide_07.jpg",
+        "wtk_22_mining-exploration-field-photography_slide_08.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/22_mining-exploration-field-photography/wtk_22_mining-exploration-field-photography_slide_01.jpg",
@@ -1014,7 +1037,9 @@
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/22_mining-exploration-field-photography/wtk_22_mining-exploration-field-photography_slide_03.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/22_mining-exploration-field-photography/wtk_22_mining-exploration-field-photography_slide_04.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/22_mining-exploration-field-photography/wtk_22_mining-exploration-field-photography_slide_05.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/22_mining-exploration-field-photography/wtk_22_mining-exploration-field-photography_slide_06.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/22_mining-exploration-field-photography/wtk_22_mining-exploration-field-photography_slide_06.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/22_mining-exploration-field-photography/wtk_22_mining-exploration-field-photography_slide_07.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/22_mining-exploration-field-photography/wtk_22_mining-exploration-field-photography_slide_08.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/mining-exploration-field-photography",
       "deliverables": [
@@ -1023,8 +1048,8 @@
         "HSE & Field Team Portraiture",
         "High-Resolution Corporate Image Library"
       ],
-      "caption_id": "[PORTFOLIO WTK #22] Mining Exploration & Field Operations Photography\n\nTim produksi WTK melakukan peliputan fotografi industrial langsung di lokasi eksplorasi pertambangan—mendokumentasikan operasi helikopter, safety briefing, kru pengeboran, potret geolog, hingga gudang core logging untuk perpustakaan foto korporasi.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Industrial Field Documentary Photography\n• Aerial & Helicopter Operations Coverage\n• HSE & Field Team Portraiture\n• High-Resolution Corporate Image Library\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/mining-exploration-field-photography\n\nSedang merencanakan proyek photography untuk perusahaan atau brand Anda? Kirim DM \"FOTO\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "Mining Exploration & Field Operations Photography — On-location documentary and industrial photography capturing geological exploration, helicopter logistics, drilling crews, core logging warehouses, and field engineering teams across Indonesia. Explore the full case study on our official website: https://website-wtk.vercel.app/work/mining-exploration-field-photography DM \"FOTO\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "Mining Exploration & Field Operations Photography\nKlien: Corporate Mining & Exploration Operations · Photography (2024)\n\nTim produksi WTK melakukan peliputan fotografi industrial langsung di lokasi eksplorasi pertambangan—mendokumentasikan operasi helikopter, safety briefing, kru pengeboran, potret geolog, hingga gudang core logging untuk perpustakaan foto korporasi.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Industrial Field Documentary Photography\n• Aerial & Helicopter Operations Coverage\n• HSE & Field Team Portraiture\n• High-Resolution Corporate Image Library\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/mining-exploration-field-photography\n\nIngin mendiskusikan proyek photography untuk perusahaan atau brand Anda? Kirim DM \"FOTO\" ke @warnatimurkreasindo.",
+      "caption_en": "Mining Exploration & Field Operations Photography (Corporate Mining & Exploration Operations, 2024) — On-location documentary and industrial photography capturing geological exploration, helicopter logistics, drilling crews, core logging warehouses, and field engineering teams across Indonesia. Full case study on our website: https://website-wtk.vercel.app/work/mining-exploration-field-photography DM \"FOTO\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -1036,7 +1061,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:29:06.567223+00:00"
+      "generated_at": "2026-12-27T06:00:19.829525+00:00"
     },
     {
       "index": 23,
@@ -1047,22 +1072,24 @@
       "sector": "Heavy Engineering & Fabrication",
       "category": "Photography",
       "year": "2024",
-      "theme": "light",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 4,
+      "slide_count": 5,
       "source_image_count": 5,
       "files": [
         "wtk_23_industrial-fabrication-engineering-photography_slide_01.jpg",
         "wtk_23_industrial-fabrication-engineering-photography_slide_02.jpg",
         "wtk_23_industrial-fabrication-engineering-photography_slide_03.jpg",
-        "wtk_23_industrial-fabrication-engineering-photography_slide_04.jpg"
+        "wtk_23_industrial-fabrication-engineering-photography_slide_04.jpg",
+        "wtk_23_industrial-fabrication-engineering-photography_slide_05.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/23_industrial-fabrication-engineering-photography/wtk_23_industrial-fabrication-engineering-photography_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/23_industrial-fabrication-engineering-photography/wtk_23_industrial-fabrication-engineering-photography_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/23_industrial-fabrication-engineering-photography/wtk_23_industrial-fabrication-engineering-photography_slide_03.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/23_industrial-fabrication-engineering-photography/wtk_23_industrial-fabrication-engineering-photography_slide_04.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/23_industrial-fabrication-engineering-photography/wtk_23_industrial-fabrication-engineering-photography_slide_04.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/23_industrial-fabrication-engineering-photography/wtk_23_industrial-fabrication-engineering-photography_slide_05.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/industrial-fabrication-engineering-photography",
       "deliverables": [
@@ -1071,8 +1098,8 @@
         "Engineering Team Editorial Portraits",
         "Corporate Office Activity Photography"
       ],
-      "caption_id": "[PORTFOLIO WTK #23] Industrial Fabrication, Machinery & Corporate Photography\n\nUntuk HBSM Industrial Engineering, WTK memproduksi seri fotografi workshop fabrikasi, pengelasan presisi, perbaikan pompa industri, potret editorial tim engineering, hingga dokumentasi kolaborasi kantor.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Workshop & Welding Photography\n• Machinery & Pump Rebuild Documentation\n• Engineering Team Editorial Portraits\n• Corporate Office Activity Photography\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/industrial-fabrication-engineering-photography\n\nSedang merencanakan proyek photography untuk perusahaan atau brand Anda? Kirim DM \"FOTO\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "Industrial Fabrication, Machinery & Corporate Photography — High-contrast industrial photography capturing steel fabrication, welding craftsmanship, pump rebuild workshops, machinery engineering teams, and corporate office collaboration. Explore the full case study on our official website: https://website-wtk.vercel.app/work/industrial-fabrication-engineering-photography DM \"FOTO\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "Industrial Fabrication, Machinery & Corporate Photography\nKlien: HBSM Industrial Engineering · Photography (2024)\n\nUntuk HBSM Industrial Engineering, WTK memproduksi seri fotografi workshop fabrikasi baja, pengelasan presisi, perbaikan pompa industri, potret editorial tim engineering, hingga dokumentasi kolaborasi kantor.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Workshop & Welding Photography\n• Machinery & Pump Rebuild Documentation\n• Engineering Team Editorial Portraits\n• Corporate Office Activity Photography\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/industrial-fabrication-engineering-photography\n\nIngin mendiskusikan proyek photography untuk perusahaan atau brand Anda? Kirim DM \"FOTO\" ke @warnatimurkreasindo.",
+      "caption_en": "Industrial Fabrication, Machinery & Corporate Photography (HBSM Industrial Engineering, 2024) — High-contrast industrial photography capturing steel fabrication, welding craftsmanship, pump rebuild workshops, machinery engineering teams, and corporate office collaboration. Full case study on our website: https://website-wtk.vercel.app/work/industrial-fabrication-engineering-photography DM \"FOTO\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -1084,7 +1111,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:29:15.747690+00:00"
+      "generated_at": "2026-12-27T06:00:20.598613+00:00"
     },
     {
       "index": 24,
@@ -1095,24 +1122,22 @@
       "sector": "Beauty, Cosmetics & Consumer Goods",
       "category": "Photography",
       "year": "2024",
-      "theme": "dark",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 5,
+      "slide_count": 4,
       "source_image_count": 4,
       "files": [
         "wtk_24_commercial-product-studio-photography_slide_01.jpg",
         "wtk_24_commercial-product-studio-photography_slide_02.jpg",
         "wtk_24_commercial-product-studio-photography_slide_03.jpg",
-        "wtk_24_commercial-product-studio-photography_slide_04.jpg",
-        "wtk_24_commercial-product-studio-photography_slide_05.jpg"
+        "wtk_24_commercial-product-studio-photography_slide_04.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/24_commercial-product-studio-photography/wtk_24_commercial-product-studio-photography_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/24_commercial-product-studio-photography/wtk_24_commercial-product-studio-photography_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/24_commercial-product-studio-photography/wtk_24_commercial-product-studio-photography_slide_03.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/24_commercial-product-studio-photography/wtk_24_commercial-product-studio-photography_slide_04.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/24_commercial-product-studio-photography/wtk_24_commercial-product-studio-photography_slide_05.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/24_commercial-product-studio-photography/wtk_24_commercial-product-studio-photography_slide_04.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/commercial-product-studio-photography",
       "deliverables": [
@@ -1120,8 +1145,8 @@
         "Color-Accurate Product Retouching",
         "E-Commerce & Digital Campaign Assets"
       ],
-      "caption_id": "[PORTFOLIO WTK #24] Commercial Skincare & Beauty Product Photography\n\nPT Warna Timur Kreasindo mengarahkan pemotretan studio produk skincare dan kecantikan dengan pencahayaan presisi serta retouching akurat warna—siap untuk e-commerce, katalog ritel, dan kampanye iklan digital.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Commercial Studio Packshots\n• Color-Accurate Product Retouching\n• E-Commerce & Digital Campaign Assets\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/commercial-product-studio-photography\n\nSedang merencanakan proyek photography untuk perusahaan atau brand Anda? Kirim DM \"FOTO\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "Commercial Skincare & Beauty Product Photography — Crisp studio commercial packshot and texture-focused product photography for skincare, cosmetics, and personal care lines ready for e-commerce, digital ads, and retail catalogs. Explore the full case study on our official website: https://website-wtk.vercel.app/work/commercial-product-studio-photography DM \"FOTO\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "Commercial Skincare & Beauty Product Photography\nKlien: Consumer Beauty & Skincare Brands · Photography (2024)\n\nPT Warna Timur Kreasindo mengarahkan pemotretan studio produk skincare dan kecantikan dengan pencahayaan presisi serta retouching akurat warna—siap untuk e-commerce, katalog ritel, dan kampanye iklan digital.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Commercial Studio Packshots\n• Color-Accurate Product Retouching\n• E-Commerce & Digital Campaign Assets\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/commercial-product-studio-photography\n\nIngin mendiskusikan proyek photography untuk perusahaan atau brand Anda? Kirim DM \"FOTO\" ke @warnatimurkreasindo.",
+      "caption_en": "Commercial Skincare & Beauty Product Photography (Consumer Beauty & Skincare Brands, 2024) — Crisp studio commercial packshot and texture-focused product photography for skincare, cosmetics, and personal care lines ready for e-commerce, digital ads, and retail catalogs. Full case study on our website: https://website-wtk.vercel.app/work/commercial-product-studio-photography DM \"FOTO\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -1133,7 +1158,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:29:28.201116+00:00"
+      "generated_at": "2026-12-27T06:00:21.321467+00:00"
     },
     {
       "index": 25,
@@ -1144,8 +1169,8 @@
       "sector": "Sports & Institution",
       "category": "Videography",
       "year": "2024",
-      "theme": "dark",
-      "format": "feed_cinema_square",
+      "style": "pure_visual_full_bleed",
+      "format": "feed_square",
       "dimensions": "1080x1080",
       "slide_count": 1,
       "source_image_count": 1,
@@ -1163,8 +1188,8 @@
         "Color Grading",
         "Sound Design"
       ],
-      "caption_id": "[PORTFOLIO WTK #25] KONI Kota Bogor — Indoor Action Sport Film\n\nPT Warna Timur Kreasindo memproduksi film aksi berdurasi 60 detik untuk KONI Kota Bogor dengan sinematografi kontras tinggi, ritme penyuntingan cepat, color grading sinematik, dan desain suara perkusif untuk kanal resmi maupun layar arena.\n\nRuang lingkup pengerjaan:\n• Commercial & Corporate Film\n• Video Production\n• Cinematography\n• Color Grading\n• Sound Design\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/koni-kota-bogor-indoor-action-film\nTonton film lengkapnya di YouTube: https://www.youtube.com/watch?v=LwwsTJPuPTI\n\nSedang merencanakan proyek videography untuk perusahaan atau brand Anda? Kirim DM \"VIDEO\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "KONI Kota Bogor — Indoor Action Sport Film — High-contrast cinematic indoor action film capturing the discipline, intensity, and athletic spirit of KONI Kota Bogor athletes. Explore the full case study on our official website: https://website-wtk.vercel.app/work/koni-kota-bogor-indoor-action-film\nWatch the full film: https://www.youtube.com/watch?v=LwwsTJPuPTI DM \"VIDEO\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "KONI Kota Bogor — Indoor Action Sport Film\nKlien: KONI Kota Bogor · Videography (2024)\n\nPT Warna Timur Kreasindo memproduksi film aksi olahraga berdurasi 60 detik untuk KONI Kota Bogor dengan sinematografi pencahayaan dramatis, ritme penyuntingan cepat, color grading sinematik, dan desain suara perkusif.\n\nRuang lingkup pengerjaan:\n• Commercial & Corporate Film\n• Video Production\n• Cinematography\n• Color Grading\n• Sound Design\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/koni-kota-bogor-indoor-action-film\nTonton film lengkapnya: https://www.youtube.com/watch?v=LwwsTJPuPTI\n\nIngin mendiskusikan proyek videography untuk perusahaan atau brand Anda? Kirim DM \"VIDEO\" ke @warnatimurkreasindo.",
+      "caption_en": "KONI Kota Bogor — Indoor Action Sport Film (KONI Kota Bogor, 2024) — High-contrast cinematic indoor action film capturing the discipline, intensity, and athletic spirit of KONI Kota Bogor athletes. Full case study on our website: https://website-wtk.vercel.app/work/koni-kota-bogor-indoor-action-film\nWatch the full film: https://www.youtube.com/watch?v=LwwsTJPuPTI DM \"VIDEO\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -1176,7 +1201,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:29:30.732510+00:00"
+      "generated_at": "2026-12-27T06:00:21.440808+00:00"
     },
     {
       "index": 26,
@@ -1187,8 +1212,8 @@
       "sector": "Golf Apparel & Lifestyle",
       "category": "Videography",
       "year": "2024",
-      "theme": "dark",
-      "format": "feed_cinema_square",
+      "style": "pure_visual_full_bleed",
+      "format": "feed_square",
       "dimensions": "1080x1080",
       "slide_count": 1,
       "source_image_count": 1,
@@ -1205,8 +1230,8 @@
         "Digital Storytelling",
         "Color Grading"
       ],
-      "caption_id": "[PORTFOLIO WTK #26] Birdie — Brand Commercial & Product Film\n\nWTK memproduksi film komersial resmi Birdie dengan arahan visual gaya hidup golf kontemporer, detail material produk, dan color grading editorial yang selaras dengan materi pameran serta lookbook cetak Birdie.\n\nRuang lingkup pengerjaan:\n• Commercial & Corporate Film\n• Video Production\n• Digital Storytelling\n• Color Grading\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/birdie-brand-commercial-film\nTonton film lengkapnya di YouTube: https://www.youtube.com/watch?v=Q0Qm3BGFda0\n\nSedang merencanakan proyek videography untuk perusahaan atau brand Anda? Kirim DM \"VIDEO\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "Birdie — Brand Commercial & Product Film — Commercial brand film showcasing Birdie golf apparel and lifestyle identity through crisp cinematography and modern editorial pacing. Explore the full case study on our official website: https://website-wtk.vercel.app/work/birdie-brand-commercial-film\nWatch the full film: https://www.youtube.com/watch?v=Q0Qm3BGFda0 DM \"VIDEO\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "Birdie — Brand Commercial & Product Film\nKlien: Birdie · Videography (2024)\n\nWTK memproduksi film komersial resmi Birdie dengan arahan visual gaya hidup golf kontemporer, detail material produk, dan color grading editorial yang selaras dengan materi pameran serta lookbook cetak Birdie.\n\nRuang lingkup pengerjaan:\n• Commercial & Corporate Film\n• Video Production\n• Digital Storytelling\n• Color Grading\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/birdie-brand-commercial-film\nTonton film lengkapnya: https://www.youtube.com/watch?v=Q0Qm3BGFda0\n\nIngin mendiskusikan proyek videography untuk perusahaan atau brand Anda? Kirim DM \"VIDEO\" ke @warnatimurkreasindo.",
+      "caption_en": "Birdie — Brand Commercial & Product Film (Birdie, 2024) — Commercial brand film showcasing Birdie golf apparel and lifestyle identity through crisp cinematography and modern editorial pacing. Full case study on our website: https://website-wtk.vercel.app/work/birdie-brand-commercial-film\nWatch the full film: https://www.youtube.com/watch?v=Q0Qm3BGFda0 DM \"VIDEO\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -1218,7 +1243,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:29:32.869404+00:00"
+      "generated_at": "2026-12-27T06:00:21.557069+00:00"
     },
     {
       "index": 27,
@@ -1229,24 +1254,26 @@
       "sector": "Education & Academic Publishing",
       "category": "Editorial & Publication",
       "year": "2025",
-      "theme": "light",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 5,
+      "slide_count": 6,
       "source_image_count": 6,
       "files": [
         "wtk_27_elti-gramedia-english-curriculum-books_slide_01.jpg",
         "wtk_27_elti-gramedia-english-curriculum-books_slide_02.jpg",
         "wtk_27_elti-gramedia-english-curriculum-books_slide_03.jpg",
         "wtk_27_elti-gramedia-english-curriculum-books_slide_04.jpg",
-        "wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg"
+        "wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg",
+        "wtk_27_elti-gramedia-english-curriculum-books_slide_06.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_03.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_04.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_06.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books",
       "deliverables": [
@@ -1256,8 +1283,8 @@
         "Academic Interior Layout & Diagrams",
         "Print-Ready Prepress Production"
       ],
-      "caption_id": "[PORTFOLIO WTK #27] ELTI Gramedia — 49-Volume English Curriculum Publishing System\n\nUntuk ELTI Gramedia, PT Warna Timur Kreasindo merancang sistem sampul 49 volume, kode warna & punggung buku 7 jenjang, ilustrasi karakter & landmark kustom, tata letak isi akademik, hingga persiapan pracetak siap naik mesin.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• 49-Volume Cover Architecture\n• 7-Tier Color & Spine Coding System\n• Bespoke Character & Landmark Illustrations\n• Academic Interior Layout & Diagrams\n• Print-Ready Prepress Production\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books\n\nSedang merencanakan proyek editorial & publication untuk perusahaan atau brand Anda? Kirim DM \"EDITORIAL\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "ELTI Gramedia — 49-Volume English Curriculum Publishing System — End-to-end cover architecture, bespoke character illustration, color-coded progression system, and academic editorial layout across 49 English learning volumes from Kindergarten to TOEFL® Preparation. Explore the full case study on our official website: https://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books DM \"EDITORIAL\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "ELTI Gramedia — 49-Volume English Curriculum Publishing System\nKlien: ELTI Gramedia · Editorial & Publication (2025)\n\nUntuk ELTI Gramedia, PT Warna Timur Kreasindo merancang arsitektur sampul 49 jilid buku kurikulum bahasa Inggris dari TK hingga TOEFL®, kode warna & punggung buku 7 jenjang, ilustrasi karakter kustom, tata letak isi akademik, hingga persiapan pracetak.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• 49-Volume Cover Architecture\n• 7-Tier Color & Spine Coding System\n• Bespoke Character & Landmark Illustrations\n• Academic Interior Layout & Diagrams\n• Print-Ready Prepress Production\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books\n\nIngin mendiskusikan proyek editorial & publication untuk perusahaan atau brand Anda? Kirim DM \"EDITORIAL\" ke @warnatimurkreasindo.",
+      "caption_en": "ELTI Gramedia — 49-Volume English Curriculum Publishing System (ELTI Gramedia, 2025) — End-to-end cover architecture, bespoke character illustration, color-coded progression system, and academic editorial layout across 49 English learning volumes from Kindergarten to TOEFL® Preparation. Full case study on our website: https://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books DM \"EDITORIAL\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -1269,7 +1296,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:29:44.893670+00:00"
+      "generated_at": "2026-12-27T06:00:27.648081+00:00"
     },
     {
       "index": 28,
@@ -1280,24 +1307,26 @@
       "sector": "Mining, Renewable Energy & Corporate Publication",
       "category": "Editorial & Publication",
       "year": "2026",
-      "theme": "dark",
+      "style": "pure_visual_full_bleed",
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 5,
+      "slide_count": 6,
       "source_image_count": 4,
       "files": [
         "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_01.jpg",
         "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_02.jpg",
         "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_03.jpg",
         "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_04.jpg",
-        "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg"
+        "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg",
+        "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_06.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_03.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_04.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_06.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/stm-stg-cultural-heritage-desk-calendar-2027",
       "deliverables": [
@@ -1306,8 +1335,8 @@
         "Bilingual Cultural Storytelling & Editorial Layout",
         "Print-Ready Prepress & Packaging Specification"
       ],
-      "caption_id": "[PORTFOLIO WTK #28] PT Sumbawa Timur Mining & Geothermal — 2027 Cultural Heritage Desk Calendar\n\nPT Warna Timur Kreasindo merancang Kalender Meja Spiral A5 (26 halaman) 2027 untuk PT Sumbawa Timur Mining & PT Sumbawa Timur Geothermal bertema 'Khazanah Bumi Nggahi Rawi Pahu'—lengkap dengan 12 ilustrasi budaya kustom, narasi dwibahasa, dan spesifikasi pracetak.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• A5 Portrait Spiral Desk Calendar (26 Pages)\n• 12 Bespoke Indigo-Gold Cultural Illustrations\n• Bilingual Cultural Storytelling & Editorial Layout\n• Print-Ready Prepress & Packaging Specification\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/stm-stg-cultural-heritage-desk-calendar-2027\n\nSedang merencanakan proyek editorial & publication untuk perusahaan atau brand Anda? Kirim DM \"EDITORIAL\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-      "caption_en": "PT Sumbawa Timur Mining & Geothermal — 2027 Cultural Heritage Desk Calendar — Bespoke A5 portrait spiral-bound 2027 corporate desk calendar celebrating Dompu cultural heritage (Khazanah Bumi Nggahi Rawi Pahu) through 12 custom indigo-and-gold woodcut illustrations. Explore the full case study on our official website: https://website-wtk.vercel.app/work/stm-stg-cultural-heritage-desk-calendar-2027 DM \"EDITORIAL\" to @warnatimurkreasindo to start a conversation.",
+      "caption_id": "PT Sumbawa Timur Mining & Geothermal — 2027 Cultural Heritage Desk Calendar\nKlien: PT Sumbawa Timur Mining & PT Sumbawa Timur Geothermal · Editorial & Publication (2026)\n\nPT Warna Timur Kreasindo merancang Kalender Meja Spiral A5 (26 halaman) 2027 untuk PT Sumbawa Timur Mining & PT Sumbawa Timur Geothermal bertema 'Khazanah Bumi Nggahi Rawi Pahu'—menghadirkan 12 ilustrasi budaya Dompu bergaya cukil kayu indigo-emas, narasi dwibahasa, dan spesifikasi pracetak.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• A5 Portrait Spiral Desk Calendar (26 Pages)\n• 12 Bespoke Indigo-Gold Cultural Illustrations\n• Bilingual Cultural Storytelling & Editorial Layout\n• Print-Ready Prepress & Packaging Specification\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/stm-stg-cultural-heritage-desk-calendar-2027\n\nIngin mendiskusikan proyek editorial & publication untuk perusahaan atau brand Anda? Kirim DM \"EDITORIAL\" ke @warnatimurkreasindo.",
+      "caption_en": "PT Sumbawa Timur Mining & Geothermal — 2027 Cultural Heritage Desk Calendar (PT Sumbawa Timur Mining & PT Sumbawa Timur Geothermal, 2026) — Bespoke A5 portrait spiral-bound 2027 corporate desk calendar celebrating Dompu cultural heritage (Khazanah Bumi Nggahi Rawi Pahu) through 12 custom indigo-and-gold woodcut illustrations. Full case study on our website: https://website-wtk.vercel.app/work/stm-stg-cultural-heritage-desk-calendar-2027 DM \"EDITORIAL\" to @warnatimurkreasindo.",
       "hashtags": [
         "#WarnaTimurKreasindo",
         "#CreativeInnovationSpace",
@@ -1319,7 +1348,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-26T18:29:56.480674+00:00"
+      "generated_at": "2026-12-27T06:00:33.488341+00:00"
     }
   ]
 }

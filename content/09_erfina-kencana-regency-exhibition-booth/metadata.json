@@ -7,16 +7,16 @@
   "sector": "Property & Real Estate",
   "category": "Branding & Identity",
   "year": "2023",
-  "theme": "light",
-  "format": "feed_portrait",
-  "dimensions": "1080x1350",
+  "style": "pure_visual_full_bleed",
+  "format": "feed_square",
+  "dimensions": "1080x1080",
   "slide_count": 1,
   "source_image_count": 1,
   "files": [
-    "wtk_09_erfina-kencana-regency-exhibition-booth_feed_4x5.jpg"
+    "wtk_09_erfina-kencana-regency-exhibition-booth_feed_1x1.jpg"
   ],
   "public_urls": [
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/09_erfina-kencana-regency-exhibition-booth/wtk_09_erfina-kencana-regency-exhibition-booth_feed_4x5.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/09_erfina-kencana-regency-exhibition-booth/wtk_09_erfina-kencana-regency-exhibition-booth_feed_1x1.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/erfina-kencana-regency-exhibition-booth",
   "deliverables": [
@@ -24,8 +24,8 @@
     "Spatial & Environmental Graphics",
     "Property Display & Consultation Zone"
   ],
-  "caption_id": "[PORTFOLIO WTK #09] Erfina Kencana Regency — Property Exhibition Booth\n\nPT Warna Timur Kreasindo merancang custom mall exhibition booth dan grafis ruang untuk Erfina Kencana Regency—memadukan area display hunian dengan zona konsultasi yang nyaman di tengah atrium mal.\n\nRuang lingkup pengerjaan:\n• Custom Mall Exhibition Booth\n• Spatial & Environmental Graphics\n• Property Display & Consultation Zone\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/erfina-kencana-regency-exhibition-booth\n\nSedang merencanakan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"BOOTH\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-  "caption_en": "Erfina Kencana Regency — Property Exhibition Booth — Custom mall atrium exhibition booth and spatial branding for Erfina Kencana Regency residential property showcase in Indonesia. Explore the full case study on our official website: https://website-wtk.vercel.app/work/erfina-kencana-regency-exhibition-booth DM \"BOOTH\" to @warnatimurkreasindo to start a conversation.",
+  "caption_id": "Erfina Kencana Regency — Property Exhibition Booth\nKlien: Erfina Kencana Regency · Branding & Identity (2023)\n\nPT Warna Timur Kreasindo merancang custom mall exhibition booth dan grafis ruang untuk Erfina Kencana Regency—memadukan area display hunian dengan zona konsultasi di tengah atrium mal.\n\nRuang lingkup pengerjaan:\n• Custom Mall Exhibition Booth\n• Spatial & Environmental Graphics\n• Property Display & Consultation Zone\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/erfina-kencana-regency-exhibition-booth\n\nIngin mendiskusikan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"BOOTH\" ke @warnatimurkreasindo.",
+  "caption_en": "Erfina Kencana Regency — Property Exhibition Booth (Erfina Kencana Regency, 2023) — Custom mall atrium exhibition booth and spatial branding for Erfina Kencana Regency residential property showcase in Indonesia. Full case study on our website: https://website-wtk.vercel.app/work/erfina-kencana-regency-exhibition-booth DM \"BOOTH\" to @warnatimurkreasindo.",
   "hashtags": [
     "#WarnaTimurKreasindo",
     "#CreativeInnovationSpace",
@@ -37,5 +37,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-26T18:27:32.678669+00:00"
+  "generated_at": "2026-12-27T05:59:24.610192+00:00"
 }

@@ -1,11 +1,11 @@
 ====================================================================
 PT WARNA TIMUR KREASINDO (@warnatimurkreasindo)
-WEBSITE WTK 1 PORTFOLIO SOCIAL PACK — PROYEK #08 / 28
+WEBSITE WTK 1 PORTFOLIO SOCIAL PACK (PURE VISUAL) — PROYEK #08 / 28
 ====================================================================
 Judul Proyek : Bank Indonesia — Anugerah Jurnalistik Digital Signage
 Klien        : Bank Indonesia
 Kategori     : Corporate Communication (2023)
-Format IG    : FEED_PORTRAIT (1 slide · 1080x1350 sRGB JPEG)
+Format IG    : FEED_PORTRAIT (1 slide · 1080x1350 sRGB JPEG · Pure Visual Full-Bleed)
 Website WTK  : https://website-wtk.vercel.app/work/bank-indonesia-anugerah-jurnalistik
 Status       : review (AUTO_PUBLISH=false · Manual Posting)
 
@@ -13,9 +13,10 @@ LINK DOWNLOAD HP (RAW GITHUB HTTPS):
 Feed Image: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/08_bank-indonesia-anugerah-jurnalistik/wtk_08_bank-indonesia-anugerah-jurnalistik_feed_4x5.jpg
 
 --------------------------------------------------------------------
-CAPTION INDONESIA (SIAP COPY-PASTE)
+CAPTION INDONESIA (SIAP COPY-PASTE — SEMUA TEKS DI CAPTION)
 --------------------------------------------------------------------
-[PORTFOLIO WTK #08] Bank Indonesia — Anugerah Jurnalistik Digital Signage
+Bank Indonesia — Anugerah Jurnalistik Digital Signage
+Klien: Bank Indonesia · Corporate Communication (2023)
 
 Untuk program Anugerah Jurnalistik Bank Indonesia, WTK merancang key visual utama serta tampilan digital signage totem dan materi komunikasi acara yang selaras dengan karakter resmi institusi.
 
@@ -27,11 +28,11 @@ Ruang lingkup pengerjaan:
 Lihat studi kasus & galeri lengkapnya di website resmi WTK:
 https://website-wtk.vercel.app/work/bank-indonesia-anugerah-jurnalistik
 
-Sedang merencanakan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM "EVENT" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.
+Ingin mendiskusikan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM "EVENT" ke @warnatimurkreasindo.
 
 #WarnaTimurKreasindo #CreativeInnovationSpace #CorporateCommunication #DigitalSignage #KeyVisual #EventBranding #PortfolioWTK
 
 --------------------------------------------------------------------
 ENGLISH COPY (OPSIONAL)
 --------------------------------------------------------------------
-Bank Indonesia — Anugerah Jurnalistik Digital Signage — Key visual design and freestanding digital totem presentation for Bank Indonesia's Anugerah Jurnalistik corporate awards program. Explore the full case study on our official website: https://website-wtk.vercel.app/work/bank-indonesia-anugerah-jurnalistik DM "EVENT" to @warnatimurkreasindo to start a conversation.
+Bank Indonesia — Anugerah Jurnalistik Digital Signage (Bank Indonesia, 2023) — Key visual design and freestanding digital totem presentation for Bank Indonesia's Anugerah Jurnalistik corporate awards program. Full case study on our website: https://website-wtk.vercel.app/work/bank-indonesia-anugerah-jurnalistik DM "EVENT" to @warnatimurkreasindo.

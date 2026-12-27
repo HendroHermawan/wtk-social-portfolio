@@ -7,16 +7,18 @@
   "sector": "Industrial Automation & Technology",
   "category": "Corporate Communication",
   "year": "2023",
-  "theme": "dark",
-  "format": "feed_portrait",
+  "style": "pure_visual_full_bleed",
+  "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 1,
+  "slide_count": 2,
   "source_image_count": 1,
   "files": [
-    "wtk_12_omron-robotics-event-backwall_feed_4x5.jpg"
+    "wtk_12_omron-robotics-event-backwall_slide_01.jpg",
+    "wtk_12_omron-robotics-event-backwall_slide_02.jpg"
   ],
   "public_urls": [
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/12_omron-robotics-event-backwall/wtk_12_omron-robotics-event-backwall_feed_4x5.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/12_omron-robotics-event-backwall/wtk_12_omron-robotics-event-backwall_slide_01.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/12_omron-robotics-event-backwall/wtk_12_omron-robotics-event-backwall_slide_02.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/omron-robotics-event-backwall",
   "deliverables": [
@@ -24,8 +26,8 @@
     "Corporate Seminar Branding",
     "Large-Format Production Artwork"
   ],
-  "caption_id": "[PORTFOLIO WTK #12] OMRON — Industrial Robotics Event Backwall\n\nPT Warna Timur Kreasindo merancang identitas visual acara dan desain backwall panggung skala besar untuk seminar Industrial Robotics OMRON Indonesia—menjaga ketajaman pesan teknologi di ruang acara korporasi.\n\nRuang lingkup pengerjaan:\n• Event Backwall Design\n• Corporate Seminar Branding\n• Large-Format Production Artwork\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/omron-robotics-event-backwall\n\nSedang merencanakan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-  "caption_en": "OMRON — Industrial Robotics Event Backwall — Event visual identity and large-format stage backwall design for OMRON's industrial automation and robotics seminar. Explore the full case study on our official website: https://website-wtk.vercel.app/work/omron-robotics-event-backwall DM \"EVENT\" to @warnatimurkreasindo to start a conversation.",
+  "caption_id": "OMRON — Industrial Robotics Event Backwall\nKlien: OMRON Indonesia · Corporate Communication (2023)\n\nPT Warna Timur Kreasindo merancang identitas visual acara dan desain backwall panggung skala besar untuk seminar Industrial Robotics OMRON Indonesia—menjaga ketajaman pesan teknologi di ruang acara korporasi.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Event Backwall Design\n• Corporate Seminar Branding\n• Large-Format Production Artwork\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/omron-robotics-event-backwall\n\nIngin mendiskusikan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo.",
+  "caption_en": "OMRON — Industrial Robotics Event Backwall (OMRON Indonesia, 2023) — Event visual identity and large-format stage backwall design for OMRON's industrial automation and robotics seminar. Full case study on our website: https://website-wtk.vercel.app/work/omron-robotics-event-backwall DM \"EVENT\" to @warnatimurkreasindo.",
   "hashtags": [
     "#WarnaTimurKreasindo",
     "#CreativeInnovationSpace",
@@ -37,5 +39,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-26T18:27:47.804320+00:00"
+  "generated_at": "2026-12-27T05:59:25.600559+00:00"
 }

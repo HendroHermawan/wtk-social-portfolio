@@ -7,16 +7,18 @@
   "sector": "Environmental & Social Institution",
   "category": "Corporate Communication",
   "year": "2023",
-  "theme": "light",
-  "format": "feed_portrait",
+  "style": "pure_visual_full_bleed",
+  "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 1,
+  "slide_count": 2,
   "source_image_count": 1,
   "files": [
-    "wtk_13_samdhana-institute-jambore-nusantara_feed_4x5.jpg"
+    "wtk_13_samdhana-institute-jambore-nusantara_slide_01.jpg",
+    "wtk_13_samdhana-institute-jambore-nusantara_slide_02.jpg"
   ],
   "public_urls": [
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/13_samdhana-institute-jambore-nusantara/wtk_13_samdhana-institute-jambore-nusantara_feed_4x5.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/13_samdhana-institute-jambore-nusantara/wtk_13_samdhana-institute-jambore-nusantara_slide_01.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/13_samdhana-institute-jambore-nusantara/wtk_13_samdhana-institute-jambore-nusantara_slide_02.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/samdhana-institute-jambore-nusantara",
   "deliverables": [
@@ -24,8 +26,8 @@
     "Event Key Visual",
     "Standing Banners & Collateral"
   ],
-  "caption_id": "[PORTFOLIO WTK #13] The Samdhana Institute — Jambore Nusantara Stage & Event\n\nWTK mengerjakan desain main stage backdrop 5×3 meter, key visual utama, standing banner, dan kelengkapan visual acara Jambore Nusantara untuk The Samdhana Institute.\n\nRuang lingkup pengerjaan:\n• Main Stage Backdrop (5x3m)\n• Event Key Visual\n• Standing Banners & Collateral\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/samdhana-institute-jambore-nusantara\n\nSedang merencanakan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-  "caption_en": "The Samdhana Institute — Jambore Nusantara Stage & Event — Main stage backdrop and institutional event visual system for The Samdhana Institute's Jambore Nusantara gathering. Explore the full case study on our official website: https://website-wtk.vercel.app/work/samdhana-institute-jambore-nusantara DM \"EVENT\" to @warnatimurkreasindo to start a conversation.",
+  "caption_id": "The Samdhana Institute — Jambore Nusantara Stage & Event\nKlien: The Samdhana Institute · Corporate Communication (2023)\n\nWTK mengerjakan desain main stage backdrop 5×3 meter, key visual utama, standing banner, dan kelengkapan visual acara Jambore Nusantara untuk The Samdhana Institute.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Main Stage Backdrop (5x3m)\n• Event Key Visual\n• Standing Banners & Collateral\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/samdhana-institute-jambore-nusantara\n\nIngin mendiskusikan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM \"EVENT\" ke @warnatimurkreasindo.",
+  "caption_en": "The Samdhana Institute — Jambore Nusantara Stage & Event (The Samdhana Institute, 2023) — Main stage backdrop and institutional event visual system for The Samdhana Institute's Jambore Nusantara gathering. Full case study on our website: https://website-wtk.vercel.app/work/samdhana-institute-jambore-nusantara DM \"EVENT\" to @warnatimurkreasindo.",
   "hashtags": [
     "#WarnaTimurKreasindo",
     "#CreativeInnovationSpace",
@@ -37,5 +39,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-26T18:27:50.150403+00:00"
+  "generated_at": "2026-12-27T05:59:25.855139+00:00"
 }

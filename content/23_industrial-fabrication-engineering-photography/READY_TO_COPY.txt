@@ -1,11 +1,11 @@
 ====================================================================
 PT WARNA TIMUR KREASINDO (@warnatimurkreasindo)
-WEBSITE WTK 1 PORTFOLIO SOCIAL PACK — PROYEK #23 / 28
+WEBSITE WTK 1 PORTFOLIO SOCIAL PACK (PURE VISUAL) — PROYEK #23 / 28
 ====================================================================
 Judul Proyek : Industrial Fabrication, Machinery & Corporate Photography
 Klien        : HBSM Industrial Engineering
 Kategori     : Photography (2024)
-Format IG    : CAROUSEL (4 slide · 1080x1350 sRGB JPEG)
+Format IG    : CAROUSEL (5 slide · 1080x1350 sRGB JPEG · Pure Visual Full-Bleed)
 Website WTK  : https://website-wtk.vercel.app/work/industrial-fabrication-engineering-photography
 Status       : review (AUTO_PUBLISH=false · Manual Posting)
 
@@ -14,15 +14,17 @@ Slide 01: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/
 Slide 02: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/23_industrial-fabrication-engineering-photography/wtk_23_industrial-fabrication-engineering-photography_slide_02.jpg
 Slide 03: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/23_industrial-fabrication-engineering-photography/wtk_23_industrial-fabrication-engineering-photography_slide_03.jpg
 Slide 04: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/23_industrial-fabrication-engineering-photography/wtk_23_industrial-fabrication-engineering-photography_slide_04.jpg
+Slide 05: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/23_industrial-fabrication-engineering-photography/wtk_23_industrial-fabrication-engineering-photography_slide_05.jpg
 
 --------------------------------------------------------------------
-CAPTION INDONESIA (SIAP COPY-PASTE)
+CAPTION INDONESIA (SIAP COPY-PASTE — SEMUA TEKS DI CAPTION)
 --------------------------------------------------------------------
-[PORTFOLIO WTK #23] Industrial Fabrication, Machinery & Corporate Photography
+Industrial Fabrication, Machinery & Corporate Photography
+Klien: HBSM Industrial Engineering · Photography (2024)
 
-Untuk HBSM Industrial Engineering, WTK memproduksi seri fotografi workshop fabrikasi, pengelasan presisi, perbaikan pompa industri, potret editorial tim engineering, hingga dokumentasi kolaborasi kantor.
+Untuk HBSM Industrial Engineering, WTK memproduksi seri fotografi workshop fabrikasi baja, pengelasan presisi, perbaikan pompa industri, potret editorial tim engineering, hingga dokumentasi kolaborasi kantor.
 
-Geser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.
+Geser untuk melihat rangkaian visual pengerjaannya secara utuh.
 
 Ruang lingkup pengerjaan:
 • Workshop & Welding Photography
@@ -33,11 +35,11 @@ Ruang lingkup pengerjaan:
 Lihat studi kasus & galeri lengkapnya di website resmi WTK:
 https://website-wtk.vercel.app/work/industrial-fabrication-engineering-photography
 
-Sedang merencanakan proyek photography untuk perusahaan atau brand Anda? Kirim DM "FOTO" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.
+Ingin mendiskusikan proyek photography untuk perusahaan atau brand Anda? Kirim DM "FOTO" ke @warnatimurkreasindo.
 
 #WarnaTimurKreasindo #CreativeInnovationSpace #IndustrialPhotography #Fabrication #EngineeringPhotography #CompanyProfilePhoto #PortfolioWTK
 
 --------------------------------------------------------------------
 ENGLISH COPY (OPSIONAL)
 --------------------------------------------------------------------
-Industrial Fabrication, Machinery & Corporate Photography — High-contrast industrial photography capturing steel fabrication, welding craftsmanship, pump rebuild workshops, machinery engineering teams, and corporate office collaboration. Explore the full case study on our official website: https://website-wtk.vercel.app/work/industrial-fabrication-engineering-photography DM "FOTO" to @warnatimurkreasindo to start a conversation.
+Industrial Fabrication, Machinery & Corporate Photography (HBSM Industrial Engineering, 2024) — High-contrast industrial photography capturing steel fabrication, welding craftsmanship, pump rebuild workshops, machinery engineering teams, and corporate office collaboration. Full case study on our website: https://website-wtk.vercel.app/work/industrial-fabrication-engineering-photography DM "FOTO" to @warnatimurkreasindo.

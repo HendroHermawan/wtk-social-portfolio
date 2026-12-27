@@ -7,20 +7,18 @@
   "sector": "Hospitality & Architectural Signage",
   "category": "Branding & Identity",
   "year": "2023",
-  "theme": "light",
+  "style": "pure_visual_full_bleed",
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 3,
+  "slide_count": 2,
   "source_image_count": 2,
   "files": [
     "wtk_15_hospitality-wood-brass-sign-system_slide_01.jpg",
-    "wtk_15_hospitality-wood-brass-sign-system_slide_02.jpg",
-    "wtk_15_hospitality-wood-brass-sign-system_slide_03.jpg"
+    "wtk_15_hospitality-wood-brass-sign-system_slide_02.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_01.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_02.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_03.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/15_hospitality-wood-brass-sign-system/wtk_15_hospitality-wood-brass-sign-system_slide_02.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/hospitality-wood-brass-sign-system",
   "deliverables": [
@@ -28,8 +26,8 @@
     "Custom Pictogram Family",
     "Material & Fabrication Specification"
   ],
-  "caption_id": "[PORTFOLIO WTK #15] Hospitality Wayfinding — Wood & Brushed Brass Sign System\n\nPT Warna Timur Kreasindo merancang sistem penunjuk arah (wayfinding sign system) lengkap dengan keluarga piktogram kustom dan spesifikasi material kayu gelap serta plat kuningan untuk area resor dan perhotelan.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Wayfinding Sign System Design\n• Custom Pictogram Family\n• Material & Fabrication Specification\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/hospitality-wood-brass-sign-system\n\nSedang merencanakan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"SIGNAGE\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-  "caption_en": "Hospitality Wayfinding — Wood & Brushed Brass Sign System — Bespoke architectural wayfinding signage system crafted in dark mahogany wood grain and brushed brass plaques for premium Indonesian hospitality spaces. Explore the full case study on our official website: https://website-wtk.vercel.app/work/hospitality-wood-brass-sign-system DM \"SIGNAGE\" to @warnatimurkreasindo to start a conversation.",
+  "caption_id": "Hospitality Wayfinding — Wood & Brushed Brass Sign System\nKlien: Hospitality & Resort Wayfinding · Branding & Identity (2023)\n\nPT Warna Timur Kreasindo merancang sistem penunjuk arah (wayfinding sign system) lengkap dengan keluarga piktogram kustom dan spesifikasi material kayu mahoni gelap serta plat kuningan brushed untuk area resor dan perhotelan.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Wayfinding Sign System Design\n• Custom Pictogram Family\n• Material & Fabrication Specification\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/hospitality-wood-brass-sign-system\n\nIngin mendiskusikan proyek branding & identity untuk perusahaan atau brand Anda? Kirim DM \"SIGNAGE\" ke @warnatimurkreasindo.",
+  "caption_en": "Hospitality Wayfinding — Wood & Brushed Brass Sign System (Hospitality & Resort Wayfinding, 2023) — Bespoke architectural wayfinding signage system crafted in dark mahogany wood grain and brushed brass plaques for premium Indonesian hospitality spaces. Full case study on our website: https://website-wtk.vercel.app/work/hospitality-wood-brass-sign-system DM \"SIGNAGE\" to @warnatimurkreasindo.",
   "hashtags": [
     "#WarnaTimurKreasindo",
     "#CreativeInnovationSpace",
@@ -41,5 +39,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-26T18:28:04.820371+00:00"
+  "generated_at": "2026-12-27T05:59:38.035994+00:00"
 }

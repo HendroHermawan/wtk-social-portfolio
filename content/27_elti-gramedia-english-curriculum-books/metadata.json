@@ -7,24 +7,26 @@
   "sector": "Education & Academic Publishing",
   "category": "Editorial & Publication",
   "year": "2025",
-  "theme": "light",
+  "style": "pure_visual_full_bleed",
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 5,
+  "slide_count": 6,
   "source_image_count": 6,
   "files": [
     "wtk_27_elti-gramedia-english-curriculum-books_slide_01.jpg",
     "wtk_27_elti-gramedia-english-curriculum-books_slide_02.jpg",
     "wtk_27_elti-gramedia-english-curriculum-books_slide_03.jpg",
     "wtk_27_elti-gramedia-english-curriculum-books_slide_04.jpg",
-    "wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg"
+    "wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg",
+    "wtk_27_elti-gramedia-english-curriculum-books_slide_06.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_01.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_02.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_03.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_04.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_06.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books",
   "deliverables": [
@@ -34,8 +36,8 @@
     "Academic Interior Layout & Diagrams",
     "Print-Ready Prepress Production"
   ],
-  "caption_id": "[PORTFOLIO WTK #27] ELTI Gramedia — 49-Volume English Curriculum Publishing System\n\nUntuk ELTI Gramedia, PT Warna Timur Kreasindo merancang sistem sampul 49 volume, kode warna & punggung buku 7 jenjang, ilustrasi karakter & landmark kustom, tata letak isi akademik, hingga persiapan pracetak siap naik mesin.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• 49-Volume Cover Architecture\n• 7-Tier Color & Spine Coding System\n• Bespoke Character & Landmark Illustrations\n• Academic Interior Layout & Diagrams\n• Print-Ready Prepress Production\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books\n\nSedang merencanakan proyek editorial & publication untuk perusahaan atau brand Anda? Kirim DM \"EDITORIAL\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-  "caption_en": "ELTI Gramedia — 49-Volume English Curriculum Publishing System — End-to-end cover architecture, bespoke character illustration, color-coded progression system, and academic editorial layout across 49 English learning volumes from Kindergarten to TOEFL® Preparation. Explore the full case study on our official website: https://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books DM \"EDITORIAL\" to @warnatimurkreasindo to start a conversation.",
+  "caption_id": "ELTI Gramedia — 49-Volume English Curriculum Publishing System\nKlien: ELTI Gramedia · Editorial & Publication (2025)\n\nUntuk ELTI Gramedia, PT Warna Timur Kreasindo merancang arsitektur sampul 49 jilid buku kurikulum bahasa Inggris dari TK hingga TOEFL®, kode warna & punggung buku 7 jenjang, ilustrasi karakter kustom, tata letak isi akademik, hingga persiapan pracetak.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• 49-Volume Cover Architecture\n• 7-Tier Color & Spine Coding System\n• Bespoke Character & Landmark Illustrations\n• Academic Interior Layout & Diagrams\n• Print-Ready Prepress Production\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books\n\nIngin mendiskusikan proyek editorial & publication untuk perusahaan atau brand Anda? Kirim DM \"EDITORIAL\" ke @warnatimurkreasindo.",
+  "caption_en": "ELTI Gramedia — 49-Volume English Curriculum Publishing System (ELTI Gramedia, 2025) — End-to-end cover architecture, bespoke character illustration, color-coded progression system, and academic editorial layout across 49 English learning volumes from Kindergarten to TOEFL® Preparation. Full case study on our website: https://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books DM \"EDITORIAL\" to @warnatimurkreasindo.",
   "hashtags": [
     "#WarnaTimurKreasindo",
     "#CreativeInnovationSpace",
@@ -47,5 +49,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-26T18:29:44.893670+00:00"
+  "generated_at": "2026-12-27T06:00:27.648081+00:00"
 }

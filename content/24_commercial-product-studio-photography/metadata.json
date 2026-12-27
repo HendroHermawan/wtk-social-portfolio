@@ -7,24 +7,22 @@
   "sector": "Beauty, Cosmetics & Consumer Goods",
   "category": "Photography",
   "year": "2024",
-  "theme": "dark",
+  "style": "pure_visual_full_bleed",
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 5,
+  "slide_count": 4,
   "source_image_count": 4,
   "files": [
     "wtk_24_commercial-product-studio-photography_slide_01.jpg",
     "wtk_24_commercial-product-studio-photography_slide_02.jpg",
     "wtk_24_commercial-product-studio-photography_slide_03.jpg",
-    "wtk_24_commercial-product-studio-photography_slide_04.jpg",
-    "wtk_24_commercial-product-studio-photography_slide_05.jpg"
+    "wtk_24_commercial-product-studio-photography_slide_04.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/24_commercial-product-studio-photography/wtk_24_commercial-product-studio-photography_slide_01.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/24_commercial-product-studio-photography/wtk_24_commercial-product-studio-photography_slide_02.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/24_commercial-product-studio-photography/wtk_24_commercial-product-studio-photography_slide_03.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/24_commercial-product-studio-photography/wtk_24_commercial-product-studio-photography_slide_04.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/24_commercial-product-studio-photography/wtk_24_commercial-product-studio-photography_slide_05.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/24_commercial-product-studio-photography/wtk_24_commercial-product-studio-photography_slide_04.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/commercial-product-studio-photography",
   "deliverables": [
@@ -32,8 +30,8 @@
     "Color-Accurate Product Retouching",
     "E-Commerce & Digital Campaign Assets"
   ],
-  "caption_id": "[PORTFOLIO WTK #24] Commercial Skincare & Beauty Product Photography\n\nPT Warna Timur Kreasindo mengarahkan pemotretan studio produk skincare dan kecantikan dengan pencahayaan presisi serta retouching akurat warna—siap untuk e-commerce, katalog ritel, dan kampanye iklan digital.\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya.\n\nRuang lingkup pengerjaan:\n• Commercial Studio Packshots\n• Color-Accurate Product Retouching\n• E-Commerce & Digital Campaign Assets\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/commercial-product-studio-photography\n\nSedang merencanakan proyek photography untuk perusahaan atau brand Anda? Kirim DM \"FOTO\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.",
-  "caption_en": "Commercial Skincare & Beauty Product Photography — Crisp studio commercial packshot and texture-focused product photography for skincare, cosmetics, and personal care lines ready for e-commerce, digital ads, and retail catalogs. Explore the full case study on our official website: https://website-wtk.vercel.app/work/commercial-product-studio-photography DM \"FOTO\" to @warnatimurkreasindo to start a conversation.",
+  "caption_id": "Commercial Skincare & Beauty Product Photography\nKlien: Consumer Beauty & Skincare Brands · Photography (2024)\n\nPT Warna Timur Kreasindo mengarahkan pemotretan studio produk skincare dan kecantikan dengan pencahayaan presisi serta retouching akurat warna—siap untuk e-commerce, katalog ritel, dan kampanye iklan digital.\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh.\n\nRuang lingkup pengerjaan:\n• Commercial Studio Packshots\n• Color-Accurate Product Retouching\n• E-Commerce & Digital Campaign Assets\n\nLihat studi kasus & galeri lengkapnya di website resmi WTK:\nhttps://website-wtk.vercel.app/work/commercial-product-studio-photography\n\nIngin mendiskusikan proyek photography untuk perusahaan atau brand Anda? Kirim DM \"FOTO\" ke @warnatimurkreasindo.",
+  "caption_en": "Commercial Skincare & Beauty Product Photography (Consumer Beauty & Skincare Brands, 2024) — Crisp studio commercial packshot and texture-focused product photography for skincare, cosmetics, and personal care lines ready for e-commerce, digital ads, and retail catalogs. Full case study on our website: https://website-wtk.vercel.app/work/commercial-product-studio-photography DM \"FOTO\" to @warnatimurkreasindo.",
   "hashtags": [
     "#WarnaTimurKreasindo",
     "#CreativeInnovationSpace",
@@ -45,5 +43,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-26T18:29:28.201116+00:00"
+  "generated_at": "2026-12-27T06:00:21.321467+00:00"
 }

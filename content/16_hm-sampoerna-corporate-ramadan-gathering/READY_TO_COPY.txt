@@ -1,23 +1,27 @@
 ====================================================================
 PT WARNA TIMUR KREASINDO (@warnatimurkreasindo)
-WEBSITE WTK 1 PORTFOLIO SOCIAL PACK — PROYEK #16 / 28
+WEBSITE WTK 1 PORTFOLIO SOCIAL PACK (PURE VISUAL) — PROYEK #16 / 28
 ====================================================================
 Judul Proyek : PT HM Sampoerna Tbk. — Buka Puasa Bersama Media Stage Design
 Klien        : PT HM Sampoerna Tbk.
 Kategori     : Corporate Communication (2019)
-Format IG    : FEED_PORTRAIT (1 slide · 1080x1350 sRGB JPEG)
+Format IG    : CAROUSEL (2 slide · 1080x1350 sRGB JPEG · Pure Visual Full-Bleed)
 Website WTK  : https://website-wtk.vercel.app/work/hm-sampoerna-corporate-ramadan-gathering
 Status       : review (AUTO_PUBLISH=false · Manual Posting)
 
 LINK DOWNLOAD HP (RAW GITHUB HTTPS):
-Feed Image: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/16_hm-sampoerna-corporate-ramadan-gathering/wtk_16_hm-sampoerna-corporate-ramadan-gathering_feed_4x5.jpg
+Slide 01: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/16_hm-sampoerna-corporate-ramadan-gathering/wtk_16_hm-sampoerna-corporate-ramadan-gathering_slide_01.jpg
+Slide 02: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/16_hm-sampoerna-corporate-ramadan-gathering/wtk_16_hm-sampoerna-corporate-ramadan-gathering_slide_02.jpg
 
 --------------------------------------------------------------------
-CAPTION INDONESIA (SIAP COPY-PASTE)
+CAPTION INDONESIA (SIAP COPY-PASTE — SEMUA TEKS DI CAPTION)
 --------------------------------------------------------------------
-[PORTFOLIO WTK #16] PT HM Sampoerna Tbk. — Buka Puasa Bersama Media Stage Design
+PT HM Sampoerna Tbk. — Buka Puasa Bersama Media Stage Design
+Klien: PT HM Sampoerna Tbk. · Corporate Communication (2019)
 
 WTK menyiapkan desain backdrop panggung ballroom skala besar serta arahan visual acara Buka Puasa Bersama Media PT HM Sampoerna Tbk. di Jakarta lengkap hingga artwork siap produksi.
+
+Geser untuk melihat rangkaian visual pengerjaannya secara utuh.
 
 Ruang lingkup pengerjaan:
 • Large-Format Ballroom Stage Backdrop
@@ -27,11 +31,11 @@ Ruang lingkup pengerjaan:
 Lihat studi kasus & galeri lengkapnya di website resmi WTK:
 https://website-wtk.vercel.app/work/hm-sampoerna-corporate-ramadan-gathering
 
-Sedang merencanakan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM "EVENT" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo.
+Ingin mendiskusikan proyek corporate communication untuk perusahaan atau brand Anda? Kirim DM "EVENT" ke @warnatimurkreasindo.
 
 #WarnaTimurKreasindo #CreativeInnovationSpace #BallroomStage #CorporateEvent #EventDesign #VisualDirection #PortfolioWTK
 
 --------------------------------------------------------------------
 ENGLISH COPY (OPSIONAL)
 --------------------------------------------------------------------
-PT HM Sampoerna Tbk. — Buka Puasa Bersama Media Stage Design — Large-format ballroom stage backdrop and corporate event visual environment for PT HM Sampoerna Tbk.'s Buka Puasa Bersama Media in Jakarta. Explore the full case study on our official website: https://website-wtk.vercel.app/work/hm-sampoerna-corporate-ramadan-gathering DM "EVENT" to @warnatimurkreasindo to start a conversation.
+PT HM Sampoerna Tbk. — Buka Puasa Bersama Media Stage Design (PT HM Sampoerna Tbk., 2019) — Large-format ballroom stage backdrop and corporate event visual environment for PT HM Sampoerna Tbk.'s Buka Puasa Bersama Media in Jakarta. Full case study on our website: https://website-wtk.vercel.app/work/hm-sampoerna-corporate-ramadan-gathering DM "EVENT" to @warnatimurkreasindo.

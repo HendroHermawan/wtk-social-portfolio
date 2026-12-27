@@ -1,648 +1,690 @@
 #!/usr/bin/env python3
-"""Build 1-to-1 Instagram Feed & Carousel portfolio packs for ALL 28 published projects in Website-WTK.
+"""Build 1-to-1 Pure-Visual Full-Bleed Instagram Feed & Carousel packs for ALL 28 Website-WTK projects.
 
-Follows the `wtk-website-portfolio-social` skill (100% Free / Rp 0):
-- Source of truth: HendroHermawan/Website-WTK/data/cms-content.json + public/images/wtk/
-- 1 Project = 1 Content Pack (exact real photos, zero crop, zero fabricated metrics/claims)
-- Adaptive formats & dimensions:
-    * Multi-photo projects (2-8 images) -> 1080x1350 (4:5) Portrait Carousel (3-6 slides)
-    * Single-photo non-video projects   -> 1080x1350 (4:5) Portrait Editorial Feed
-    * Videography film projects         -> 1080x1080 (1:1) Dark Cinema Square Feed
-- Website-to-Instagram visual continuity:
-    * Alternates Website-WTK Light Editorial (#F7F6F3) and Deep Editorial Dark (#0E0E0D)
-    * Unified WTK Set A spectrum hairline (#2EB0E0 -> #D83832 -> #F4D414) & Set A logos ONLY
-- Tailored Indonesian main caption + aligned English copy + Website-WTK link + hashtags per project
-- AUTO_PUBLISH=false (status="review" until owner confirms manual posting)
+Follows the updated `wtk-website-portfolio-social` skill (v2 — Pure Visual + Tactile Studio Mockups, Rp 0):
+- ZERO overlay text, ZERO pills, ZERO buttons, ZERO progress dots, ZERO boxed frames.
+- 100% full-bleed edge-to-edge visuals (1080x1350 4:5 Portrait or 1080x1080 1:1 Square).
+- Flat/non-mockup sheets (calendars, promo cards, signage plaques, decal art, collateral boards)
+  are automatically staged into photorealistic sunlit travertine / walnut / dark-slate studio mockups.
+- Wide 16:9 booths & stages become Seamless 2-Slide Full-Bleed Panoramas (Left + Right 1080x1350).
+- All storytelling, credits, deliverables, Website-WTK deep link, and DM CTA live in READY_TO_COPY.txt.
 """
 
 from __future__ import annotations
 
 import base64
-import html
 import io
 import json
-import mimetypes
 import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from PIL import Image
+from PIL import Image, ImageEnhance, ImageFilter
 from playwright.sync_api import sync_playwright
 
 WORKSPACE = Path("/home/antigravity")
 WEBSITE_REPO = WORKSPACE / "HendroHermawan/Website-WTK"
 PORTFOLIO_REPO = WORKSPACE / "HendroHermawan/wtk-social-portfolio"
-FONTS_DIR = WORKSPACE / "assets/fonts"
-LOGO_LIGHT = WORKSPACE / "knowledge_base/references/WTK_SHOWREAL/WTK_FC@4x.png"
-LOGO_DARK = WORKSPACE / "knowledge_base/references/WTK_SHOWREAL/WTK_FC_White Letter@4x.png"
 WEBSITE_BASE_URL = "https://website-wtk.vercel.app/work"
 RAW_BASE_URL = "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main"
 
-# Curated 100% factual Indonesian copy per Website-WTK project slug (no fabricated metrics/claims)
+# Curated 100% factual Indonesian copy per Website-WTK project slug
 ID_COPY: dict[str, dict[str, Any]] = {
     "bni-loyalty-golf-tournament": {
-        "hook_id": "Identitas turnamen golf korporasi yang menyatu dari panggung utama hingga merchandise peserta.",
         "brief_id": "PT Warna Timur Kreasindo merancang sistem identitas acara yang utuh untuk BNI Asset Management Golf Tournament 2022 di Sentul Highlands Golf Club—menyatukan curved backdrop, meja registrasi, polo & apparel, hingga merchandise eksklusif peserta.",
         "cta_kw": "EVENT",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#EventBranding", "#BNIAssetManagement", "#GolfTournament", "#BrandIdentity", "#PortfolioWTK"],
     },
     "birdie-exhibition-booth-commercial-photography": {
-        "hook_id": "Menyatukan ruang pameran 3×3m, pop-up counter, dan fotografi lookbook komersial dalam satu karakter brand.",
-        "brief_id": "Untuk koleksi urban backpack Birdie, WTK menghadirkan booth pameran 3×3m, pop-up activation counter, serta seri fotografi lifestyle komersial 16:9 yang siap digunakan untuk lookbook, pameran, dan kampanye digital.",
+        "brief_id": "Untuk koleksi urban backpack Birdie, PT Warna Timur Kreasindo menghadirkan booth pameran 3×3m, pop-up activation counter, serta seri fotografi lifestyle komersial yang digunakan untuk lookbook, pameran, dan kampanye digital.",
         "cta_kw": "BOOTH",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#ExhibitionBooth", "#CommercialPhotography", "#Lookbook", "#ProductPhotography", "#PortfolioWTK"],
     },
     "pt-masmindo-dwi-area-corporate-identity": {
-        "hook_id": "Satu identitas korporasi yang konsisten dari signage lobi hingga armada operasional lapangan.",
-        "brief_id": "PT Warna Timur Kreasindo membangun implementasi identitas visual menyeluruh untuk PT Masmindo Dwi Area (MDA)—mencakup wall signage lobi, booth pameran, template media sosial, stationery eksekutif, perlengkapan safety, dan livery kendaraan operasional.",
+        "brief_id": "PT Warna Timur Kreasindo membangun implementasi identitas visual menyeluruh untuk PT Masmindo Dwi Area (MDA)—mencakup wall signage lobi, booth pameran, sistem media sosial, stationery eksekutif, perlengkapan safety, dan livery kendaraan operasional.",
         "cta_kw": "BRAND",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#CorporateIdentity", "#MiningBranding", "#FleetBranding", "#ExhibitionDesign", "#PortfolioWTK"],
     },
     "one-six-two-brand-identity-apparel": {
-        "hook_id": "Identitas streetwear tegas dari signage fasad hingga grafis apparel, skateboard deck, dan kemasan kirim.",
-        "brief_id": "Untuk ONE SIX TWO, WTK merancang sistem identitas brand yang berani—diterapkan pada signage gedung, emblem emboss, grid kampanye media sosial, grafis apparel, papan skateboard, hingga packaging dan lakban bermerek.",
+        "brief_id": "Untuk ONE SIX TWO, WTK merancang sistem identitas streetwear yang berani—diterapkan pada signage gedung, emblem emboss, kampanye media sosial, grafis apparel, papan skateboard, hingga packaging dan lakban bermerek.",
         "cta_kw": "BRAND",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#BrandIdentity", "#StreetwearBranding", "#PackagingDesign", "#SocialCampaign", "#PortfolioWTK"],
     },
     "aspgi-golf-superintendent-seminar-identity": {
-        "hook_id": "Seluruh perangkat visual seminar nasional dirancang dalam satu sistem yang rapi dan berwibawa.",
         "brief_id": "WTK dipercaya menangani identitas visual acara Asosiasi Superintendent Padang Golf Indonesia (ASPGI), mencakup backdrop panggung ballroom, buku prosiding, sertifikat, brosur, topi, apparel, tote bag, serta lanyard peserta resmi.",
         "cta_kw": "EVENT",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#EventIdentity", "#StageBackdrop", "#CorporateEvent", "#PrintCollateral", "#PortfolioWTK"],
     },
     "pdam-tirta-pakuan-corporate-calendars": {
-        "hook_id": "Kalender korporasi berkarakter melalui fotografi editorial karyawan dan sentuhan ilustrasi cat air.",
-        "brief_id": "PT Warna Timur Kreasindo merancang Kalender Meja 20×20 cm dan Kalender Dinding dwi-bulanan 40×60 cm untuk PDAM Tirta Pakuan Kota Bogor—memadukan pemotretan editorial tim, olahan visual cat air, dan tata letak siap cetak yang rapi.",
+        "brief_id": "PT Warna Timur Kreasindo merancang Kalender Meja 20×20 cm dan Kalender Dinding dwi-bulanan 40×60 cm untuk PDAM Tirta Pakuan Kota Bogor—memadukan pemotretan editorial tim, olahan visual cat air, dan tata letak siap cetak.",
         "cta_kw": "EDITORIAL",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#CorporateCalendar", "#EditorialDesign", "#PrintPublication", "#Bogor", "#PortfolioWTK"],
     },
     "bri-sustainability-report-2021": {
-        "hook_id": "Menerjemahkan komitmen ESG korporasi ke dalam publikasi laporan keberlanjutan yang jernih dan berkelas.",
-        "brief_id": "WTK mengerjakan desain editorial dan tata letak publikasi eksekutif untuk Sustainability Report 2021 PT Bank Rakyat Indonesia (Persero) Tbk.—menghadirkan struktur baca yang teratur dan penceritaan visual ESG yang mudah dipahami.",
+        "brief_id": "WTK mengerjakan desain editorial dan tata letak publikasi eksekutif untuk Sustainability Report 2021 PT Bank Rakyat Indonesia (Persero) Tbk.—menghadirkan struktur baca yang teratur dan penceritaan visual ESG yang jernih.",
         "cta_kw": "COMPRO",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#SustainabilityReport", "#EditorialDesign", "#CorporatePublication", "#ESGCommunication", "#PortfolioWTK"],
     },
     "bank-indonesia-anugerah-jurnalistik": {
-        "hook_id": "Key visual kelembagaan dan digital signage totem yang tegas untuk ajang penghargaan tingkat nasional.",
         "brief_id": "Untuk program Anugerah Jurnalistik Bank Indonesia, WTK merancang key visual utama serta tampilan digital signage totem dan materi komunikasi acara yang selaras dengan karakter resmi institusi.",
         "cta_kw": "EVENT",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#CorporateCommunication", "#DigitalSignage", "#KeyVisual", "#EventBranding", "#PortfolioWTK"],
     },
     "erfina-kencana-regency-exhibition-booth": {
-        "hook_id": "Booth pameran atrium mal yang dirancang untuk menarik perhatian dan memudahkan sesi konsultasi properti.",
-        "brief_id": "PT Warna Timur Kreasindo merancang custom mall exhibition booth dan grafis ruang untuk Erfina Kencana Regency—memadukan area display hunian dengan zona konsultasi yang nyaman di tengah atrium mal.",
+        "brief_id": "PT Warna Timur Kreasindo merancang custom mall exhibition booth dan grafis ruang untuk Erfina Kencana Regency—memadukan area display hunian dengan zona konsultasi di tengah atrium mal.",
         "cta_kw": "BOOTH",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#ExhibitionBooth", "#PropertyBranding", "#SpatialDesign", "#BoothDesign", "#PortfolioWTK"],
     },
     "perumda-pasar-pakuan-jaya-environmental-graphics": {
-        "hook_id": "Menghidupkan ruang kantor dan koridor instansi melalui grafis lingkungan dan seri fotografi tematik.",
-        "brief_id": "WTK menata interior environmental graphics kantor pusat Perumda Pasar Pakuan Jaya Kota Bogor—meliputi grafis dinding lobi resepsionis, panel visi-misi, seri fotografi tematik berbingkai, hingga garis grafis dan penunjuk arah koridor.",
+        "brief_id": "WTK menata interior environmental graphics kantor pusat Perumda Pasar Pakuan Jaya Kota Bogor—meliputi grafis dinding lobi resepsionis, panel visi-misi, seri fotografi tematik berbingkai, hingga grafis dan penunjuk arah koridor.",
         "cta_kw": "SPATIAL",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#EnvironmentalGraphics", "#OfficeBranding", "#Wayfinding", "#SpatialDesign", "#PortfolioWTK"],
     },
     "royal-hotel-bogor-lounge-bar-spatial": {
-        "hook_id": "Atmosfer ruang hospitality modern yang hangat lewat konsep bar counter kustom dan tata cahaya terarah.",
-        "brief_id": "Untuk area lounge Royal Hotel Bogor, PT Warna Timur Kreasindo mengembangkan konsep desain spasial hospitality, custom bar counter, serta arahan material dan pencahayaan interior yang elegan.",
+        "brief_id": "Untuk area lounge Royal Hotel Bogor, PT Warna Timur Kreasindo mengembangkan konsep desain spasial hospitality, custom bar counter, serta arahan material dan pencahayaan interior yang hangat dan modern.",
         "cta_kw": "SPATIAL",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#HospitalityDesign", "#InteriorConcept", "#SpatialDesign", "#Bogor", "#PortfolioWTK"],
     },
     "omron-robotics-event-backwall": {
-        "hook_id": "Backwall seminar otomasi industri yang bersih, tajam, dan siap produksi skala besar.",
         "brief_id": "PT Warna Timur Kreasindo merancang identitas visual acara dan desain backwall panggung skala besar untuk seminar Industrial Robotics OMRON Indonesia—menjaga ketajaman pesan teknologi di ruang acara korporasi.",
         "cta_kw": "EVENT",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#EventBackwall", "#CorporateSeminar", "#IndustrialBranding", "#LargeFormatPrint", "#PortfolioWTK"],
     },
     "samdhana-institute-jambore-nusantara": {
-        "hook_id": "Panggung utama 5×3 meter dan sistem visual acara yang mengangkat semangat kebersamaan Nusantara.",
         "brief_id": "WTK mengerjakan desain main stage backdrop 5×3 meter, key visual utama, standing banner, dan kelengkapan visual acara Jambore Nusantara untuk The Samdhana Institute.",
         "cta_kw": "EVENT",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#StageDesign", "#EventVisual", "#KeyVisual", "#CorporateCommunication", "#PortfolioWTK"],
     },
     "pisangnoona-fnb-branding-social-content": {
-        "hook_id": "Visual F&B yang segar dan menggugah—menyatu dari menu akrilik kafe hingga kampanye promo Instagram.",
         "brief_id": "Untuk Pisangnoona Karawang, WTK merancang menu signage akrilik, flyer promosi meja A5, kartu visual foto produk, serta rangkaian konten promo Instagram Story & Feed yang seragam.",
         "cta_kw": "FNB",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#FnBBranding", "#MenuDesign", "#SocialMediaCampaign", "#UMKMNaikKelas", "#PortfolioWTK"],
     },
     "hospitality-wood-brass-sign-system": {
-        "hook_id": "Sistem wayfinding kayu mahoni dan kuningan brushed yang mempertegas kelas ruang hospitality.",
-        "brief_id": "PT Warna Timur Kreasindo merancang sistem penunjuk arah (wayfinding sign system) lengkap dengan keluarga piktogram kustom dan spesifikasi material kayu gelap serta plat kuningan untuk area resor dan perhotelan.",
+        "brief_id": "PT Warna Timur Kreasindo merancang sistem penunjuk arah (wayfinding sign system) lengkap dengan keluarga piktogram kustom dan spesifikasi material kayu mahoni gelap serta plat kuningan brushed untuk area resor dan perhotelan.",
         "cta_kw": "SIGNAGE",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#Wayfinding", "#SignSystem", "#HospitalityBranding", "#SpatialDesign", "#PortfolioWTK"],
     },
     "hm-sampoerna-corporate-ramadan-gathering": {
-        "hook_id": "Tata visual panggung ballroom yang hangat dan formal untuk agenda silaturahmi media korporasi.",
         "brief_id": "WTK menyiapkan desain backdrop panggung ballroom skala besar serta arahan visual acara Buka Puasa Bersama Media PT HM Sampoerna Tbk. di Jakarta lengkap hingga artwork siap produksi.",
         "cta_kw": "EVENT",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#BallroomStage", "#CorporateEvent", "#EventDesign", "#VisualDirection", "#PortfolioWTK"],
     },
     "pt-yasunli-palm-hill-golf-cart-branding": {
-        "hook_id": "Penempatan brand industri di ruang out-of-home strategis lewat livery armada golf cart.",
         "brief_id": "PT Warna Timur Kreasindo menangani desain stiker kaca armada 80×20 cm, penempatan media luar ruang, hingga supervisi cetak dan pemasangan untuk branding golf cart PT Yasunli Abadi Utama Plastik di Palm Hill Golf Club Sentul.",
         "cta_kw": "BRANDING",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#FleetBranding", "#OOHAdvertising", "#BrandPlacement", "#IndustrialMarketing", "#PortfolioWTK"],
     },
     "sumbawa-timur-mining-world-environment-day-2022": {
-        "hook_id": "Kampanye keberlanjutan #OnlyOneEarth yang diterjemahkan ke plakat akrilik, apparel, dan tumbler ramah lingkungan.",
-        "brief_id": "Untuk peringatan World Environment Day 2022 PT Sumbawa Timur Mining, WTK merancang identitas visual ESG, plakat penghargaan akrilik melingkar, kaos kampanye, serta tumbler metalik kustom dalam tiga pilihan warna.",
+        "brief_id": "Untuk peringatan World Environment Day 2022 PT Sumbawa Timur Mining (#OnlyOneEarth), WTK merancang identitas visual ESG, plakat penghargaan akrilik melingkar, kaos kampanye, serta tumbler metalik kustom dalam tiga pilihan warna.",
         "cta_kw": "MERCH",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#ESGDesign", "#WorldEnvironmentDay", "#CorporateMerchandise", "#AwardPlaque", "#PortfolioWTK"],
     },
     "pt-sumbawa-timur-mining-corporate-identity": {
-        "hook_id": "Implementasi identitas brand terpadu 'Copper Powers Progress' lintas cetak, digital, seragam, hingga armada lapangan.",
-        "brief_id": "PT Warna Timur Kreasindo mengembangkan sistem identitas menyeluruh bagi PT Sumbawa Timur Mining (STM)—mencakup stationery eksekutif, sistem UI website, majalah editorial Bune Haba, visual media sosial, seragam & helm safety lapangan, hingga branding kendaraan operasional.",
+        "brief_id": "PT Warna Timur Kreasindo mengembangkan sistem identitas menyeluruh 'Copper Powers Progress' bagi PT Sumbawa Timur Mining (STM)—mencakup stationery eksekutif, sistem UI website, majalah editorial Bune Haba, visual media sosial, seragam & helm safety lapangan, hingga branding kendaraan operasional.",
         "cta_kw": "BRAND",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#BrandIdentity", "#CorporateBranding", "#MiningIndustry", "#EditorialMagazine", "#PortfolioWTK"],
     },
     "pt-sumbawa-timur-geothermal-corporate-identity": {
-        "hook_id": "Identitas energi bersih 'Nature Energizing Progress' yang menyatu di kantor, platform digital, hingga site operasional.",
-        "brief_id": "Untuk PT Sumbawa Timur Geothermal (STG), WTK menyusun sistem identitas korporasi end-to-end meliputi stationery, website & media sosial, seragam lapangan, rompi & helm HSE, livery kendaraan site, serta merchandise korporasi.",
+        "brief_id": "Untuk PT Sumbawa Timur Geothermal (STG) ('Nature Energizing Progress'), WTK menyusun sistem identitas korporasi end-to-end meliputi stationery, website & media sosial, seragam lapangan, rompi & helm HSE, livery kendaraan site, serta merchandise korporasi.",
         "cta_kw": "BRAND",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#CleanEnergyBranding", "#CorporateIdentity", "#GeothermalIndonesia", "#HSEBranding", "#PortfolioWTK"],
     },
     "vale-base-metals-exhibition-booth-2025": {
-        "hook_id": "Paviliun pameran arsitektural yang memadukan dinding display mineral, taman vertikal biofilik, dan lounge konsultasi.",
-        "brief_id": "PT Warna Timur Kreasindo merancang desain 3D exhibition booth Vale Base Metals ('Providing Mineral Security') 2025—menghadirkan dinding display melengkung, taman vertikal hijau, grafis ruang, serta area lounge konsultasi VIP.",
+        "brief_id": "PT Warna Timur Kreasindo merancang paviliun pameran arsitektural Vale Base Metals ('Providing Mineral Security') 2025—menghadirkan dinding display mineral melengkung, taman vertikal biofilik, grafis ruang, serta lounge konsultasi VIP.",
         "cta_kw": "BOOTH",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#ExhibitionBooth", "#3DBoothDesign", "#BiophilicDesign", "#MiningExhibition", "#PortfolioWTK"],
     },
     "mining-exploration-field-photography": {
-        "hook_id": "Fotografi dokumenter lapangan yang menangkap presisi eksplorasi geologi, logistik helikopter, dan tim HSE.",
         "brief_id": "Tim produksi WTK melakukan peliputan fotografi industrial langsung di lokasi eksplorasi pertambangan—mendokumentasikan operasi helikopter, safety briefing, kru pengeboran, potret geolog, hingga gudang core logging untuk perpustakaan foto korporasi.",
         "cta_kw": "FOTO",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#IndustrialPhotography", "#MiningPhotography", "#CorporateDocumentary", "#FieldProduction", "#PortfolioWTK"],
     },
     "industrial-fabrication-engineering-photography": {
-        "hook_id": "Menangkap ketangguhan rekayasa baja, percikan pengelasan, dan keahlian tim teknik dengan standar editorial.",
-        "brief_id": "Untuk HBSM Industrial Engineering, WTK memproduksi seri fotografi workshop fabrikasi, pengelasan presisi, perbaikan pompa industri, potret editorial tim engineering, hingga dokumentasi kolaborasi kantor.",
+        "brief_id": "Untuk HBSM Industrial Engineering, WTK memproduksi seri fotografi workshop fabrikasi baja, pengelasan presisi, perbaikan pompa industri, potret editorial tim engineering, hingga dokumentasi kolaborasi kantor.",
         "cta_kw": "FOTO",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#IndustrialPhotography", "#Fabrication", "#EngineeringPhotography", "#CompanyProfilePhoto", "#PortfolioWTK"],
     },
     "commercial-product-studio-photography": {
-        "hook_id": "Packshot komersial bersih dengan akurasi warna dan tekstur untuk mengangkat kelas produk kecantikan & skincare.",
         "brief_id": "PT Warna Timur Kreasindo mengarahkan pemotretan studio produk skincare dan kecantikan dengan pencahayaan presisi serta retouching akurat warna—siap untuk e-commerce, katalog ritel, dan kampanye iklan digital.",
         "cta_kw": "FOTO",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#ProductPhotography", "#SkincarePhotography", "#CommercialStudio", "#Packshot", "#PortfolioWTK"],
     },
     "koni-kota-bogor-indoor-action-film": {
-        "hook_id": "Film aksi olahraga berkonsep pencahayaan dramatis yang menangkap disiplin dan energi atlet KONI Kota Bogor.",
-        "brief_id": "PT Warna Timur Kreasindo memproduksi film aksi berdurasi 60 detik untuk KONI Kota Bogor dengan sinematografi kontras tinggi, ritme penyuntingan cepat, color grading sinematik, dan desain suara perkusif untuk kanal resmi maupun layar arena.",
+        "brief_id": "PT Warna Timur Kreasindo memproduksi film aksi olahraga berdurasi 60 detik untuk KONI Kota Bogor dengan sinematografi pencahayaan dramatis, ritme penyuntingan cepat, color grading sinematik, dan desain suara perkusif.",
         "cta_kw": "VIDEO",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#VideoProduction", "#SportFilm", "#Cinematography", "#KONIKotaBogor", "#PortfolioWTK"],
     },
     "birdie-brand-commercial-film": {
-        "hook_id": "Film komersial modern yang menerjemahkan karakter apparel dan gaya hidup golf Birdie ke dalam gerak sinematik.",
         "brief_id": "WTK memproduksi film komersial resmi Birdie dengan arahan visual gaya hidup golf kontemporer, detail material produk, dan color grading editorial yang selaras dengan materi pameran serta lookbook cetak Birdie.",
         "cta_kw": "VIDEO",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#BrandFilm", "#CommercialVideo", "#VideoProduction", "#GolfLifestyle", "#PortfolioWTK"],
     },
     "elti-gramedia-english-curriculum-books": {
-        "hook_id": "Satu arsitektur penerbitan yang menyatukan 49 jilid buku kurikulum bahasa Inggris dari TK hingga TOEFL®.",
-        "brief_id": "Untuk ELTI Gramedia, PT Warna Timur Kreasindo merancang sistem sampul 49 volume, kode warna & punggung buku 7 jenjang, ilustrasi karakter & landmark kustom, tata letak isi akademik, hingga persiapan pracetak siap naik mesin.",
+        "brief_id": "Untuk ELTI Gramedia, PT Warna Timur Kreasindo merancang arsitektur sampul 49 jilid buku kurikulum bahasa Inggris dari TK hingga TOEFL®, kode warna & punggung buku 7 jenjang, ilustrasi karakter kustom, tata letak isi akademik, hingga persiapan pracetak.",
         "cta_kw": "EDITORIAL",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#BookDesign", "#EditorialIllustration", "#PublishingSystem", "#ELTIGramedia", "#PortfolioWTK"],
     },
     "stm-stg-cultural-heritage-desk-calendar-2027": {
-        "hook_id": "Merayakan warisan budaya Dompu lewat 12 ilustrasi cukil kayu indigo-emas dalam kalender meja korporasi 2027.",
-        "brief_id": "PT Warna Timur Kreasindo merancang Kalender Meja Spiral A5 (26 halaman) 2027 untuk PT Sumbawa Timur Mining & PT Sumbawa Timur Geothermal bertema 'Khazanah Bumi Nggahi Rawi Pahu'—lengkap dengan 12 ilustrasi budaya kustom, narasi dwibahasa, dan spesifikasi pracetak.",
+        "brief_id": "PT Warna Timur Kreasindo merancang Kalender Meja Spiral A5 (26 halaman) 2027 untuk PT Sumbawa Timur Mining & PT Sumbawa Timur Geothermal bertema 'Khazanah Bumi Nggahi Rawi Pahu'—menghadirkan 12 ilustrasi budaya Dompu bergaya cukil kayu indigo-emas, narasi dwibahasa, dan spesifikasi pracetak.",
         "cta_kw": "EDITORIAL",
         "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#CorporateCalendar", "#CulturalIllustration", "#EditorialDesign", "#DompuHeritage", "#PortfolioWTK"],
     },
 }
 
 
-def _uri(path: Path) -> str:
-    mime, _ = mimetypes.guess_type(str(path))
-    return f"data:{mime or 'application/octet-stream'};base64,{base64.b64encode(path.read_bytes()).decode('ascii')}"
+# ---------------------------------------------------------------------------
+# Pure-Visual Image Primitives & Real Studio Surface Textures
+# ---------------------------------------------------------------------------
+
+def _img_uri(im: Image.Image, q: int = 95) -> str:
+    buf = io.BytesIO()
+    im.convert("RGB").save(buf, format="JPEG", quality=q, subsampling=0)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode("ascii")
 
 
-def _fonts_css() -> str:
-    rows = [
-        ("Plus Jakarta Sans", FONTS_DIR / "PlusJakartaSans.ttf", "200 800", "normal"),
-        ("Instrument Serif", FONTS_DIR / "InstrumentSerif-Regular.ttf", "400", "normal"),
-        ("Instrument Serif", FONTS_DIR / "InstrumentSerif-Italic.ttf", "400", "italic"),
-        ("IBM Plex Mono", FONTS_DIR / "IBMPlexMono-Regular.ttf", "400", "normal"),
-        ("IBM Plex Mono", FONTS_DIR / "IBMPlexMono-Medium.ttf", "500", "normal"),
-    ]
-    return "\n".join(
-        f"@font-face{{font-family:'{f}';src:url('{_uri(p)}') format('truetype');font-weight:{w};font-style:{s};font-display:block;}}"
-        for f, p, w, s in rows
-        if p.is_file()
+def _load_surface_textures() -> dict[str, str]:
+    """Harvest clean, genuine studio tabletop textures from Website-WTK's real photos."""
+    cal_dir = WEBSITE_REPO / "public/images/wtk/portfolio/stm-calendar-2027"
+    mda_dir = WEBSITE_REPO / "public/images/wtk/portfolio/mda"
+    out: dict[str, str] = {}
+
+    def _tile_seamless(path: Path, box: tuple[int, int, int, int], contrast: float = 1.04) -> str:
+        with Image.open(path) as raw:
+            patch = raw.convert("RGB").crop(box)
+        pw, ph = patch.size
+        slab = Image.new("RGB", (pw * 2, ph * 2))
+        slab.paste(patch, (0, 0))
+        slab.paste(patch.transpose(Image.Transpose.FLIP_LEFT_RIGHT), (pw, 0))
+        slab.paste(patch.transpose(Image.Transpose.FLIP_TOP_BOTTOM), (0, ph))
+        slab.paste(patch.transpose(Image.Transpose.ROTATE_180), (pw, ph))
+        slab = slab.resize((1080, 1350), Image.Resampling.LANCZOS)
+        slab = ImageEnhance.Contrast(slab).enhance(contrast)
+        return _img_uri(slab, q=92)
+
+    # Pure uninterrupted warm travertine stone (strictly inside stone area, zero oak edge)
+    out["travertine"] = _tile_seamless(cal_dir / "01-stm-cal2027-cover.jpg", (180, 690, 510, 890), contrast=1.05)
+    # Pure rich warm walnut tabletop grain
+    out["walnut"] = _tile_seamless(cal_dir / "03-stm-cal2027-tambora-lakey.jpg", (20, 680, 310, 880), contrast=1.05)
+    # Deep architectural dark textured slate wall
+    out["slate"] = _tile_seamless(mda_dir / "01-mda-wall-logo-signage.jpg", (40, 480, 460, 860), contrast=1.06)
+    return out
+
+
+def crop_4x5(src: Path, x_frac: float = 0.5, top_trim_frac: float = 0.0) -> Image.Image:
+    """Pure 1080x1350 full-bleed real photo crop centered at x_frac (0.0=left, 0.5=center, 1.0=right)."""
+    with Image.open(src) as raw:
+        rgb = raw.convert("RGB")
+        w, h = rgb.size
+        if top_trim_frac > 0:
+            y_start = int(round(h * top_trim_frac))
+            rgb = rgb.crop((0, y_start, w, h))
+            w, h = rgb.size
+        target_r = 1080 / 1350
+        if (w / h) >= target_r:
+            cw = int(round(h * target_r))
+            xc = int(round(w * x_frac))
+            x0 = max(0, min(w - cw, xc - cw // 2))
+            cropped = rgb.crop((x0, 0, x0 + cw, h))
+        else:
+            ch = int(round(w / target_r))
+            y0 = max(0, (h - ch) // 2)
+            cropped = rgb.crop((0, y0, w, y0 + ch))
+        out = cropped.resize((1080, 1350), Image.Resampling.LANCZOS)
+        return ImageEnhance.Sharpness(out).enhance(1.12)
+
+
+def crop_1x1(src: Path, x_frac: float = 0.5) -> Image.Image:
+    """Pure 1080x1080 full-bleed square real photo crop."""
+    with Image.open(src) as raw:
+        rgb = raw.convert("RGB")
+        w, h = rgb.size
+        side = min(w, h)
+        xc = int(round(w * x_frac))
+        x0 = max(0, min(w - side, xc - side // 2))
+        y0 = max(0, (h - side) // 2)
+        cropped = rgb.crop((x0, y0, x0 + side, y0 + side))
+        out = cropped.resize((1080, 1080), Image.Resampling.LANCZOS)
+        return ImageEnhance.Sharpness(out).enhance(1.12)
+
+
+def panorama_2x_4x5(src: Path, left_x0: int | None = None, right_x1: int | None = None) -> list[Image.Image]:
+    """Seamless 2-slide full-bleed 4:5 panorama (2x 1080x1350 = 1440px of 1600px width, zero seam)."""
+    with Image.open(src) as raw:
+        rgb = raw.convert("RGB")
+        w, h = rgb.size
+        panel_w = int(round(h * (1080 / 1350)))  # 720 for 900h
+        total_w = panel_w * 2  # 1440
+        if left_x0 is not None:
+            x0 = max(0, min(w - total_w, left_x0))
+        elif right_x1 is not None:
+            x0 = max(0, min(w - total_w, right_x1 - total_w))
+        else:
+            x0 = max(0, (w - total_w) // 2)
+        im_l = rgb.crop((x0, 0, x0 + panel_w, h)).resize((1080, 1350), Image.Resampling.LANCZOS)
+        im_r = rgb.crop((x0 + panel_w, 0, x0 + total_w, h)).resize((1080, 1350), Image.Resampling.LANCZOS)
+        return [
+            ImageEnhance.Sharpness(im_l).enhance(1.10),
+            ImageEnhance.Sharpness(im_r).enhance(1.10),
+        ]
+
+
+def studio_extend_4x5(src: Path, pad_scale: float = 1.14, crop_box: tuple[int, int, int, int] | None = None) -> Image.Image:
+    """Seamlessly stage clean-background studio mockups (stationery, devices, uniforms, paper bags)
+    onto a spotless, zero-smear 1080x1350 studio cyclorama matching the photo's corner studio tones."""
+    with Image.open(src) as raw:
+        rgb = raw.convert("RGB")
+    if crop_box is not None:
+        rgb = rgb.crop(crop_box)
+    w, h = rgb.size
+    target_w, target_h = 1080, 1350
+
+    # Sample pure corner patches (top-left/right and bottom-left/right) to get clean studio wall & floor tones
+    def _avg_patch(bx0: int, by0: int, bx1: int, by1: int) -> tuple[int, int, int]:
+        p = rgb.crop((bx0, by0, bx1, by1)).resize((1, 1), Image.Resampling.BILINEAR)
+        return p.getpixel((0, 0))
+
+    tl = _avg_patch(6, 6, 28, 28)
+    tr = _avg_patch(w - 28, 6, w - 6, 28)
+    bl = _avg_patch(6, h - 28, 28, h - 6)
+    br = _avg_patch(w - 28, h - 28, w - 6, h - 6)
+    top_c = tuple((a + b) // 2 for a, b in zip(tl, tr))
+    bot_c = tuple((a + b) // 2 for a, b in zip(bl, br))
+
+    # Build smooth vertical studio cyclorama gradient (100% artifact-free, zero vertical streaks)
+    grad = Image.new("RGB", (1, target_h))
+    gpx = grad.load()
+    for y in range(target_h):
+        t = y / (target_h - 1)
+        gpx[0, y] = tuple(int(round(top_c[c] * (1 - t) + bot_c[c] * t)) for c in range(3))
+    canvas = grad.resize((target_w, target_h), Image.Resampling.BILINEAR)
+
+    scaled_w = int(round(target_w * pad_scale))
+    scaled_h = int(round(h * (scaled_w / w)))
+    core = rgb.resize((scaled_w, scaled_h), Image.Resampling.LANCZOS)
+    x_pos = (target_w - scaled_w) // 2
+    y_pos = (target_h - scaled_h) // 2
+
+    # Feather outer 24px top/bottom edges of core cleanly into the studio cyclorama
+    mask = Image.new("L", (scaled_w, scaled_h), 255)
+    mpx = mask.load()
+    fade = min(26, scaled_h // 10)
+    for y in range(fade):
+        v = int(255 * (y / fade))
+        for x in range(scaled_w):
+            mpx[x, y] = v
+            mpx[x, scaled_h - 1 - y] = v
+    canvas.paste(core, (x_pos, y_pos), mask)
+    return ImageEnhance.Sharpness(canvas).enhance(1.08)
+
+
+def _render_html(page: Any, html_str: str, size: tuple[int, int] = (1080, 1350)) -> Image.Image:
+    page.set_content(html_str, wait_until="load")
+    png = page.screenshot(type="png")
+    with Image.open(io.BytesIO(png)) as raw:
+        return raw.convert("RGB").resize(size, Image.Resampling.LANCZOS)
+
+
+def tactile_flatlay_grid(
+    page: Any,
+    cards: list[Image.Image],
+    cols: int,
+    rows: int,
+    surface_uri: str,
+    dark_surface: bool = False,
+    card_bg: str = "#FAF9F5",
+    card_pad: str = "7px",
+    obj_fit: str = "contain",
+    radius: str = "3px",
+    outer_pad: str = "34px 28px",
+    gap: str = "20px 18px",
+) -> Image.Image:
+    """Render extracted flat prints/plaques/cards onto a photorealistic sunlit studio flatlay surface."""
+    uris = [_img_uri(c, q=95) for c in cards]
+    tilts = [-0.32, 0.24, -0.18, 0.28, 0.20, -0.26, 0.22, -0.22, -0.24, 0.26, -0.16, 0.22]
+    tiles_html = "".join(
+        f"""<div class="card" style="transform:rotate({tilts[i % len(tilts)]}deg)">
+              <div class="sheet">
+                <img src="{u}"/>
+                <div class="sheen"></div>
+              </div>
+            </div>"""
+        for i, u in enumerate(uris)
+    )
+    edge_c1 = "#2E2E30" if dark_surface and card_bg == "#18181A" else "#E7E3D9"
+    edge_c2 = "#1B1B1D" if dark_surface and card_bg == "#18181A" else "#D2CCC0"
+    gobo_op = "0.24" if dark_surface else "0.30"
+    html_str = f"""<!DOCTYPE html><html><head><meta charset="utf-8"/><style>
+*{{box-sizing:border-box;margin:0;padding:0}}
+html,body{{width:1080px;height:1350px;overflow:hidden}}
+.scene{{
+  position:relative;width:1080px;height:1350px;overflow:hidden;
+  background-image:url('{surface_uri}');background-size:cover;background-position:center;
+}}
+.vig{{
+  position:absolute;inset:0;pointer-events:none;z-index:2;
+  background:
+    radial-gradient(ellipse 90% 85% at 30% 22%, rgba(255,248,232,{'0.08' if dark_surface else '0.20'}) 0%, transparent 58%),
+    radial-gradient(ellipse 95% 95% at 78% 84%, rgba(28,20,12,{'0.42' if dark_surface else '0.22'}) 0%, transparent 68%);
+}}
+.grid{{
+  position:relative;z-index:5;width:1080px;height:1350px;
+  padding:{outer_pad};
+  display:grid;
+  grid-template-columns:repeat({cols},minmax(0,1fr));
+  grid-template-rows:repeat({rows},minmax(0,1fr));
+  gap:{gap};
+}}
+.card{{display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;width:100%;height:100%}}
+.sheet{{
+  position:relative;width:100%;height:100%;min-width:0;min-height:0;
+  background:{card_bg};border-radius:{radius};padding:{card_pad};
+  box-shadow:
+    1px 1px 0px {edge_c1},
+    2px 2.5px 0px {edge_c2},
+    0px 2px 5px rgba(24,18,12,0.22),
+    10px 14px 24px rgba(28,18,10,0.24),
+    22px 28px 44px rgba(24,16,10,0.16);
+  overflow:hidden;
+}}
+.sheet img{{width:100%;height:100%;object-fit:{obj_fit};display:block;filter:contrast(1.03) saturate(1.04)}}
+.sheen{{position:absolute;inset:0;pointer-events:none;background:linear-gradient(132deg,rgba(255,253,245,0.16) 0%,transparent 44%,rgba(30,22,14,0.07) 100%)}}
+.gobo{{position:absolute;inset:0;pointer-events:none;z-index:12;mix-blend-mode:multiply;opacity:{gobo_op}}}
+.sun{{position:absolute;inset:0;pointer-events:none;z-index:13;background:linear-gradient(128deg,rgba(255,244,214,0.16) 0%,rgba(255,244,214,0.04) 36%,transparent 62%);mix-blend-mode:screen}}
+</style></head><body>
+<div class="scene">
+  <div class="vig"></div>
+  <div class="grid">{tiles_html}</div>
+  <svg class="gobo" viewBox="0 0 1080 1350" preserveAspectRatio="none">
+    <defs>
+      <filter id="b1"><feGaussianBlur stdDeviation="24"/></filter>
+      <filter id="b2"><feGaussianBlur stdDeviation="14"/></filter>
+    </defs>
+    <polygon points="-100,900 1180,260 1180,410 -100,1050" fill="#4A3826" opacity="0.26" filter="url(#b1)"/>
+    <polygon points="-100,1220 1180,690 1180,1450 -100,1450" fill="#3E2E1E" opacity="0.30" filter="url(#b1)"/>
+    <ellipse cx="990" cy="100" rx="210" ry="58" transform="rotate(-28 990 100)" fill="#403020" opacity="0.28" filter="url(#b2)"/>
+    <ellipse cx="70" cy="1265" rx="250" ry="66" transform="rotate(-22 70 1265)" fill="#403020" opacity="0.28" filter="url(#b2)"/>
+  </svg>
+  <div class="sun"></div>
+</div></body></html>"""
+    return _render_html(page, html_str, (1080, 1350))
+
+
+def tactile_single_board_mockup(
+    page: Any,
+    artwork: Image.Image,
+    surface_uri: str,
+    dark_surface: bool = False,
+    frame_bg: str = "#FAF9F5",
+    outer_pad: str = "64px 44px",
+    card_pad: str = "12px",
+) -> Image.Image:
+    """Mount a single flat artboard / decal / calendar spread onto a realistic studio presentation surface."""
+    return tactile_flatlay_grid(
+        page, [artwork], cols=1, rows=1, surface_uri=surface_uri,
+        dark_surface=dark_surface, card_bg=frame_bg, card_pad=card_pad,
+        obj_fit="contain", radius="6px", outer_pad=outer_pad, gap="0px",
     )
 
 
-def _theme_tokens(dark: bool) -> dict[str, str]:
-    if dark:
-        return {
-            "bg": "#0E0E0D",
-            "surface": "#181816",
-            "surface2": "rgba(255,255,255,0.05)",
-            "ink": "#F5F4F0",
-            "muted": "rgba(245,244,240,0.72)",
-            "subtle": "rgba(245,244,240,0.48)",
-            "border": "rgba(255,255,255,0.14)",
-            "frame_border": "rgba(255,255,255,0.18)",
-            "pill_bg": "rgba(255,255,255,0.07)",
-            "pill_ink": "#F5F4F0",
-            "accent": "#F4D414",
-            "accent_kicker": "#2EB0E0",
-            "cta_bg": "#F4D414",
-            "cta_ink": "#0E0E0D",
-            "cta_circle_bg": "#0E0E0D",
-            "cta_circle_ink": "#F4D414",
-            "dot_off": "rgba(255,255,255,0.24)",
-            "dot_on": "#F4D414",
-            "grid_line": "rgba(255,255,255,0.045)",
-            "glow": (
-                "radial-gradient(circle at 86% 14%, rgba(46,176,224,0.16) 0%, transparent 42%),"
-                "radial-gradient(circle at 12% 88%, rgba(216,56,50,0.12) 0%, transparent 44%)"
-            ),
-        }
-    return {
-        "bg": "#F7F6F3",
-        "surface": "#EFECE6",
-        "surface2": "#FFFFFF",
-        "ink": "#111111",
-        "muted": "#4B4B47",
-        "subtle": "#787872",
-        "border": "#DDD9CF",
-        "frame_border": "rgba(17,17,17,0.14)",
-        "pill_bg": "rgba(17,17,17,0.05)",
-        "pill_ink": "#111111",
-        "accent": "#D83832",
-        "accent_kicker": "#D83832",
-        "cta_bg": "#111111",
-        "cta_ink": "#FFFFFF",
-        "cta_circle_bg": "#F4D414",
-        "cta_circle_ink": "#111111",
-        "dot_off": "rgba(17,17,17,0.20)",
-        "dot_on": "#111111",
-        "grid_line": "rgba(17,17,17,0.045)",
-        "glow": (
-            "radial-gradient(circle at 88% 12%, rgba(244,212,20,0.14) 0%, transparent 42%),"
-            "radial-gradient(circle at 10% 88%, rgba(46,176,224,0.10) 0%, transparent 42%)"
-        ),
-    }
+def _slice_grid(src: Path, x_bounds: list[tuple[int, int]], y_bounds: list[tuple[int, int]]) -> list[Image.Image]:
+    with Image.open(src) as im:
+        rgb = im.convert("RGB")
+        return [rgb.crop((x0, y0, x1, y1)) for y0, y1 in y_bounds for x0, x1 in x_bounds]
 
 
-def _dots(active: int, total: int, t: dict[str, str]) -> str:
-    spans = []
-    for i in range(1, total + 1):
-        if i == active:
-            spans.append(f'<span style="height:8px;width:28px;border-radius:999px;background:{t["dot_on"]}"></span>')
-        else:
-            spans.append(f'<span style="height:8px;width:8px;border-radius:999px;background:{t["dot_off"]}"></span>')
-    return f'<div style="display:flex;align-items:center;gap:8px">{"".join(spans)}</div>'
+# ---------------------------------------------------------------------------
+# Bespoke Per-Project Slide Builders (ALL 28 PROJECTS — Pure Visual Full-Bleed)
+# ---------------------------------------------------------------------------
 
+def build_project_slides(slug: str, imgs: list[Path], page: Any, tex: dict[str, str]) -> tuple[str, str, list[Image.Image]]:
+    """Return (format_label, dims_str, list_of_PIL_images) tailored to each of the 28 Website-WTK projects."""
 
-def _common_head(w: int, h: int, fonts_css: str, t: dict[str, str]) -> str:
-    return f"""<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"/><style>
-{fonts_css}
-*{{box-sizing:border-box;margin:0;padding:0}}
-html,body{{width:{w}px;height:{h}px;overflow:hidden;font-family:'Plus Jakarta Sans',sans-serif;background:{t['bg']};color:{t['ink']};-webkit-font-smoothing:antialiased}}
-.stage{{position:relative;width:{w}px;height:{h}px;overflow:hidden;background:{t['bg']};background-image:{t['glow']}}}
-.spec{{position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,#2EB0E0 0%,#D83832 50%,#F4D414 100%);z-index:20}}
-.grid{{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient({t['grid_line']} 1px,transparent 1px),linear-gradient(90deg,{t['grid_line']} 1px,transparent 1px);background-size:72px 72px}}
-.wrap{{position:relative;z-index:5;width:100%;height:100%;padding:52px 68px 52px 68px;display:flex;flex-direction:column;justify-content:space-between}}
-.top{{display:flex;align-items:center;justify-content:space-between}}
-.logo{{height:54px;width:auto}}
-.pill-top{{font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:500;letter-spacing:0.12em;color:{t['pill_ink']};background:{t['pill_bg']};border:1px solid {t['border']};padding:8px 16px;border-radius:999px;text-transform:uppercase}}
-.photo-box{{width:944px;height:531px;border-radius:16px;overflow:hidden;border:1.5px solid {t['frame_border']};background:#111111;position:relative;box-shadow:0 22px 46px rgba(0,0,0,0.16)}}
-.photo-box img{{width:100%;height:100%;object-fit:contain;background:#0E0E0D;display:block}}
-.photo-box.cover-16x9 img{{object-fit:cover}}
-.photo-tag{{position:absolute;left:16px;top:16px;font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.10em;color:#FFFFFF;background:rgba(14,14,13,0.78);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.22);padding:6px 13px;border-radius:999px;text-transform:uppercase}}
-.kicker{{display:inline-flex;align-items:center;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:13.5px;font-weight:500;letter-spacing:0.13em;color:{t['accent_kicker']};text-transform:uppercase}}
-.kdot{{width:8px;height:8px;border-radius:50%;background:{t['accent_kicker']}}}
-.title{{font-size:48px;line-height:1.05;font-weight:800;letter-spacing:-0.036em;color:{t['ink']}}}
-.summary{{font-size:21.5px;line-height:1.45;color:{t['muted']};font-weight:400}}
-.chips{{display:flex;flex-wrap:wrap;gap:9px}}
-.chip{{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.06em;color:{t['ink']};background:{t['surface2']};border:1px solid {t['border']};padding:7px 13px;border-radius:999px}}
-.foot{{display:flex;align-items:center;justify-content:space-between;padding-top:16px;border-top:1px solid {t['border']}}}
-.cta{{display:inline-flex;align-items:center;gap:14px;background:{t['cta_bg']};color:{t['cta_ink']};padding:12px 20px 12px 20px;border-radius:999px;font-size:17px;font-weight:800}}
-.cta-c{{width:32px;height:32px;border-radius:50%;background:{t['cta_circle_bg']};color:{t['cta_circle_ink']};display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:800}}
-.handle{{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.10em;color:{t['subtle']}}}
-</style></head><body>"""
+    # 01. BNI Asset Management Golf Tournament 2022 (4 source imgs -> 5 pure full-bleed 4:5 slides)
+    if slug == "bni-loyalty-golf-tournament":
+        s_backdrop = panorama_2x_4x5(imgs[0])  # seamless curved backdrop + counter
+        s_bags = studio_extend_4x5(imgs[1], pad_scale=1.08)  # spotless studio cyclorama paper bags
+        s_towel = crop_4x5(imgs[2], 0.50)      # embroidered green towel macro
+        # 4-panel merch suite -> realistic sunlit travertine 2x2 studio flatlay mockup
+        q_cards = _slice_grid(imgs[3], [(20, 785), (815, 1580)], [(15, 435), (465, 885)])
+        s_merch = tactile_flatlay_grid(page, q_cards, 2, 2, tex["travertine"], card_pad="8px", obj_fit="cover")
+        return "carousel", "1080x1350", [s_backdrop[0], s_backdrop[1], s_bags, s_towel, s_merch]
 
+    # 02. Birdie — Exhibition Booth & Commercial Product Lookbook (5 imgs -> 6 pure full-bleed 4:5 slides)
+    if slug == "birdie-exhibition-booth-commercial-photography":
+        s1 = crop_4x5(imgs[0], 0.52)  # booth real
+        s2 = crop_4x5(imgs[1], 0.45)  # golf club activation real
+        # Lookbooks (.3 blue, .4 brown, .5 black): top_trim_frac trims off edge-clipped corner logos for clean editorial portraits
+        s3 = crop_4x5(imgs[2], 0.74, top_trim_frac=0.11)  # blue lookbook right editorial
+        s4 = crop_4x5(imgs[3], 0.25, top_trim_frac=0.11)  # brown lookbook left editorial
+        s5 = crop_4x5(imgs[4], 0.25, top_trim_frac=0.11)  # black lookbook left editorial
+        s6 = crop_4x5(imgs[4], 0.74, top_trim_frac=0.11)  # black lookbook right editorial
+        return "carousel", "1080x1350", [s1, s2, s3, s4, s5, s6]
 
-def _build_carousel_cover(
-    proj: dict[str, Any],
-    idx: int,
-    total_projects: int,
-    total_slides: int,
-    cover_uri: str,
-    logo_uri: str,
-    fonts_css: str,
-    dark: bool,
-    hook_id: str,
-) -> str:
-    t = _theme_tokens(dark)
-    e = html.escape
-    title = e(proj["title"])
-    client = e(proj["clientName"])
-    cat = e(proj["category"])
-    year = e(str(proj.get("year", "WTK Archive")))
-    sector = e(proj.get("sector", ""))
-    chips = "".join(f'<span class="chip">{e(d)}</span>' for d in proj.get("deliverables", [])[:3])
-    title_size = "42px" if len(proj["title"]) > 56 else ("46px" if len(proj["title"]) > 40 else "52px")
-    return f"""{_common_head(1080, 1350, fonts_css, t)}
-<div class="stage"><div class="spec"></div><div class="grid"></div>
-<div class="wrap">
-  <header class="top">
-    <img class="logo" src="{logo_uri}"/>
-    <div class="pill-top">PORTFOLIO {idx:02d} / {total_projects:02d} · {cat}</div>
-  </header>
+    # 03. PT Masmindo Dwi Area (MDA) — Corporate Identity & Digital System (6 imgs -> 6 pure full-bleed 4:5 slides)
+    if slug == "pt-masmindo-dwi-area-corporate-identity":
+        s1 = crop_4x5(imgs[0], 0.50)          # brass wall logo on dark slate
+        s2 = studio_extend_4x5(imgs[1], pad_scale=1.08)  # 3D booth full-bleed spotless studio
+        # .3 social media 8-post grid -> sunlit dark slate 2x4 mockup cards
+        soc_cards = _slice_grid(imgs[2], [(32, 395), (415, 780), (805, 1170), (1195, 1565)], [(32, 430), (470, 868)])
+        s3 = tactile_flatlay_grid(page, soc_cards, 2, 4, tex["slate"], dark_surface=True, card_bg="#18181A", card_pad="5px", obj_fit="cover", outer_pad="28px 26px", gap="16px 16px")
+        # .4 stationery 4-up -> warm travertine 2x2 studio flatlay
+        stat_cards = _slice_grid(imgs[3], [(20, 785), (815, 1580)], [(15, 435), (465, 885)])
+        s4 = tactile_flatlay_grid(page, stat_cards, 2, 2, tex["travertine"], card_pad="7px", obj_fit="cover")
+        # .5 merch 4-up -> warm walnut 2x2 studio flatlay
+        merch_cards = _slice_grid(imgs[4], [(20, 785), (815, 1580)], [(15, 435), (465, 885)])
+        s5 = tactile_flatlay_grid(page, merch_cards, 2, 2, tex["walnut"], dark_surface=True, card_bg="#FAF9F5", card_pad="7px", obj_fit="cover")
+        # .6 operational fleet 4-panel (Hilux, Land Cruiser, Bus, Helicopter) -> sunlit travertine 2x2 tactile flatlay!
+        fl_cards = _slice_grid(imgs[5], [(30, 785), (815, 1570)], [(30, 435), (465, 870)])
+        s6 = tactile_flatlay_grid(page, fl_cards, 2, 2, tex["travertine"], card_pad="10px", obj_fit="contain", outer_pad="38px 28px", gap="20px 18px")
+        return "carousel", "1080x1350", [s1, s2, s3, s4, s5, s6]
 
-  <div class="photo-box cover-16x9">
-    <img src="{cover_uri}"/>
-    <div class="photo-tag">{year} · {sector}</div>
-  </div>
+    # 04. ONE SIX TWO — Streetwear Brand Identity & Social Campaign (5 imgs -> 5 pure full-bleed 4:5 slides)
+    if slug == "one-six-two-brand-identity-apparel":
+        s1 = crop_4x5(imgs[0], 0.44)  # architectural building signage
+        s2 = crop_4x5(imgs[1], 0.50)  # brushed metal 3D emblem
+        # .3 social grid 8-panel -> dark slate 2x4 gallery mockup
+        g_cards = _slice_grid(imgs[2], [(18, 395), (410, 785), (805, 1185), (1200, 1580)], [(18, 438), (462, 882)])
+        s3 = tactile_flatlay_grid(page, g_cards, 2, 4, tex["slate"], dark_surface=True, card_bg="#18181A", card_pad="5px", obj_fit="cover", outer_pad="28px 26px", gap="16px 16px")
+        # .4 apparel & skate (3 tall portrait panels) -> dark slate 3-column architectural triptych!
+        a_cards = _slice_grid(imgs[3], [(20, 515), (545, 1055), (1085, 1580)], [(20, 880)])
+        s4 = tactile_flatlay_grid(page, a_cards, 3, 1, tex["slate"], dark_surface=True, card_bg="#18181A", card_pad="6px", obj_fit="cover", outer_pad="330px 26px", gap="16px")
+        # .5 packaging (3 tall portrait panels: box, tape, hangtag) -> warm travertine 3-column tactile triptych!
+        p_cards = _slice_grid(imgs[4], [(20, 515), (545, 1055), (1085, 1580)], [(20, 880)])
+        s5 = tactile_flatlay_grid(page, p_cards, 3, 1, tex["travertine"], card_pad="6px", obj_fit="cover", outer_pad="330px 26px", gap="16px")
+        return "carousel", "1080x1350", [s1, s2, s3, s4, s5]
 
-  <section style="display:flex;flex-direction:column;gap:16px">
-    <div class="kicker"><span class="kdot"></span><span>CLIENT · {client}</span></div>
-    <h1 class="title" style="font-size:{title_size}">{title}</h1>
-    <p class="summary">{e(hook_id)}</p>
-    <div class="chips">{chips}</div>
-  </section>
+    # 05. ASPGI — Event Identity, Stage Backdrop & Delegate Collateral (4 real photos -> 5 pure full-bleed 4:5 slides)
+    if slug == "aspgi-golf-superintendent-seminar-identity":
+        s_stage = panorama_2x_4x5(imgs[0])  # wide ballroom stage seamless 2-slide
+        s3 = crop_4x5(imgs[1], 0.50)        # polo/tote/cap flatlay on wood
+        s4 = crop_4x5(imgs[2], 0.55)        # plaque + books on desk
+        s5 = crop_4x5(imgs[3], 0.45)        # delegates live at course
+        return "carousel", "1080x1350", [s_stage[0], s_stage[1], s3, s4, s5]
 
-  <footer class="foot">
-    <div class="cta"><span>Geser lihat detail proyek</span><span class="cta-c">→</span></div>
-    {_dots(1, total_slides, t)}
-  </footer>
-</div></div></body></html>"""
+    # 06. PDAM Tirta Pakuan Kota Bogor — Corporate Desk & Wall Calendars (4 imgs -> 4 pure full-bleed 4:5 slides)
+    if slug == "pdam-tirta-pakuan-corporate-calendars":
+        s1 = crop_4x5(imgs[0], 0.52)  # real desk calendar on oak desk
+        s2 = crop_4x5(imgs[1], 0.50)  # real wall calendar on wall
+        # .3 flat white-bg desk calendar 2-up -> sunlit travertine 2-column side-by-side tabletop mockup!
+        d_cards = _slice_grid(imgs[2], [(130, 775), (825, 1470)], [(50, 850)])
+        s3 = tactile_flatlay_grid(page, d_cards, 2, 1, tex["travertine"], card_pad="10px", obj_fit="contain", outer_pad="310px 30px", gap="24px")
+        # .4 flat white-bg wall calendar 2-up -> sunlit walnut 2-column tall calendar flatlay mockup!
+        w_cards = _slice_grid(imgs[3], [(220, 770), (830, 1380)], [(35, 865)])
+        s4 = tactile_flatlay_grid(page, w_cards, 2, 1, tex["walnut"], dark_surface=True, card_bg="#FAF9F5", card_pad="10px", obj_fit="contain", outer_pad="240px 32px", gap="24px")
+        return "carousel", "1080x1350", [s1, s2, s3, s4]
 
+    # 07. PT Bank Rakyat Indonesia (BRI) — Sustainability Report 2021 (1 real photo -> Single Feed 4:5)
+    if slug == "bri-sustainability-report-2021":
+        return "feed_portrait", "1080x1350", [crop_4x5(imgs[0], 0.50)]
 
-def _build_carousel_plate_single(
-    proj: dict[str, Any],
-    slide_no: int,
-    total_slides: int,
-    plate_idx: int,
-    img_uri: str,
-    plate_caption: str,
-    pillar_title: str,
-    pillar_detail: str,
-    logo_uri: str,
-    fonts_css: str,
-    dark: bool,
-) -> str:
-    t = _theme_tokens(dark)
-    e = html.escape
-    client = e(proj["clientName"])
-    cat = e(proj["category"])
-    return f"""{_common_head(1080, 1350, fonts_css, t)}
-<div class="stage"><div class="spec"></div><div class="grid"></div>
-<div class="wrap">
-  <header class="top">
-    <img class="logo" src="{logo_uri}"/>
-    <div class="pill-top">{slide_no:02d} / {total_slides:02d} · {cat}</div>
-  </header>
+    # 08. Bank Indonesia — Anugerah Jurnalistik Digital Signage (1 real photo -> Single Feed 4:5)
+    if slug == "bank-indonesia-anugerah-jurnalistik":
+        return "feed_portrait", "1080x1350", [crop_4x5(imgs[0], 0.52)]
 
-  <div style="display:flex;flex-direction:column;gap:24px">
-    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px">
-      <div style="display:flex;flex-direction:column;gap:8px">
-        <div class="kicker"><span class="kdot"></span><span>{client} · PLATE {plate_idx:02d}</span></div>
-        <h2 style="font-size:38px;line-height:1.08;font-weight:800;letter-spacing:-0.03em;color:{t['ink']}">{e(plate_caption)}</h2>
-      </div>
-      <div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:66px;line-height:0.8;color:{t['accent']}">{plate_idx:02d}</div>
-    </div>
+    # 09. Erfina Kencana Regency — Property Exhibition Booth (1 real photo -> Single Feed 1:1 Square full booth)
+    if slug == "erfina-kencana-regency-exhibition-booth":
+        return "feed_square", "1080x1080", [crop_1x1(imgs[0], 0.50)]
 
-    <div class="photo-box">
-      <img src="{img_uri}"/>
-    </div>
+    # 10. Perumda Pasar Pakuan Jaya — Office Interior & Environmental Graphics (5 real photos -> 5 full-bleed 4:5)
+    if slug == "perumda-pasar-pakuan-jaya-environmental-graphics":
+        return "carousel", "1080x1350", [
+            crop_4x5(imgs[0], 0.56),
+            crop_4x5(imgs[1], 0.48),
+            crop_4x5(imgs[2], 0.48),
+            crop_4x5(imgs[3], 0.54),
+            crop_4x5(imgs[4], 0.48),
+        ]
 
-    <div style="background:{t['surface']};border:1px solid {t['border']};border-left:4px solid #2EB0E0;border-radius:0 16px 16px 0;padding:22px 26px;display:flex;flex-direction:column;gap:6px">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:0.12em;color:{t['accent_kicker']};text-transform:uppercase">{e(pillar_title)}</div>
-      <div style="font-size:20px;line-height:1.45;color:{t['muted']}">{e(pillar_detail)}</div>
-    </div>
-  </div>
+    # 11. Royal Hotel Bogor — Lounge Bar Spatial & Interior Design (1 real photo -> Single Feed 4:5)
+    if slug == "royal-hotel-bogor-lounge-bar-spatial":
+        return "feed_portrait", "1080x1350", [crop_4x5(imgs[0], 0.48)]
 
-  <footer class="foot">
-    <div class="handle">WEBSITE WTK PORTFOLIO · @WARNATIMURKREASINDO</div>
-    {_dots(slide_no, total_slides, t)}
-  </footer>
-</div></div></body></html>"""
+    # 12. OMRON — Industrial Robotics Event Backwall (1 wide photo -> Seamless 2-Slide Panorama 4:5)
+    if slug == "omron-robotics-event-backwall":
+        return "carousel", "1080x1350", panorama_2x_4x5(imgs[0])
 
+    # 13. The Samdhana Institute — Jambore Nusantara Stage & Event (1 wide stage -> Seamless 2-Slide Panorama 4:5)
+    if slug == "samdhana-institute-jambore-nusantara":
+        return "carousel", "1080x1350", panorama_2x_4x5(imgs[0])
 
-def _build_carousel_plate_diptych(
-    proj: dict[str, Any],
-    slide_no: int,
-    total_slides: int,
-    plates: list[tuple[int, str, str]],
-    logo_uri: str,
-    fonts_css: str,
-    dark: bool,
-) -> str:
-    t = _theme_tokens(dark)
-    e = html.escape
-    client = e(proj["clientName"])
-    cat = e(proj["category"])
-    cards = []
-    for pno, uri, cap in plates:
-        cards.append(
-            f"""<div style="display:flex;flex-direction:column;gap:10px;align-items:center">
-              <div style="width:768px;height:432px;border-radius:14px;overflow:hidden;border:1.5px solid {t['frame_border']};background:#0E0E0D;box-shadow:0 18px 36px rgba(0,0,0,0.16)">
-                <img src="{uri}" style="width:100%;height:100%;object-fit:contain;display:block"/>
-              </div>
-              <div style="width:768px;display:flex;align-items:center;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:13px;color:{t['muted']}">
-                <span style="color:{t['accent_kicker']};font-weight:600">PLATE {pno:02d}</span>
-                <span style="text-align:right">{e(cap)}</span>
-              </div>
-            </div>"""
+    # 14. Pisangnoona — F&B Brand Visuals, Café Collateral & Social Media (3 imgs -> 3 full-bleed 4:5 slides)
+    if slug == "pisangnoona-fnb-branding-social-content":
+        s1 = crop_4x5(imgs[0], 0.50)  # real café acrylic wall menu
+        s2 = crop_4x5(imgs[1], 0.44)  # real table menu + food
+        # .3 flat 8-card food promo grid -> sunlit warm travertine café flatlay mockup (all 8 cards visible!)
+        f_cards = _slice_grid(imgs[2], [(18, 395), (412, 790), (808, 1185), (1202, 1582)], [(18, 435), (462, 882)])
+        s3 = tactile_flatlay_grid(page, f_cards, 2, 4, tex["travertine"], card_pad="6px", obj_fit="cover", outer_pad="28px 26px", gap="16px 16px")
+        return "carousel", "1080x1350", [s1, s2, s3]
+
+    # 15. Hospitality Wayfinding — Wood & Brushed Brass Sign System (2 imgs -> 2 pure full-bleed 4:5 slides)
+    if slug == "hospitality-wood-brass-sign-system":
+        s1 = crop_4x5(imgs[0], 0.52)  # real resort corridor with brass plaques
+        # .2 flat 8-plaque grid -> architectural warm walnut gallery wall mockup (all 8 plaques visible!)
+        pl_cards = _slice_grid(imgs[1], [(40, 385), (425, 770), (830, 1175), (1215, 1560)], [(45, 430), (470, 855)])
+        s2 = tactile_flatlay_grid(page, pl_cards, 2, 4, tex["walnut"], dark_surface=True, card_bg="#3A281C", card_pad="5px", obj_fit="cover", radius="10px", outer_pad="30px 36px", gap="18px 22px")
+        return "carousel", "1080x1350", [s1, s2]
+
+    # 16. PT HM Sampoerna Tbk. — Buka Puasa Bersama Media Stage Design (1 wide ballroom -> Seamless 2-Slide Panorama 4:5)
+    if slug == "hm-sampoerna-corporate-ramadan-gathering":
+        return "carousel", "1080x1350", panorama_2x_4x5(imgs[0])
+
+    # 17. PT Yasunli Abadi Utama Plastik — Golf Cart Fleet Branding (2 imgs -> 2 pure full-bleed 4:5 slides)
+    if slug == "pt-yasunli-palm-hill-golf-cart-branding":
+        s1 = crop_4x5(imgs[0], 0.45)  # real golf cart fleet on course
+        # .2 flat horizontal vinyl decal strip cropped tightly (zero white borders) mounted on dark architectural slate!
+        with Image.open(imgs[1]) as raw:
+            decal = raw.convert("RGB").crop((10, 245, 1590, 645))
+        s2 = tactile_single_board_mockup(page, decal, tex["slate"], dark_surface=True, frame_bg="#FAF9F5", outer_pad="505px 30px", card_pad="8px")
+        return "carousel", "1080x1350", [s1, s2]
+
+    # 18. PT Sumbawa Timur Mining — World Environment Day 2022 (2 imgs -> 3 pure full-bleed 4:5 slides)
+    if slug == "sumbawa-timur-mining-world-environment-day-2022":
+        # .2 real circular acrylic award plaque on white textured wall -> pure crisp full-bleed 4:5 center crop!
+        s1 = crop_4x5(imgs[1], 0.50)
+        # .1 is 3-panel suite (plaque, t-shirt, tumblers) -> split t-shirt & tumblers into sunlit travertine mockups!
+        p_cards = _slice_grid(imgs[0], [(20, 520), (535, 1065), (1080, 1580)], [(20, 880)])
+        s2 = tactile_flatlay_grid(page, [p_cards[1]], 1, 1, tex["travertine"], card_pad="12px", obj_fit="contain", outer_pad="72px 54px")
+        s3 = tactile_flatlay_grid(page, [p_cards[2]], 1, 1, tex["travertine"], card_pad="12px", obj_fit="contain", outer_pad="72px 54px")
+        return "carousel", "1080x1350", [s1, s2, s3]
+
+    # 19. PT Sumbawa Timur Mining (STM) — Integrated Brand Identity System (7 imgs -> 8 pure full-bleed 4:5 slides)
+    if slug == "pt-sumbawa-timur-mining-corporate-identity":
+        s_hero = panorama_2x_4x5(imgs[0])     # real Hilux fleet + Communication Dept signage seamless 2-slide
+        s3 = studio_extend_4x5(imgs[1], pad_scale=1.22)  # corporate stationery suite
+        s4 = studio_extend_4x5(imgs[2], pad_scale=1.22)  # responsive website devices
+        s5 = studio_extend_4x5(imgs[3], pad_scale=1.22)  # Bune Haba magazine open spread
+        s6 = studio_extend_4x5(imgs[4], pad_scale=1.18)  # social media hand + 6 posts
+        s7 = studio_extend_4x5(imgs[5], pad_scale=1.22)  # field uniform & boots
+        # .7 fleet & merch 4-up -> crisp sunlit travertine 2x2 mockup
+        fm_cards = _slice_grid(imgs[6], [(20, 785), (815, 1580)], [(15, 435), (465, 885)])
+        s8 = tactile_flatlay_grid(page, fm_cards, 2, 2, tex["travertine"], card_pad="7px", obj_fit="cover")
+        return "carousel", "1080x1350", [s_hero[0], s_hero[1], s3, s4, s5, s6, s7, s8]
+
+    # 20. PT Sumbawa Timur Geothermal (STG) — Clean Energy Brand Identity (7 imgs -> 8 pure full-bleed 4:5 slides)
+    if slug == "pt-sumbawa-timur-geothermal-corporate-identity":
+        s_hero = panorama_2x_4x5(imgs[0])     # real STG Hilux + mountain backdrop seamless 2-slide
+        s3 = studio_extend_4x5(imgs[1], pad_scale=1.22)  # stationery suite
+        s4 = studio_extend_4x5(imgs[2], pad_scale=1.22)  # website devices
+        s5 = studio_extend_4x5(imgs[3], pad_scale=1.18)  # social media suite
+        s6 = studio_extend_4x5(imgs[4], pad_scale=1.22)  # field uniform
+        s7 = studio_extend_4x5(imgs[5], pad_scale=1.22)  # HSE helmets & vest
+        fm_cards = _slice_grid(imgs[6], [(20, 785), (815, 1580)], [(15, 435), (465, 885)])
+        s8 = tactile_flatlay_grid(page, fm_cards, 2, 2, tex["travertine"], card_pad="7px", obj_fit="cover")
+        return "carousel", "1080x1350", [s_hero[0], s_hero[1], s3, s4, s5, s6, s7, s8]
+
+    # 21. Vale Base Metals — Exhibition Booth & Spatial Design 2025 (4 imgs -> 5 pure full-bleed 4:5 slides)
+    if slug == "vale-base-metals-exhibition-booth-2025":
+        s_front = panorama_2x_4x5(imgs[0])    # iconic front booth seamless 2-slide (Vale Base Metals + VALE arch!)
+        s3 = crop_4x5(imgs[1], 0.56)          # real side-angle booth
+        # .3 & .4 are 3D white-background architectural booth renders -> sleek architectural studio plates (zero cyan edge smear!)
+        with Image.open(imgs[2]) as r3:
+            b3 = r3.convert("RGB")
+        with Image.open(imgs[3]) as r4:
+            b4 = r4.convert("RGB")
+        s4 = tactile_single_board_mockup(page, b3, tex["slate"], dark_surface=True, frame_bg="#FFFFFF", outer_pad="355px 28px", card_pad="10px")
+        s5 = tactile_single_board_mockup(page, b4, tex["travertine"], dark_surface=False, frame_bg="#FFFFFF", outer_pad="355px 28px", card_pad="10px")
+        return "carousel", "1080x1350", [s_front[0], s_front[1], s3, s4, s5]
+
+    # 22. Mining Exploration & Field Operations Photography (8 real field photos -> 8 pure full-bleed 4:5 slides)
+    if slug == "mining-exploration-field-photography":
+        xf = [0.50, 0.54, 0.54, 0.44, 0.50, 0.46, 0.52, 0.55]
+        return "carousel", "1080x1350", [crop_4x5(im, xf[i % len(xf)]) for i, im in enumerate(imgs)]
+
+    # 23. Industrial Fabrication, Machinery & Corporate Photography (5 real photos -> 5 pure full-bleed 4:5 slides)
+    if slug == "industrial-fabrication-engineering-photography":
+        xf = [0.46, 0.50, 0.50, 0.50, 0.52]
+        return "carousel", "1080x1350", [crop_4x5(im, xf[i % len(xf)]) for i, im in enumerate(imgs)]
+
+    # 24. Commercial Skincare & Beauty Product Photography (4 real studio photos -> 4 pure full-bleed 4:5 slides)
+    if slug == "commercial-product-studio-photography":
+        return "carousel", "1080x1350", [crop_4x5(im, 0.50) for im in imgs]
+
+    # 25. KONI Kota Bogor — Indoor Action Sport Film (1 cinema still -> Single Feed 1:1 Square pure visual)
+    if slug == "koni-kota-bogor-indoor-action-film":
+        return "feed_square", "1080x1080", [crop_1x1(imgs[0], 0.50)]
+
+    # 26. Birdie — Brand Commercial & Product Film (1 cinema still -> Single Feed 1:1 Square clean hero portrait)
+    if slug == "birdie-brand-commercial-film":
+        return "feed_square", "1080x1080", [crop_1x1(imgs[0], 0.72)]
+
+    # 27. ELTI Gramedia — 49-Volume English Curriculum Publishing System (6 imgs -> 6 pure full-bleed 4:5 slides)
+    if slug == "elti-gramedia-english-curriculum-books":
+        s1 = crop_4x5(imgs[0], 0.50)  # real 6-book sunlit overhead collection
+        s2 = crop_4x5(imgs[1], 0.48)  # real TOEFL flagship on walnut desk
+        s3 = crop_4x5(imgs[2], 0.50)  # real Early Learners books
+        s4 = crop_4x5(imgs[3], 0.50)  # real Secondary Teens books
+        s5 = crop_4x5(imgs[4], 0.48)  # real Adult EAC books
+        # .6 flat curriculum system board -> slice the 6 colorful curriculum cover tiers into a warm walnut 2x3 flatlay mockup!
+        elti_cards = _slice_grid(
+            imgs[5],
+            [(50, 295), (305, 550), (560, 800), (810, 1050), (1060, 1300), (1310, 1550)],
+            [(145, 515)],
         )
-    return f"""{_common_head(1080, 1350, fonts_css, t)}
-<div class="stage"><div class="spec"></div><div class="grid"></div>
-<div class="wrap">
-  <header class="top">
-    <img class="logo" src="{logo_uri}"/>
-    <div class="pill-top">{slide_no:02d} / {total_slides:02d} · {cat}</div>
-  </header>
+        s6 = tactile_flatlay_grid(page, elti_cards, 2, 3, tex["walnut"], dark_surface=True, card_bg="#FAF9F5", card_pad="8px", obj_fit="contain", outer_pad="34px 36px", gap="22px 24px")
+        return "carousel", "1080x1350", [s1, s2, s3, s4, s5, s6]
 
-  <div style="display:flex;flex-direction:column;gap:22px;align-items:center">
-    <div style="width:100%;display:flex;align-items:center;justify-content:space-between">
-      <div class="kicker"><span class="kdot"></span><span>{client} · GALLERY SHOWCASE</span></div>
-      <div class="handle">ZERO-CROP 16:9 PLATES</div>
-    </div>
-    {"".join(cards)}
-  </div>
+    # 28. PT Sumbawa Timur Mining & Geothermal — 2027 Cultural Heritage Desk Calendar (4 imgs -> 6 pure full-bleed 4:5)
+    if slug == "stm-stg-cultural-heritage-desk-calendar-2027":
+        s1 = crop_4x5(imgs[0], 825 / 1600)
+        s2 = crop_4x5(imgs[1], 465 / 1600)
+        s3 = crop_4x5(imgs[1], 1150 / 1600)
+        s4 = crop_4x5(imgs[2], 455 / 1600)
+        s5 = crop_4x5(imgs[2], 1175 / 1600)
+        # Slide 06: Photorealistic sunlit travertine stone studio flatlay mockup of all 12 calendar cards!
+        cal_cards = _slice_grid(
+            imgs[3],
+            [(332, 513), (540, 721), (750, 931), (960, 1141), (1168, 1349), (1378, 1559)],
+            [(173, 430), (527, 784)],
+        )
+        s6 = tactile_flatlay_grid(page, cal_cards, 4, 3, tex["travertine"], card_pad="7px", obj_fit="contain", outer_pad="34px 26px", gap="20px 16px")
+        return "carousel", "1080x1350", [s1, s2, s3, s4, s5, s6]
 
-  <footer class="foot">
-    <div class="handle">WEBSITE WTK PORTFOLIO · @WARNATIMURKREASINDO</div>
-    {_dots(slide_no, total_slides, t)}
-  </footer>
-</div></div></body></html>"""
-
-
-def _build_carousel_closing(
-    proj: dict[str, Any],
-    idx: int,
-    total_projects: int,
-    total_slides: int,
-    cover_uri: str,
-    logo_uri: str,
-    fonts_css: str,
-    dark: bool,
-    brief_id: str,
-    cta_kw: str,
-) -> str:
-    t = _theme_tokens(dark)
-    e = html.escape
-    client = e(proj["clientName"])
-    title = e(proj["title"])
-    slug = e(proj["slug"])
-    year = e(str(proj.get("year", "WTK Archive")))
-    cat = e(proj["category"])
-    deliv_html = "".join(f'<span class="chip">{e(d)}</span>' for d in proj.get("deliverables", []))
-    return f"""{_common_head(1080, 1350, fonts_css, t)}
-<div class="stage"><div class="spec"></div><div class="grid"></div>
-<div class="wrap">
-  <header class="top">
-    <img class="logo" src="{logo_uri}"/>
-    <div class="pill-top">{total_slides:02d} / {total_slides:02d} · CASE STUDY BRIEF</div>
-  </header>
-
-  <section style="display:flex;flex-direction:column;gap:26px">
-    <div style="display:grid;grid-template-columns:1fr 270px;gap:24px;align-items:center">
-      <div style="display:flex;flex-direction:column;gap:12px">
-        <div class="kicker"><span class="kdot"></span><span>PORTFOLIO #{idx:02d} · {year}</span></div>
-        <h2 style="font-size:44px;line-height:1.05;font-weight:800;letter-spacing:-0.036em;color:{t['ink']}">{title}</h2>
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:13.5px;color:{t['subtle']}">{client} · {cat}</div>
-      </div>
-      <div style="width:270px;height:152px;border-radius:14px;overflow:hidden;border:1.5px solid {t['frame_border']};background:#0E0E0D;box-shadow:0 16px 34px rgba(0,0,0,0.2)">
-        <img src="{cover_uri}" style="width:100%;height:100%;object-fit:cover;display:block"/>
-      </div>
-    </div>
-
-    <div style="background:{t['surface']};border:1px solid {t['border']};border-radius:20px;padding:26px 28px;display:flex;flex-direction:column;gap:14px">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;letter-spacing:0.13em;color:{t['accent_kicker']}">RINGKASAN PEKERJAAN WTK</div>
-      <p style="font-size:21.5px;line-height:1.48;color:{t['ink']}">{e(brief_id)}</p>
-    </div>
-
-    <div style="display:flex;flex-direction:column;gap:12px">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;letter-spacing:0.13em;color:{t['subtle']}">RUANG LINGKUP &amp; DELIVERABLES</div>
-      <div class="chips">{deliv_html}</div>
-    </div>
-
-    <div style="background:{'linear-gradient(135deg,rgba(244,212,20,0.14),rgba(46,176,224,0.10))' if dark else '#111111'};border:1.5px solid {'rgba(244,212,20,0.45)' if dark else '#111111'};border-radius:22px;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px">
-      <div style="display:flex;flex-direction:column;gap:6px">
-        <div style="font-size:22px;font-weight:800;color:#FFFFFF;letter-spacing:-0.02em">Lihat studi kasus lengkap di Website WTK</div>
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:13.5px;color:rgba(255,255,255,0.78)">website-wtk.vercel.app/work/{slug}</div>
-      </div>
-      <div style="display:inline-flex;align-items:center;gap:12px;background:#F4D414;color:#111111;padding:13px 20px;border-radius:999px;font-size:16.5px;font-weight:800;white-space:nowrap">
-        <span>DM "{e(cta_kw)}"</span><span>→</span>
-      </div>
-    </div>
-  </section>
-
-  <footer class="foot">
-    <div class="handle">@WARNATIMURKREASINDO · PT WARNA TIMUR KREASINDO</div>
-    {_dots(total_slides, total_slides, t)}
-  </footer>
-</div></div></body></html>"""
-
-
-def _build_single_feed_portrait(
-    proj: dict[str, Any],
-    idx: int,
-    total_projects: int,
-    cover_uri: str,
-    logo_uri: str,
-    fonts_css: str,
-    dark: bool,
-    hook_id: str,
-    cta_kw: str,
-) -> str:
-    t = _theme_tokens(dark)
-    e = html.escape
-    title = e(proj["title"])
-    client = e(proj["clientName"])
-    cat = e(proj["category"])
-    year = e(str(proj.get("year", "WTK Archive")))
-    sector = e(proj.get("sector", ""))
-    slug = e(proj["slug"])
-    deliv_html = "".join(f'<span class="chip">{e(d)}</span>' for d in proj.get("deliverables", [])[:4])
-    title_size = "40px" if len(proj["title"]) > 56 else ("44px" if len(proj["title"]) > 40 else "48px")
-    return f"""{_common_head(1080, 1350, fonts_css, t)}
-<div class="stage"><div class="spec"></div><div class="grid"></div>
-<div class="wrap">
-  <header class="top">
-    <img class="logo" src="{logo_uri}"/>
-    <div class="pill-top">PORTFOLIO {idx:02d} / {total_projects:02d} · {cat}</div>
-  </header>
-
-  <div class="photo-box cover-16x9">
-    <img src="{cover_uri}"/>
-    <div class="photo-tag">{year} · {sector}</div>
-  </div>
-
-  <section style="display:flex;flex-direction:column;gap:16px">
-    <div class="kicker"><span class="kdot"></span><span>CLIENT · {client}</span></div>
-    <h1 class="title" style="font-size:{title_size}">{title}</h1>
-    <p class="summary">{e(hook_id)}</p>
-    <div class="chips">{deliv_html}</div>
-  </section>
-
-  <footer class="foot">
-    <div class="cta"><span>DM "{e(cta_kw)}" · Diskusi Proyek</span><span class="cta-c">→</span></div>
-    <div style="text-align:right">
-      <div class="handle" style="color:{t['ink']};font-weight:600">@WARNATIMURKREASINDO</div>
-      <div class="handle" style="font-size:11.5px">website-wtk.vercel.app/work/{slug}</div>
-    </div>
-  </footer>
-</div></div></body></html>"""
-
-
-def _build_cinema_square_feed(
-    proj: dict[str, Any],
-    idx: int,
-    total_projects: int,
-    cover_uri: str,
-    logo_uri: str,
-    fonts_css: str,
-    hook_id: str,
-    cta_kw: str,
-) -> str:
-    t = _theme_tokens(dark=True)
-    e = html.escape
-    title = e(proj["title"])
-    client = e(proj["clientName"])
-    year = e(str(proj.get("year", "2024")))
-    slug = e(proj["slug"])
-    deliv_html = "".join(f'<span class="chip">{e(d)}</span>' for d in proj.get("deliverables", [])[:4])
-    return f"""{_common_head(1080, 1080, fonts_css, t)}
-<div class="stage"><div class="spec"></div><div class="grid"></div>
-<div class="wrap" style="padding:44px 60px 44px 60px">
-  <header class="top">
-    <img class="logo" style="height:48px" src="{logo_uri}"/>
-    <div class="pill-top">PORTFOLIO {idx:02d} / {total_projects:02d} · VIDEOGRAPHY · {year}</div>
-  </header>
-
-  <div style="position:relative;width:960px;height:540px;border-radius:16px;overflow:hidden;border:1.5px solid rgba(255,255,255,0.22);background:#000;box-shadow:0 24px 48px rgba(0,0,0,0.45)">
-    <img src="{cover_uri}" style="width:100%;height:100%;object-fit:cover;display:block"/>
-    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,13,0.34) 0%,transparent 30%,transparent 65%,rgba(14,14,13,0.65) 100%)"></div>
-    <div style="position:absolute;top:16px;left:18px;display:inline-flex;align-items:center;gap:8px;font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.12em;color:#FFFFFF;background:rgba(14,14,13,0.72);border:1px solid rgba(255,255,255,0.22);padding:6px 13px;border-radius:999px">
-      <span style="width:8px;height:8px;border-radius:50%;background:#D83832;box-shadow:0 0 10px #D83832"></span>
-      <span>FILM SHOWCASE · 16:9 MASTER</span>
-    </div>
-    <div style="position:absolute;bottom:16px;right:18px;display:inline-flex;align-items:center;gap:10px;background:#F4D414;color:#0E0E0D;padding:9px 16px;border-radius:999px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;font-weight:700;letter-spacing:0.06em">
-      <span>▶ TONTON DI WEBSITE WTK</span>
-    </div>
-  </div>
-
-  <section style="display:flex;flex-direction:column;gap:12px">
-    <div class="kicker"><span class="kdot"></span><span>CLIENT · {client}</span></div>
-    <h1 class="title" style="font-size:38px;line-height:1.06">{title}</h1>
-    <p class="summary" style="font-size:19px;line-height:1.4">{e(hook_id)}</p>
-    <div class="chips">{deliv_html}</div>
-  </section>
-
-  <footer class="foot" style="padding-top:12px">
-    <div class="cta" style="padding:10px 18px;font-size:15.5px"><span>DM "{e(cta_kw)}" · Produksi Film</span><span class="cta-c" style="width:28px;height:28px;font-size:15px">→</span></div>
-    <div style="text-align:right">
-      <div class="handle" style="color:#F5F4F0;font-weight:600">@WARNATIMURKREASINDO</div>
-      <div class="handle" style="font-size:11px">website-wtk.vercel.app/work/{slug}</div>
-    </div>
-  </footer>
-</div></div></body></html>"""
+    # Fallback for any future website project added later
+    if len(imgs) == 1:
+        return "feed_portrait", "1080x1350", [crop_4x5(imgs[0], 0.50)]
+    return "carousel", "1080x1350", [crop_4x5(im, 0.50) for im in imgs[:8]]
 
 
 def _build_caption_txt(
@@ -661,39 +703,44 @@ def _build_caption_txt(
     deliv_lines = "\n".join(f"• {d}" for d in proj.get("deliverables", []))
     website_url = f"{WEBSITE_BASE_URL}/{slug}"
     video_urls = proj.get("videoUrls") or []
-    video_line_id = f"\nTonton film lengkapnya di YouTube: {video_urls[0]}" if video_urls else ""
+    video_line_id = f"\nTonton film lengkapnya: {video_urls[0]}" if video_urls else ""
     video_line_en = f"\nWatch the full film: {video_urls[0]}" if video_urls else ""
+    swipe_note = "\n\nGeser untuk melihat rangkaian visual pengerjaannya secara utuh." if len(slide_urls) > 1 else ""
 
-    swipe_line = "\n\nGeser slide di atas untuk melihat rangkaian hasil pengerjaan aslinya." if fmt == "carousel" else ""
     caption_id = (
-        f"[PORTFOLIO WTK #{idx:02d}] {title}\n\n"
-        f"{copy_meta['brief_id']}{swipe_line}\n\n"
+        f"{title}\n"
+        f"Klien: {client} · {cat} ({year})\n\n"
+        f"{copy_meta['brief_id']}{swipe_note}\n\n"
         f"Ruang lingkup pengerjaan:\n{deliv_lines}\n\n"
         f"Lihat studi kasus & galeri lengkapnya di website resmi WTK:\n{website_url}{video_line_id}\n\n"
-        f"Sedang merencanakan proyek {cat.lower()} untuk perusahaan atau brand Anda? "
-        f"Kirim DM \"{copy_meta['cta_kw']}\" ke @warnatimurkreasindo untuk diskusi konsep bersama tim PT Warna Timur Kreasindo."
+        f"Ingin mendiskusikan proyek {cat.lower()} untuk perusahaan atau brand Anda? "
+        f"Kirim DM \"{copy_meta['cta_kw']}\" ke @warnatimurkreasindo."
     )
     caption_en = (
-        f"{title} — {proj['summary']} "
-        f"Explore the full case study on our official website: {website_url}{video_line_en} "
-        f"DM \"{copy_meta['cta_kw']}\" to @warnatimurkreasindo to start a conversation."
+        f"{title} ({client}, {year}) — {proj['summary']} "
+        f"Full case study on our website: {website_url}{video_line_en} "
+        f"DM \"{copy_meta['cta_kw']}\" to @warnatimurkreasindo."
     )
     hashtags = " ".join(copy_meta["tags"])
-    urls_block = "\n".join(f"Slide {i:02d}: {u}" for i, u in enumerate(slide_urls, 1)) if len(slide_urls) > 1 else f"Feed Image: {slide_urls[0]}"
+    urls_block = (
+        "\n".join(f"Slide {i:02d}: {u}" for i, u in enumerate(slide_urls, 1))
+        if len(slide_urls) > 1
+        else f"Feed Image: {slide_urls[0]}"
+    )
     ready_txt = (
         f"====================================================================\n"
         f"PT WARNA TIMUR KREASINDO (@warnatimurkreasindo)\n"
-        f"WEBSITE WTK 1 PORTFOLIO SOCIAL PACK — PROYEK #{idx:02d} / 28\n"
+        f"WEBSITE WTK 1 PORTFOLIO SOCIAL PACK (PURE VISUAL) — PROYEK #{idx:02d} / 28\n"
         f"====================================================================\n"
         f"Judul Proyek : {title}\n"
         f"Klien        : {client}\n"
         f"Kategori     : {cat} ({year})\n"
-        f"Format IG    : {fmt.upper()} ({len(slide_urls)} slide · {dims} sRGB JPEG)\n"
+        f"Format IG    : {fmt.upper()} ({len(slide_urls)} slide · {dims} sRGB JPEG · Pure Visual Full-Bleed)\n"
         f"Website WTK  : {website_url}\n"
         f"Status       : review (AUTO_PUBLISH=false · Manual Posting)\n\n"
         f"LINK DOWNLOAD HP (RAW GITHUB HTTPS):\n{urls_block}\n\n"
         f"--------------------------------------------------------------------\n"
-        f"CAPTION INDONESIA (SIAP COPY-PASTE)\n"
+        f"CAPTION INDONESIA (SIAP COPY-PASTE — SEMUA TEKS DI CAPTION)\n"
         f"--------------------------------------------------------------------\n"
         f"{caption_id}\n\n"
         f"{hashtags}\n\n"
@@ -707,23 +754,22 @@ def _build_caption_txt(
 
 def main() -> int:
     cms = json.loads((WEBSITE_REPO / "data/cms-content.json").read_text(encoding="utf-8"))
-    projects: list[dict[str, Any]] = sorted(
+    projects = sorted(
         [p for p in cms["projects"] if p.get("status", "published") == "published"],
         key=lambda x: int(x.get("sortOrder") or x.get("indexCode") or 0),
     )
-    total_projects = len(projects)
-    fonts_css = _fonts_css()
-    logo_light_uri = _uri(LOGO_LIGHT)
-    logo_dark_uri = _uri(LOGO_DARK)
 
     content_root = PORTFOLIO_REPO / "content"
-    catalog_path = PORTFOLIO_REPO / "catalog/wtk_portfolio_social_catalog.json"
+    if content_root.exists():
+        shutil.rmtree(content_root)
     content_root.mkdir(parents=True, exist_ok=True)
+    catalog_path = PORTFOLIO_REPO / "catalog/wtk_portfolio_social_catalog.json"
     catalog_path.parent.mkdir(parents=True, exist_ok=True)
 
+    tex = _load_surface_textures()
     chrome_path = shutil.which("google-chrome") or "/usr/bin/google-chrome"
     catalog_items: list[dict[str, Any]] = []
-    total_rendered_images = 0
+    total_images = 0
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch(
@@ -731,19 +777,7 @@ def main() -> int:
             headless=True,
             args=["--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu"],
         )
-        page_45 = browser.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=2)
-        page_11 = browser.new_page(viewport={"width": 1080, "height": 1080}, device_scale_factor=2)
-
-        def render_to_jpg(html_str: str, out_jpg: Path, square: bool = False) -> None:
-            pg = page_11 if square else page_45
-            size = (1080, 1080) if square else (1080, 1350)
-            pg.set_content(html_str, wait_until="load")
-            pg.evaluate("() => document.fonts.ready")
-            png_bytes = pg.screenshot(type="png")
-            with Image.open(io.BytesIO(png_bytes)) as im:
-                rgb = im.convert("RGB").resize(size, Image.Resampling.LANCZOS)
-                out_jpg.parent.mkdir(parents=True, exist_ok=True)
-                rgb.save(out_jpg, format="JPEG", quality=94, subsampling=0, optimize=True)
+        page = browser.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=2)
 
         for idx, proj in enumerate(projects, 1):
             slug = proj["slug"]
@@ -751,126 +785,37 @@ def main() -> int:
             proj_dir = content_root / folder_name
             proj_dir.mkdir(parents=True, exist_ok=True)
 
-            # Gather unique existing real images (cover first, then gallery)
-            raw_imgs: list[tuple[str, str]] = []
-            cover_src = proj.get("coverImageUrl") or ""
-            if cover_src:
-                raw_imgs.append((cover_src, proj.get("coverAlt") or proj["title"]))
+            # Gather unique existing source images (cover first, then gallery)
+            raw_srcs: list[str] = []
+            if proj.get("coverImageUrl"):
+                raw_srcs.append(proj["coverImageUrl"])
             for g in proj.get("gallery", []):
-                src = g.get("src") if isinstance(g, dict) else g
-                cap = g.get("caption") or g.get("alt") or proj["title"] if isinstance(g, dict) else proj["title"]
-                if src and all(src != x[0] for x in raw_imgs):
-                    raw_imgs.append((src, cap))
+                s = g.get("src") if isinstance(g, dict) else g
+                if s and s not in raw_srcs:
+                    raw_srcs.append(s)
+            imgs = [WEBSITE_REPO / "public" / s.lstrip("/") for s in raw_srcs if (WEBSITE_REPO / "public" / s.lstrip("/")).is_file()]
 
-            valid_imgs: list[tuple[Path, str]] = []
-            for src, cap in raw_imgs:
-                fp = WEBSITE_REPO / "public" / src.lstrip("/")
-                if fp.is_file():
-                    valid_imgs.append((fp, cap))
+            fmt, dims, rendered = build_project_slides(slug, imgs, page, tex)
+            slide_files: list[str] = []
+            for s_i, pil_im in enumerate(rendered, 1):
+                if len(rendered) == 1:
+                    suffix = "feed_1x1" if dims == "1080x1080" else "feed_4x5"
+                    fname = f"wtk_{idx:02d}_{slug}_{suffix}.jpg"
+                else:
+                    fname = f"wtk_{idx:02d}_{slug}_slide_{s_i:02d}.jpg"
+                pil_im.convert("RGB").save(proj_dir / fname, format="JPEG", quality=94, subsampling=0, optimize=True)
+                slide_files.append(fname)
 
+            total_images += len(slide_files)
+            slide_urls = [f"{RAW_BASE_URL}/content/{folder_name}/{fn}" for fn in slide_files]
             copy_meta = ID_COPY.get(
                 slug,
                 {
-                    "hook_id": proj["summary"],
                     "brief_id": proj.get("overview") or proj["summary"],
                     "cta_kw": "WTK",
                     "tags": ["#WarnaTimurKreasindo", "#CreativeInnovationSpace", "#PortfolioWTK"],
                 },
             )
-            dark = (idx % 2 == 0)
-            logo_uri = logo_dark_uri if dark else logo_light_uri
-            cover_uri = _uri(valid_imgs[0][0])
-
-            is_video = proj.get("category") == "Videography"
-            slide_files: list[str] = []
-
-            if is_video:
-                fmt = "feed_cinema_square"
-                dims = "1080x1080"
-                fname = f"wtk_{idx:02d}_{slug}_feed_1x1.jpg"
-                html_str = _build_cinema_square_feed(
-                    proj, idx, total_projects, cover_uri, logo_dark_uri, fonts_css, copy_meta["hook_id"], copy_meta["cta_kw"]
-                )
-                render_to_jpg(html_str, proj_dir / fname, square=True)
-                slide_files.append(fname)
-                dark = True
-            elif len(valid_imgs) == 1:
-                fmt = "feed_portrait"
-                dims = "1080x1350"
-                fname = f"wtk_{idx:02d}_{slug}_feed_4x5.jpg"
-                html_str = _build_single_feed_portrait(
-                    proj, idx, total_projects, cover_uri, logo_uri, fonts_css, dark, copy_meta["hook_id"], copy_meta["cta_kw"]
-                )
-                render_to_jpg(html_str, proj_dir / fname, square=False)
-                slide_files.append(fname)
-            else:
-                fmt = "carousel"
-                dims = "1080x1350"
-                extra_imgs = valid_imgs[1:]
-                # Pack gallery slides cleanly: 1 plate/slide if <= 3 extra images, else 2-up diptych slides
-                plate_slides: list[list[tuple[int, Path, str]]] = []
-                if len(extra_imgs) <= 3:
-                    for p_i, (fp, cap) in enumerate(extra_imgs, 1):
-                        plate_slides.append([(p_i, fp, cap)])
-                else:
-                    # Pair into 2-up diptychs (max 4 middle slides = max 6 total slides)
-                    capped = extra_imgs[:8]
-                    for j in range(0, len(capped), 2):
-                        chunk = [(j + 1 + k, capped[j + k][0], capped[j + k][1]) for k in range(min(2, len(capped) - j))]
-                        plate_slides.append(chunk)
-
-                total_slides = 1 + len(plate_slides) + 1
-                # Slide 1: Cover
-                f1 = f"wtk_{idx:02d}_{slug}_slide_01.jpg"
-                render_to_jpg(
-                    _build_carousel_cover(
-                        proj, idx, total_projects, total_slides, cover_uri, logo_uri, fonts_css, dark, copy_meta["hook_id"]
-                    ),
-                    proj_dir / f1,
-                )
-                slide_files.append(f1)
-
-                # Middle slides: Gallery Plates
-                pillars = (proj.get("visualExploration") or {}).get("pillars") or []
-                for s_off, group in enumerate(plate_slides, 2):
-                    fs = f"wtk_{idx:02d}_{slug}_slide_{s_off:02d}.jpg"
-                    if len(group) == 1:
-                        pno, fp, cap = group[0]
-                        pil = pillars[(pno - 1) % len(pillars)] if pillars else {
-                            "label": proj["category"],
-                            "detail": copy_meta["brief_id"],
-                        }
-                        render_to_jpg(
-                            _build_carousel_plate_single(
-                                proj, s_off, total_slides, pno, _uri(fp), cap,
-                                pil.get("label", proj["category"]), pil.get("detail", copy_meta["brief_id"]),
-                                logo_uri, fonts_css, dark,
-                            ),
-                            proj_dir / fs,
-                        )
-                    else:
-                        diptych_data = [(pno, _uri(fp), cap) for pno, fp, cap in group]
-                        render_to_jpg(
-                            _build_carousel_plate_diptych(
-                                proj, s_off, total_slides, diptych_data, logo_uri, fonts_css, dark
-                            ),
-                            proj_dir / fs,
-                        )
-                    slide_files.append(fs)
-
-                # Final slide: Case Study Brief & Website CTA
-                f_last = f"wtk_{idx:02d}_{slug}_slide_{total_slides:02d}.jpg"
-                render_to_jpg(
-                    _build_carousel_closing(
-                        proj, idx, total_projects, total_slides, cover_uri, logo_uri, fonts_css, dark,
-                        copy_meta["brief_id"], copy_meta["cta_kw"],
-                    ),
-                    proj_dir / f_last,
-                )
-                slide_files.append(f_last)
-
-            total_rendered_images += len(slide_files)
-            slide_urls = [f"{RAW_BASE_URL}/content/{folder_name}/{fn}" for fn in slide_files]
             cap_id, cap_en, ready_txt = _build_caption_txt(proj, idx, fmt, dims, slide_urls, copy_meta)
             (proj_dir / "READY_TO_COPY.txt").write_text(ready_txt, encoding="utf-8")
 
@@ -883,11 +828,11 @@ def main() -> int:
                 "sector": proj.get("sector", ""),
                 "category": proj["category"],
                 "year": str(proj.get("year", "WTK Archive")),
-                "theme": "dark" if dark else "light",
+                "style": "pure_visual_full_bleed",
                 "format": fmt,
                 "dimensions": dims,
                 "slide_count": len(slide_files),
-                "source_image_count": len(valid_imgs),
+                "source_image_count": len(imgs),
                 "files": slide_files,
                 "public_urls": slide_urls,
                 "website_url": f"{WEBSITE_BASE_URL}/{slug}",
@@ -901,66 +846,66 @@ def main() -> int:
             }
             (proj_dir / "metadata.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             catalog_items.append(meta)
-            print(f"[{idx:02d}/{total_projects:02d}] {slug} -> {fmt} ({len(slide_files)}x {dims}, {'dark' if dark else 'light'})")
+            print(f"[{idx:02d}/{len(projects):02d}] {slug} -> {fmt} ({len(slide_files)}x {dims})")
 
         browser.close()
 
     catalog = {
-        "schema_version": 1,
+        "schema_version": 2,
+        "style": "pure_visual_full_bleed_with_tactile_mockups",
         "source_website_repo": "HendroHermawan/Website-WTK",
         "portfolio_social_repo": "HendroHermawan/wtk-social-portfolio",
         "brand": "PT Warna Timur Kreasindo (@warnatimurkreasindo)",
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "auto_publish": False,
         "total_projects": len(catalog_items),
-        "total_rendered_images": total_rendered_images,
+        "total_rendered_images": total_images,
         "format_summary": {
             "carousel_4x5": sum(1 for x in catalog_items if x["format"] == "carousel"),
             "feed_portrait_4x5": sum(1 for x in catalog_items if x["format"] == "feed_portrait"),
-            "feed_cinema_square_1x1": sum(1 for x in catalog_items if x["format"] == "feed_cinema_square"),
+            "feed_square_1x1": sum(1 for x in catalog_items if x["format"] == "feed_square"),
         },
         "projects": catalog_items,
     }
     catalog_path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    # Build Master README.md inside wtk-social-portfolio
     rows_md = []
     for item in catalog_items:
         fmt_label = (
             f"Carousel ({item['slide_count']} slide · `1080×1350`)"
             if item["format"] == "carousel"
             else (
-                "Single Feed (`1080×1080` Cinema)"
-                if item["format"] == "feed_cinema_square"
+                "Single Feed (`1080×1080`)"
+                if item["format"] == "feed_square"
                 else "Single Feed (`1080×1350`)"
             )
         )
         cover_u = item["public_urls"][0]
         rows_md.append(
-            f"| {item['index']:02d} | **{item['client']}** — {item['title']} | {item['category']} | {fmt_label} | {item['theme'].title()} | [Cover]({cover_u}) · [Folder]({item['folder']}/) · [Caption]({item['folder']}/READY_TO_COPY.txt) |"
+            f"| {item['index']:02d} | **{item['client']}** — {item['title']} | {item['category']} | {fmt_label} | [Cover]({cover_u}) · [Folder]({item['folder']}/) · [Caption]({item['folder']}/READY_TO_COPY.txt) |"
         )
     readme = (
-        "# PT Warna Timur Kreasindo — Website-to-Instagram Portfolio Content Studio\n\n"
-        "Repositori konten media sosial **1-to-1** yang disinkronkan langsung dari portofolio resmi **[HendroHermawan/Website-WTK](https://github.com/HendroHermawan/Website-WTK)** "
-        "(`1 Proyek = 1 Konten`) untuk akun **`@warnatimurkreasindo`** — sehingga feed Instagram WTK mewakili secara utuh seluruh karya nyata di website resmi WTK.\n\n"
+        "# PT Warna Timur Kreasindo — Pure Visual Full-Bleed Portfolio Studio (v2)\n\n"
+        "Repositori konten Instagram **1-to-1** dari **[HendroHermawan/Website-WTK](https://github.com/HendroHermawan/Website-WTK)** (`1 Proyek = 1 Konten`) "
+        "dengan standar **Pure Visual Full-Bleed** untuk **`@warnatimurkreasindo`**:\n"
+        "- **100% Visual Murni Full-Bleed (`1080×1350` 4:5 & `1080×1080` 1:1):** Tanpa teks overlay, tanpa pill, tanpa tombol CTA, tanpa bingkai kotak.\n"
+        "- **Tactile Studio Mockups:** Seluruh materi flat/non-mockup (kalender, kartu promo, papan signage, decal, kolase identitas) dipentaskan ke dalam mockup meja batu travertine, kayu walnut, dan slate arsitektural dengan cahaya jendela & bayangan realistis.\n"
+        "- **Seamless 2-Slide Panoramas:** Booth pameran & panggung lebar `16:9` disajikan menyambung penuh lintas 2 slide tanpa memotong sisi penting.\n"
+        "- **Semua Teks di Caption:** Deskripsi pekerjaan, daftar *deliverables*, link studi kasus Website WTK, dan CTA DM tersedia lengkap di `READY_TO_COPY.txt`.\n\n"
         "## Ringkasan Produksi (100% Gratis · Rp 0 · `AUTO_PUBLISH=false`)\n"
-        f"- **Total Proyek Portofolio:** `{len(catalog_items)} proyek` (100% dari `Website-WTK/data/cms-content.json`)\n"
-        f"- **Total Aset Visual Ter-render:** `{total_rendered_images} gambar` (2× Retina sRGB JPEG, zero-crop 16:9 framing)\n"
-        f"- **Carousel (`1080×1350` · 4:5 Portrait):** `{catalog['format_summary']['carousel_4x5']} proyek`\n"
-        f"- **Single Feed Portrait (`1080×1350` · 4:5):** `{catalog['format_summary']['feed_portrait_4x5']} proyek`\n"
-        f"- **Single Feed Cinema Square (`1080×1080` · 1:1):** `{catalog['format_summary']['feed_cinema_square_1x1']} proyek`\n"
-        "- **Identitas Visual:** Alternating Website-WTK Light (`#F7F6F3`) & Deep Editorial Dark (`#0E0E0D`) + **WTK Set A** spectrum ribbon & logogram.\n\n"
-        "## Daftar Lengkap 28 Konten Portofolio (1 Proyek = 1 Konten)\n\n"
-        "| # | Proyek & Klien | Kategori | Format & Ukuran | Tema | Akses Cepat |\n"
-        "| --- | --- | --- | --- | --- | --- |\n"
+        f"- **Total Proyek:** `{len(catalog_items)} proyek`\n"
+        f"- **Total Aset Visual:** `{total_images} gambar sRGB JPEG`\n"
+        f"- **Carousel (`1080×1350`):** `{catalog['format_summary']['carousel_4x5']} proyek`\n"
+        f"- **Single Feed Portrait (`1080×1350`):** `{catalog['format_summary']['feed_portrait_4x5']} proyek`\n"
+        f"- **Single Feed Square (`1080×1080`):** `{catalog['format_summary']['feed_square_1x1']} proyek`\n\n"
+        "## Daftar Lengkap 28 Konten Portofolio\n\n"
+        "| # | Proyek & Klien | Kategori | Format & Ukuran | Akses Cepat |\n"
+        "| --- | --- | --- | --- | --- |\n"
         + "\n".join(rows_md)
-        + "\n\n## Cara Regenerasi Setelah Update Website-WTK\n"
-        "```bash\n"
-        "python3 scripts/build_portfolio_social_pack.py\n"
-        "```\n"
+        + "\n"
     )
     (PORTFOLIO_REPO / "README.md").write_text(readme, encoding="utf-8")
-    print(f"\nALL DONE: {len(catalog_items)} projects, {total_rendered_images} sRGB JPEG images rendered!")
+    print(f"\nALL DONE (v2 Pure Visual): {len(catalog_items)} projects, {total_images} sRGB JPEG images!")
     return 0
 
 
