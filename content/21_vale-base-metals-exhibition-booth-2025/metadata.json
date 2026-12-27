@@ -11,21 +11,23 @@
   "ai_metadata_stripped": true,
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 5,
+  "slide_count": 6,
   "source_image_count": 4,
   "files": [
     "wtk_21_vale-base-metals-exhibition-booth-2025_slide_01.jpg",
     "wtk_21_vale-base-metals-exhibition-booth-2025_slide_02.jpg",
     "wtk_21_vale-base-metals-exhibition-booth-2025_slide_03.jpg",
     "wtk_21_vale-base-metals-exhibition-booth-2025_slide_04.jpg",
-    "wtk_21_vale-base-metals-exhibition-booth-2025_slide_05.jpg"
+    "wtk_21_vale-base-metals-exhibition-booth-2025_slide_05.jpg",
+    "wtk_21_vale-base-metals-exhibition-booth-2025_slide_06.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_01.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_02.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_03.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_04.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_05.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_05.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_06.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/vale-base-metals-exhibition-booth-2025",
   "deliverables": [
@@ -47,5 +49,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-27T06:39:47.872873+00:00"
+  "generated_at": "2026-12-27T07:32:38.619416+00:00"
 }

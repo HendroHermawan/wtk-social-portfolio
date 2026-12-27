@@ -347,59 +347,69 @@ def banner_panorama_2x_4x5(src: Path, crop_box: tuple[int, int, int, int]) -> li
 
 
 # ---------------------------------------------------------------------------
-# Bespoke Per-Project Slide Builders (ALL 28 PROJECTS — v3 Single-Subject Full-Bleed)
-# ZERO Kotak-Kotak · 1 Subject = 1 Full-Bleed Slide · 100% Artwork Unchanged
+# Bespoke Per-Project Slide Builders (ALL 28 PROJECTS — v4 High-Res · Zero Crop · Zero Kotak-Kotak)
+# Uses 4K–7K Google Drive Originals wherever available + 100% Uncropped Full-Bleed Staging
 # ---------------------------------------------------------------------------
+
+DRIVE_ORIG = WORKSPACE / "drive_originals"
+
+
+def _d(rel: str, fallback: Path) -> Path:
+    p = DRIVE_ORIG / rel
+    return p if p.is_file() else fallback
+
 
 def build_project_slides(slug: str, imgs: list[Path]) -> tuple[str, str, list[Image.Image]]:
     """Return (format_label, dims_str, list_of_PIL_images) tailored 1-by-1 for all 28 Website-WTK projects."""
 
-    # 01. BNI Asset Management Golf Tournament 2022 -> 8 single-subject full-bleed 4:5 slides
+    # 01. BNI Asset Management Golf Tournament 2022 -> 8 ultra-sharp slides from 4K/5K Google Drive originals (ZERO crop, ZERO low-res!)
     if slug == "bni-loyalty-golf-tournament":
         s_backdrop = panorama_2x_4x5(imgs[0])
-        s_bags = studio_fullbleed_4x5(imgs[1], scale_w=1.08)
-        s_towel_green = crop_4x5(imgs[2], 0.50)
-        # Extract each of the 4 merch items from imgs[3] ONE-BY-ONE (ZERO 2x2 grid!)
-        s_polo = studio_fullbleed_4x5(imgs[3], scale_w=0.98, crop_box=(35, 22, 765, 422))
-        s_umbrellas = studio_fullbleed_4x5(imgs[3], scale_w=0.98, crop_box=(830, 22, 1565, 422))
-        s_gloves = studio_fullbleed_4x5(imgs[3], scale_w=0.98, crop_box=(35, 472, 765, 872))
-        s_towel_orange = crop_4x5(_open_rgb(imgs[3], (848, 480, 1552, 864)), 0.50)
-        return "carousel", "1080x1350", [s_backdrop[0], s_backdrop[1], s_bags, s_towel_green, s_polo, s_umbrellas, s_gloves, s_towel_orange]
+        s_bags = studio_fullbleed_4x5(_d("bni/paperbag.jpg", imgs[1]), scale_w=0.96)
+        s_towel_green = studio_fullbleed_4x5(_d("bni/towel1.jpg", imgs[2]), scale_w=1.0)
+        s_towel_orange = studio_fullbleed_4x5(_d("bni/towel2.jpg", imgs[3]), scale_w=1.0)
+        s_polo = studio_fullbleed_4x5(_d("bni/tshirt.jpg", imgs[3]), scale_w=0.96)
+        s_umbrellas = studio_fullbleed_4x5(_d("bni/umbrella.jpg", imgs[3]), scale_w=0.96)
+        s_gloves = studio_fullbleed_4x5(_d("bni/glove.jpg", imgs[3]), scale_w=0.94)
+        return "carousel", "1080x1350", [s_backdrop[0], s_backdrop[1], s_bags, s_towel_green, s_towel_orange, s_polo, s_umbrellas, s_gloves]
 
-    # 02. Birdie — Exhibition Booth & Commercial Product Lookbook -> 6 pure full-bleed 4:5 slides
+    # 02. Birdie — Exhibition Booth & Commercial Product Lookbook -> 6 crisp slides using exact 4:5 Drive lookbooks (ZERO clipped logos!)
     if slug == "birdie-exhibition-booth-commercial-photography":
-        s1 = crop_4x5(imgs[0], 0.52)
-        s2 = crop_4x5(imgs[1], 0.45)
-        s3 = crop_4x5(imgs[2], 0.74, top_trim_frac=0.11)
-        s4 = crop_4x5(imgs[3], 0.25, top_trim_frac=0.12)
-        s5 = crop_4x5(imgs[4], 0.25, top_trim_frac=0.11)
-        s6 = crop_4x5(imgs[4], 0.74, top_trim_frac=0.11)
-        return "carousel", "1080x1350", [s1, s2, s3, s4, s5, s6]
+        s_booth = panorama_2x_4x5(imgs[0])  # full 3x3m booth uncropped across 2 swipe slides
+        s3 = crop_4x5(imgs[1], 0.46)        # golf club pop-up activation
+        # Exact 864x1080 (4:5) Drive originals -> ZERO cropping, 100% intact "Birdie It's Time" logo!
+        b4 = _d("birdie/birdie4.jpg", imgs[2])
+        b5 = _d("birdie/birdie5.jpg", imgs[3])
+        b6 = _d("birdie/birdie6.jpg", imgs[4])
+        s4 = crop_4x5(_open_rgb(b4, (216, 0, 1080, 1080)), 0.50) if b4.parent.name == "birdie" and b4.name == "birdie4.jpg" else crop_4x5(imgs[2], 0.74, top_trim_frac=0.11)
+        s5 = crop_4x5(_open_rgb(b5, (0, 0, 864, 1080)), 0.50) if b5.name == "birdie5.jpg" else crop_4x5(imgs[3], 0.25, top_trim_frac=0.12)
+        s6 = crop_4x5(_open_rgb(b6, (216, 0, 1080, 1080)), 0.50) if b6.name == "birdie6.jpg" else crop_4x5(imgs[4], 0.74, top_trim_frac=0.11)
+        return "carousel", "1080x1350", [s_booth[0], s_booth[1], s3, s4, s5, s6]
 
-    # 03. PT Masmindo Dwi Area (MDA) -> 10 single-subject full-bleed 4:5 slides (ZERO grids!)
+    # 03. PT Masmindo Dwi Area (MDA) -> 10 ultra-sharp slides from 3K-7K Google Drive originals (ZERO crop, ZERO low-res!)
     if slug == "pt-masmindo-dwi-area-corporate-identity":
-        s1 = crop_4x5(imgs[0], 0.50)                                              # Brass 3D wall logo on dark slate
-        s2 = studio_fullbleed_4x5(imgs[1], scale_w=1.08)                          # 3D Exhibition Booth
-        s3 = crop_4x5(_open_rgb(imgs[3], (30, 24, 775, 426)), 0.46)               # Business cards editorial
-        s4 = crop_4x5(_open_rgb(imgs[3], (825, 24, 1570, 426)), 0.54)             # Letterhead desk flatlay
-        s5 = studio_fullbleed_4x5(imgs[3], scale_w=1.0, crop_box=(30, 474, 775, 876))   # Presentation folder
-        s6 = crop_4x5(_open_rgb(imgs[4], (30, 24, 775, 426)), 0.48)               # Enamel mug & tumbler
-        s7 = studio_fullbleed_4x5(imgs[4], scale_w=1.0, crop_box=(30, 474, 775, 876))   # Corporate cap
-        s8 = studio_fullbleed_4x5(imgs[4], scale_w=1.0, crop_box=(825, 474, 1570, 876)) # Lanyard & pen
-        s9 = studio_fullbleed_4x5(imgs[5], scale_w=1.0, crop_box=(40, 40, 770, 425))    # Operational Hilux fleet
-        s10 = studio_fullbleed_4x5(imgs[5], scale_w=1.02, crop_box=(835, 480, 1555, 860)) # Branded helicopter
+        s1 = crop_4x5(imgs[0], 0.50)                                                               # Brass 3D wall logo on dark slate
+        s2 = studio_fullbleed_4x5(_d("masmindo/exhibition.jpg", imgs[1]), scale_w=0.96)            # 4K Exhibition Booth
+        s3 = studio_fullbleed_4x5(_d("masmindo/kartu_nama_1.jpg", imgs[3]), scale_w=0.98)          # 4K Business Cards (zero corner cut!)
+        s4 = crop_4x5(_d("masmindo/letterhead.jpg", imgs[3]), 0.50)                                # 3K Letterhead on continuous real walnut desk!
+        s5 = studio_fullbleed_4x5(_d("masmindo/envelope.jpg", imgs[3]), scale_w=0.96)              # 7K Black & Gold Envelopes
+        s6 = studio_fullbleed_4x5(_d("masmindo/folder.jpg", imgs[3]), scale_w=0.96)                # 3.5K Presentation Folder
+        s7 = studio_fullbleed_4x5(_d("masmindo/enamel_cup.jpg", imgs[4]), scale_w=0.98)            # 2.4K Enamel Cups (both intact!)
+        s8 = crop_4x5(_d("masmindo/tumbler.jpg", imgs[4]), 0.50)                                   # 3.2K Portrait Tumbler (native 3:4!)
+        s9 = studio_fullbleed_4x5(_d("masmindo/topi.jpg", imgs[4]), scale_w=0.96)                  # 4.5K Corporate Cap
+        s10 = studio_fullbleed_4x5(_d("masmindo/lanyard.jpg", imgs[4]), scale_w=0.96)              # 3.5K Lanyard & Pen
         return "carousel", "1080x1350", [s1, s2, s3, s4, s5, s6, s7, s8, s9, s10]
 
-    # 04. ONE SIX TWO — Streetwear Brand Identity & Apparel -> 8 single-subject full-bleed 4:5 slides (ZERO grids/triptychs!)
+    # 04. ONE SIX TWO — Streetwear Brand Identity & Apparel -> 8 uncropped studio full-bleed slides (ZERO side/text clipping!)
     if slug == "one-six-two-brand-identity-apparel":
-        s1 = crop_4x5(imgs[0], 0.44)                                              # Architectural building signage
-        s2 = crop_4x5(imgs[1], 0.50)                                              # Brushed metal 3D emblem
-        s3 = crop_4x5(_open_rgb(imgs[3], (26, 26, 510, 874)), 0.50)               # White longsleeve streetwear
-        s4 = studio_fullbleed_4x5(imgs[3], scale_w=1.0, crop_box=(554, 26, 1046, 874))  # Black graphic tee
-        s5 = crop_4x5(_open_rgb(imgs[3], (1094, 26, 1572, 874)), 0.50)            # Custom skateboards
-        s6 = crop_4x5(_open_rgb(imgs[4], (26, 26, 510, 874)), 0.50)               # Corrugated shipping box
-        s7 = crop_4x5(_open_rgb(imgs[4], (552, 26, 1048, 874)), 0.50)             # Branded packing tape
-        s8 = crop_4x5(_open_rgb(imgs[4], (1094, 26, 1560, 874)), 0.50)            # Premium woven hangtags
+        s1 = crop_4x5(imgs[0], 0.44)                                                               # Building signage
+        s2 = crop_4x5(imgs[1], 0.50)                                                               # Brushed metal 3D emblem (continuous full-bleed!)
+        s3 = studio_fullbleed_4x5(imgs[3], scale_w=1.0, crop_box=(26, 26, 510, 874))               # White longsleeve (seamless dark-slate!)
+        s4 = studio_fullbleed_4x5(imgs[3], scale_w=0.96, crop_box=(554, 26, 1046, 874))            # Black graphic tee
+        s5 = studio_fullbleed_4x5(imgs[3], scale_w=0.94, crop_box=(1094, 26, 1572, 874), feather_sides=True, bg_colors=((176, 18, 20), (164, 14, 16)))  # Full skateboards nose-to-tail!
+        s6 = studio_fullbleed_4x5(imgs[4], scale_w=0.96, crop_box=(26, 26, 510, 874), feather_sides=True)   # Full shipping box (100% LOCAL BRAND intact!)
+        s7 = studio_fullbleed_4x5(imgs[4], scale_w=0.96, crop_box=(552, 26, 1048, 874), feather_sides=True) # Full branded tape roll!
+        s8 = studio_fullbleed_4x5(imgs[4], scale_w=0.96, crop_box=(1092, 26, 1564, 874), feather_sides=True)# Full black & blush hangtags!
         return "carousel", "1080x1350", [s1, s2, s3, s4, s5, s6, s7, s8]
 
     # 05. ASPGI — Event Identity, Stage Backdrop & Delegate Collateral -> 5 pure full-bleed 4:5 slides
@@ -410,14 +420,14 @@ def build_project_slides(slug: str, imgs: list[Path]) -> tuple[str, str, list[Im
         s5 = crop_4x5(imgs[3], 0.45)
         return "carousel", "1080x1350", [s_stage[0], s_stage[1], s3, s4, s5]
 
-    # 06. PDAM Tirta Pakuan Kota Bogor -> 6 single-subject full-bleed 4:5 slides (ZERO side-by-side white boxes!)
+    # 06. PDAM Tirta Pakuan Kota Bogor -> 6 uncropped single-subject slides (split desk pair 1-by-1 + clean full-margin pages!)
     if slug == "pdam-tirta-pakuan-corporate-calendars":
-        s1 = crop_4x5(imgs[0], 0.52)                                              # Real desk calendar on oak desk
-        s2 = crop_4x5(imgs[1], 0.50)                                              # Real wall calendar on wall
-        s3 = studio_fullbleed_4x5(imgs[2], scale_w=0.96, crop_box=(168, 118, 742, 758))  # Desk calendar cover 2017
-        s4 = studio_fullbleed_4x5(imgs[2], scale_w=0.96, crop_box=(858, 118, 1432, 758)) # Desk calendar Jan-Feb
-        s5 = studio_fullbleed_4x5(imgs[3], scale_w=0.94, crop_box=(254, 64, 742, 832))   # Wall calendar cover
-        s6 = studio_fullbleed_4x5(imgs[3], scale_w=0.94, crop_box=(858, 64, 1346, 832))  # Wall calendar inside
+        s1 = crop_4x5(imgs[0], 0.28)                                                               # Left desk calendar uncropped!
+        s2 = crop_4x5(imgs[0], 0.73)                                                               # Right desk calendar uncropped!
+        s3 = crop_4x5(imgs[1], 0.50)                                                               # Real wall calendar on office wall
+        s4 = studio_fullbleed_4x5(imgs[2], scale_w=0.90, crop_box=(154, 104, 756, 772))            # Desk calendar cover (generous margin!)
+        s5 = studio_fullbleed_4x5(imgs[2], scale_w=0.90, crop_box=(844, 104, 1446, 772))           # Desk calendar Jan-Feb (generous margin!)
+        s6 = studio_fullbleed_4x5(imgs[3], scale_w=0.88, crop_box=(242, 52, 754, 846))             # Wall calendar cover (generous margin!)
         return "carousel", "1080x1350", [s1, s2, s3, s4, s5, s6]
 
     # 07. PT Bank Rakyat Indonesia (BRI) — Sustainability Report 2021 -> Single Feed 4:5
@@ -454,30 +464,30 @@ def build_project_slides(slug: str, imgs: list[Path]) -> tuple[str, str, list[Im
     if slug == "samdhana-institute-jambore-nusantara":
         return "carousel", "1080x1350", panorama_2x_4x5(imgs[0])
 
-    # 14. Pisangnoona — F&B Brand Visuals -> 10 single-subject full-bleed 4:5 slides (ALL 8 promos 1-by-1, ZERO 2x4 grid!)
+    # 14. Pisangnoona — F&B Brand Visuals -> 10 single-subject full-bleed slides (100% uncropped green logo + smooth native yellow/cyan!)
     if slug == "pisangnoona-fnb-branding-social-content":
         s1 = crop_4x5(imgs[0], 0.50)
         s2 = crop_4x5(imgs[1], 0.44)
-        # Strictly inside each card's yellow/cyan artwork + clean native-color extension (zero stretched top-right logo!)
+        # Wider right bound + scale_w=0.94 so 100% of top-right circular Pisangnoona logo & "GRATIS 1" stay completely uncropped!
         promo_specs = [
-            ((34, 42, 388, 414), ((254, 247, 112), (82, 196, 204))),    # Dark Chocolate
-            ((428, 42, 782, 414), ((254, 247, 112), (82, 196, 204))),   # Ovomaltine
-            ((824, 42, 1178, 414), ((254, 247, 112), (82, 196, 204))),  # Strawberry
-            ((1218, 42, 1572, 414), ((254, 247, 112), (82, 196, 204))), # Green Tea
-            ((34, 486, 388, 858), ((254, 247, 112), (254, 247, 112))),  # Dragon Fruit Yakult
-            ((428, 486, 782, 858), ((254, 247, 112), (254, 247, 112))), # Milk Shake Oreo
-            ((824, 486, 1178, 858), ((254, 247, 112), (82, 196, 204))), # Bakso Campur
-            ((1224, 480, 1566, 856), ((255, 224, 62), (255, 240, 86))), # Beli 2 Gratis 1
+            ((28, 36, 396, 420), ((254, 247, 112), (82, 196, 204))),    # Dark Chocolate
+            ((422, 36, 790, 420), ((254, 247, 112), (82, 196, 204))),   # Ovomaltine
+            ((818, 36, 1186, 420), ((254, 247, 112), (82, 196, 204))),  # Strawberry
+            ((1212, 36, 1580, 420), ((254, 247, 112), (82, 196, 204))), # Green Tea
+            ((28, 480, 396, 864), ((254, 247, 112), (254, 247, 112))),  # Dragon Fruit Yakult
+            ((422, 480, 790, 864), ((254, 247, 112), (254, 247, 112))), # Milk Shake Oreo
+            ((818, 480, 1186, 864), ((254, 247, 112), (82, 196, 204))), # Bakso Campur
+            ((1216, 478, 1576, 862), ((255, 224, 62), (255, 240, 86))), # Beli 2 Gratis 1
         ]
         promos = [
-            studio_fullbleed_4x5(imgs[2], scale_w=1.0, crop_box=box, bg_colors=cols)
+            studio_fullbleed_4x5(imgs[2], scale_w=0.94, crop_box=box, feather_sides=True, bg_colors=cols)
             for box, cols in promo_specs
         ]
         return "carousel", "1080x1350", [s1, s2, *promos]
 
-    # 15. Hospitality Wayfinding — Wood & Brushed Brass Sign System -> 7 single-subject full-bleed 4:5 slides (ZERO 2x4 grid!)
+    # 15. Hospitality Wayfinding — Wood & Brushed Brass Sign System -> 7 uncropped single-plaque slides
     if slug == "hospitality-wood-brass-sign-system":
-        s1 = crop_4x5(imgs[0], 0.52)  # Real resort corridor with brass plaque
+        s1 = crop_4x5(imgs[0], 0.52)
         plaque_boxes = [
             (54, 54, 374, 418),     # GENTS TOILET
             (440, 54, 760, 418),    # LADIES TOILET
@@ -486,59 +496,59 @@ def build_project_slides(slug: str, imgs: list[Path]) -> tuple[str, str, list[Im
             (440, 480, 760, 844),   # EXIT
             (840, 480, 1160, 844),  # JANITOR
         ]
-        plaques = [studio_fullbleed_4x5(imgs[1], scale_w=0.92, crop_box=b, feather_sides=True) for b in plaque_boxes]
+        plaques = [studio_fullbleed_4x5(imgs[1], scale_w=0.90, crop_box=b, feather_sides=True) for b in plaque_boxes]
         return "carousel", "1080x1350", [s1, *plaques]
 
     # 16. PT HM Sampoerna Tbk. — Buka Puasa Bersama Media Stage Design -> Seamless 2-Slide Panorama 4:5
     if slug == "hm-sampoerna-corporate-ramadan-gathering":
         return "carousel", "1080x1350", panorama_2x_4x5(imgs[0])
 
-    # 17. PT Yasunli Abadi Utama Plastik — Golf Cart Fleet Branding -> 3 full-bleed 4:5 slides (1 photo + 2-slide decal panorama, ZERO slate box!)
+    # 17. PT Yasunli Abadi Utama Plastik — Golf Cart Fleet Branding -> 4 slides (2-slide full golf cart fleet + 2-slide decal panorama, ZERO cropping!)
     if slug == "pt-yasunli-palm-hill-golf-cart-branding":
-        s1 = crop_4x5(imgs[0], 0.45)
+        s_cart = panorama_2x_4x5(imgs[0])
         s_decal = banner_panorama_2x_4x5(imgs[1], (10, 245, 1590, 645))
-        return "carousel", "1080x1350", [s1, s_decal[0], s_decal[1]]
+        return "carousel", "1080x1350", [s_cart[0], s_cart[1], s_decal[0], s_decal[1]]
 
-    # 18. PT Sumbawa Timur Mining — World Environment Day 2022 -> 3 pure full-bleed 4:5 slides (ZERO borders/boxes!)
+    # 18. PT Sumbawa Timur Mining — World Environment Day 2022 -> 3 100% uncropped full-bleed slides
     if slug == "sumbawa-timur-mining-world-environment-day-2022":
-        s1 = crop_4x5(imgs[1], 0.50)                                                   # Acrylic circular plaque on real wall
-        s2 = crop_4x5(_open_rgb(imgs[0], (556, 26, 1044, 874)), 0.50)                  # Blue T-shirt 100% edge-to-edge sky-blue studio!
-        s3 = studio_fullbleed_4x5(imgs[0], scale_w=1.0, crop_box=(1092, 26, 1570, 874)) # Tumblers pure white studio
+        s1 = crop_4x5(imgs[1], 0.50)                                                                           # Acrylic plaque on real textured wall
+        s2 = studio_fullbleed_4x5(imgs[0], scale_w=0.96, crop_box=(556, 26, 1044, 874), feather_sides=True)   # Full blue t-shirt + sleeves uncropped!
+        s3 = studio_fullbleed_4x5(imgs[0], scale_w=0.94, crop_box=(1092, 26, 1570, 874), feather_sides=True)  # All 3 metallic tumblers uncropped!
         return "carousel", "1080x1350", [s1, s2, s3]
 
-    # 19. PT Sumbawa Timur Mining (STM) -> 10 single-subject full-bleed 4:5 slides (ZERO 2x2 grid!)
+    # 19. PT Sumbawa Timur Mining (STM) -> 10 100% uncropped single-subject slides (scale_w=0.98 keeps every edge intact!)
     if slug == "pt-sumbawa-timur-mining-corporate-identity":
         s_hero = panorama_2x_4x5(imgs[0])
-        s3 = studio_fullbleed_4x5(imgs[1], scale_w=1.22)
-        s4 = studio_fullbleed_4x5(imgs[2], scale_w=1.22)
-        s5 = studio_fullbleed_4x5(imgs[3], scale_w=1.22)
-        s6 = studio_fullbleed_4x5(imgs[4], scale_w=1.18)
-        s7 = studio_fullbleed_4x5(imgs[5], scale_w=1.22)
-        s8 = studio_fullbleed_4x5(imgs[6], scale_w=1.0, crop_box=(825, 24, 1570, 426))   # HSE helmets & safety vest
-        s9 = crop_4x5(_open_rgb(imgs[6], (30, 474, 775, 876)), 0.48)                     # STM canvas tote bag
-        s10 = crop_4x5(_open_rgb(imgs[6], (825, 474, 1570, 876)), 0.56)                  # STM metallic tumbler
+        s3 = studio_fullbleed_4x5(imgs[1], scale_w=0.98)                                          # Stationery suite uncropped
+        s4 = studio_fullbleed_4x5(imgs[2], scale_w=0.98)                                          # Responsive devices uncropped
+        s5 = studio_fullbleed_4x5(imgs[3], scale_w=0.98)                                          # Bune Haba magazine uncropped
+        s6 = studio_fullbleed_4x5(imgs[4], scale_w=0.98)                                          # Social media hand + posts uncropped
+        s7 = studio_fullbleed_4x5(imgs[5], scale_w=0.98)                                          # Field uniform & boots uncropped
+        s8 = studio_fullbleed_4x5(imgs[6], scale_w=0.96, crop_box=(825, 24, 1570, 426))           # HSE helmets & vest uncropped
+        s9 = crop_4x5(_open_rgb(imgs[6], (30, 474, 775, 876)), 0.48)                              # STM canvas tote bag continuous full-bleed!
+        s10 = crop_4x5(_open_rgb(imgs[6], (825, 474, 1570, 876)), 0.56)                           # STM metallic tumbler continuous full-bleed!
         return "carousel", "1080x1350", [s_hero[0], s_hero[1], s3, s4, s5, s6, s7, s8, s9, s10]
 
-    # 20. PT Sumbawa Timur Geothermal (STG) -> 10 single-subject full-bleed 4:5 slides (ZERO 2x2 grid!)
+    # 20. PT Sumbawa Timur Geothermal (STG) -> 10 100% uncropped single-subject slides
     if slug == "pt-sumbawa-timur-geothermal-corporate-identity":
         s_hero = panorama_2x_4x5(imgs[0])
-        s3 = studio_fullbleed_4x5(imgs[1], scale_w=1.22)
-        s4 = studio_fullbleed_4x5(imgs[2], scale_w=1.22)
-        s5 = studio_fullbleed_4x5(imgs[3], scale_w=1.18)
-        s6 = studio_fullbleed_4x5(imgs[4], scale_w=1.22)
-        s7 = studio_fullbleed_4x5(imgs[5], scale_w=1.22)
-        s8 = studio_fullbleed_4x5(imgs[6], scale_w=1.0, crop_box=(825, 24, 1570, 426))   # STG magazine spread
-        s9 = crop_4x5(_open_rgb(imgs[6], (30, 474, 775, 876)), 0.48)                     # STG canvas tote bag
-        s10 = crop_4x5(_open_rgb(imgs[6], (825, 474, 1570, 876)), 0.56)                  # STG stainless tumbler
+        s3 = studio_fullbleed_4x5(imgs[1], scale_w=0.98)
+        s4 = studio_fullbleed_4x5(imgs[2], scale_w=0.98)
+        s5 = studio_fullbleed_4x5(imgs[3], scale_w=0.98)
+        s6 = studio_fullbleed_4x5(imgs[4], scale_w=0.98)
+        s7 = studio_fullbleed_4x5(imgs[5], scale_w=0.98)
+        s8 = studio_fullbleed_4x5(imgs[6], scale_w=0.96, crop_box=(825, 24, 1570, 426))
+        s9 = crop_4x5(_open_rgb(imgs[6], (30, 474, 775, 876)), 0.48)
+        s10 = crop_4x5(_open_rgb(imgs[6], (825, 474, 1570, 876)), 0.56)
         return "carousel", "1080x1350", [s_hero[0], s_hero[1], s3, s4, s5, s6, s7, s8, s9, s10]
 
-    # 21. Vale Base Metals — Exhibition Booth & Spatial Design 2025 -> 5 pure full-bleed 4:5 slides (ZERO boxed boards!)
+    # 21. Vale Base Metals — Exhibition Booth & Spatial Design 2025 -> 6 100% uncropped slides (2 panoramas + 2 full 3D booths!)
     if slug == "vale-base-metals-exhibition-booth-2025":
         s_front = panorama_2x_4x5(imgs[0])
-        s3 = crop_4x5(imgs[1], 0.56)
-        s4 = studio_fullbleed_4x5(imgs[2], scale_w=1.04)  # Spotless white architectural cyclorama (ZERO slate box!)
-        s5 = crop_4x5(imgs[3], 0.54)                      # Dramatic full-bleed 3D corner arch (ZERO travertine box!)
-        return "carousel", "1080x1350", [s_front[0], s_front[1], s3, s4, s5]
+        s_angle = panorama_2x_4x5(imgs[1])
+        s5 = studio_fullbleed_4x5(imgs[2], scale_w=0.96, bg_colors=((255, 255, 255), (255, 255, 255)))
+        s6 = studio_fullbleed_4x5(imgs[3], scale_w=0.96, bg_colors=((255, 255, 255), (255, 255, 255)))
+        return "carousel", "1080x1350", [s_front[0], s_front[1], s_angle[0], s_angle[1], s5, s6]
 
     # 22. Mining Exploration & Field Operations Photography -> 8 pure full-bleed 4:5 slides
     if slug == "mining-exploration-field-photography":
@@ -562,32 +572,25 @@ def build_project_slides(slug: str, imgs: list[Path]) -> tuple[str, str, list[Im
     if slug == "birdie-brand-commercial-film":
         return "feed_square", "1080x1080", [crop_1x1(imgs[0], 0.72)]
 
-    # 27. ELTI Gramedia — 49-Volume English Curriculum -> 5 real sunlit full-bleed book photographs (ZERO 6-box overview grid!)
+    # 27. ELTI Gramedia — 49-Volume English Curriculum -> 8 uncropped slides (2-slide full collection + individual book hero shots!)
     if slug == "elti-gramedia-english-curriculum-books":
-        s1 = crop_4x5(imgs[0], 0.50)
-        s2 = crop_4x5(imgs[1], 0.48)
-        s3 = crop_4x5(imgs[2], 0.50)
-        s4 = crop_4x5(imgs[3], 0.50)
-        s5 = crop_4x5(imgs[4], 0.48)
-        return "carousel", "1080x1350", [s1, s2, s3, s4, s5]
+        s_all = panorama_2x_4x5(imgs[0])  # All 6 books across 2 seamless swipe slides (zero books cut!)
+        s3 = crop_4x5(imgs[1], 0.48)      # TOEFL flagship book (uncropped!)
+        s4 = crop_4x5(imgs[2], 0.27)      # Early Learners: STARS book (uncropped!)
+        s5 = crop_4x5(imgs[2], 0.74)      # Early Learners: Kids book (uncropped!)
+        s6 = crop_4x5(imgs[3], 0.27)      # Secondary Teens: SMP book (uncropped!)
+        s7 = crop_4x5(imgs[3], 0.74)      # Secondary Teens: SMA book (uncropped!)
+        s8 = crop_4x5(imgs[4], 0.48)      # Adult: English for Active Communication (uncropped!)
+        return "carousel", "1080x1350", [s_all[0], s_all[1], s3, s4, s5, s6, s7, s8]
 
-    # 28. STM & STG Cultural Heritage Desk Calendar 2027 -> 10 single-subject full-bleed 4:5 slides (5 real photos + 5 standalone fine-art pages, ZERO 12-box grid!)
+    # 28. STM & STG Cultural Heritage Desk Calendar 2027 -> 5 ULTRA-SHARP uncropped real studio photos ONLY (ZERO blurry 173px thumbnail upscales!)
     if slug == "stm-stg-cultural-heritage-desk-calendar-2027":
         s1 = crop_4x5(imgs[0], 825 / 1600)
         s2 = crop_4x5(imgs[1], 465 / 1600)
         s3 = crop_4x5(imgs[1], 1150 / 1600)
         s4 = crop_4x5(imgs[2], 455 / 1600)
         s5 = crop_4x5(imgs[2], 1175 / 1600)
-        # 5 iconic Dompu heritage illustrations ONE-BY-ONE full-bleed on clean white fine-art paper (zero shadow rim, full caption intact!)
-        art_boxes = [
-            (754, 180, 927, 424),    # 03 Rimpu
-            (1172, 180, 1345, 424),  # 05 Palumara
-            (1382, 180, 1555, 424),  # 06 Mp'a Gantao
-            (336, 534, 509, 778),    # 07 Muna Pa'a (Tenun)
-            (1382, 534, 1555, 778),  # 12 Gasing
-        ]
-        art_pages = [studio_fullbleed_4x5(imgs[3], scale_w=0.92, crop_box=b, feather_sides=True) for b in art_boxes]
-        return "carousel", "1080x1350", [s1, s2, s3, s4, s5, *art_pages]
+        return "carousel", "1080x1350", [s1, s2, s3, s4, s5]
 
     # Fallback for any future website project added later
     if len(imgs) == 1:

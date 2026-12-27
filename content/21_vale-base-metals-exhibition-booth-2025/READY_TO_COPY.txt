@@ -5,7 +5,7 @@ WEBSITE WTK 1 PORTFOLIO SOCIAL PACK (PURE VISUAL) — PROYEK #21 / 28
 Judul Proyek : Vale Base Metals — Exhibition Booth & Spatial Design 2025
 Klien        : Vale Base Metals
 Kategori     : Branding & Identity (2025)
-Format IG    : CAROUSEL (5 slide · 1080x1350 sRGB JPEG · Pure Visual Full-Bleed)
+Format IG    : CAROUSEL (6 slide · 1080x1350 sRGB JPEG · Pure Visual Full-Bleed)
 Website WTK  : https://website-wtk.vercel.app/work/vale-base-metals-exhibition-booth-2025
 Status       : review (AUTO_PUBLISH=false · Manual Posting)
 
@@ -15,6 +15,7 @@ Slide 02: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/
 Slide 03: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_03.jpg
 Slide 04: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_04.jpg
 Slide 05: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_05.jpg
+Slide 06: https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_06.jpg
 
 --------------------------------------------------------------------
 CAPTION INDONESIA (SIAP COPY-PASTE — SEMUA TEKS DI CAPTION)

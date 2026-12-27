@@ -4,7 +4,7 @@
   "source_website_repo": "HendroHermawan/Website-WTK",
   "portfolio_social_repo": "HendroHermawan/wtk-social-portfolio",
   "brand": "PT Warna Timur Kreasindo (@warnatimurkreasindo)",
-  "generated_at": "2026-12-27T06:39:53.894101+00:00",
+  "generated_at": "2026-12-27T07:32:43.551806+00:00",
   "auto_publish": false,
   "ai_metadata_stripped": true,
   "total_projects": 28,
@@ -71,7 +71,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:28.294359+00:00"
+      "generated_at": "2026-12-27T07:32:04.074908+00:00"
     },
     {
       "index": 2,
@@ -124,7 +124,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:29.149576+00:00"
+      "generated_at": "2026-12-27T07:32:05.040746+00:00"
     },
     {
       "index": 3,
@@ -187,7 +187,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:30.916283+00:00"
+      "generated_at": "2026-12-27T07:32:13.000602+00:00"
     },
     {
       "index": 4,
@@ -245,7 +245,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:32.182868+00:00"
+      "generated_at": "2026-12-27T07:32:15.834444+00:00"
     },
     {
       "index": 5,
@@ -296,7 +296,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:32.845662+00:00"
+      "generated_at": "2026-12-27T07:32:16.696508+00:00"
     },
     {
       "index": 6,
@@ -349,7 +349,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:34.698922+00:00"
+      "generated_at": "2026-12-27T07:32:18.530190+00:00"
     },
     {
       "index": 7,
@@ -391,7 +391,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:34.845449+00:00"
+      "generated_at": "2026-12-27T07:32:18.711312+00:00"
     },
     {
       "index": 8,
@@ -433,7 +433,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:35.001691+00:00"
+      "generated_at": "2026-12-27T07:32:18.902071+00:00"
     },
     {
       "index": 9,
@@ -475,7 +475,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:35.132778+00:00"
+      "generated_at": "2026-12-27T07:32:19.047739+00:00"
     },
     {
       "index": 10,
@@ -526,7 +526,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:35.827694+00:00"
+      "generated_at": "2026-12-27T07:32:19.845629+00:00"
     },
     {
       "index": 11,
@@ -568,7 +568,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:35.969542+00:00"
+      "generated_at": "2026-12-27T07:32:20.033544+00:00"
     },
     {
       "index": 12,
@@ -612,7 +612,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:36.225759+00:00"
+      "generated_at": "2026-12-27T07:32:20.356367+00:00"
     },
     {
       "index": 13,
@@ -656,7 +656,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:36.504036+00:00"
+      "generated_at": "2026-12-27T07:32:20.693547+00:00"
     },
     {
       "index": 14,
@@ -717,7 +717,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:39.076767+00:00"
+      "generated_at": "2026-12-27T07:32:24.618518+00:00"
     },
     {
       "index": 15,
@@ -771,7 +771,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:41.673410+00:00"
+      "generated_at": "2026-12-27T07:32:28.368042+00:00"
     },
     {
       "index": 16,
@@ -815,7 +815,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:41.948201+00:00"
+      "generated_at": "2026-12-27T07:32:28.834072+00:00"
     },
     {
       "index": 17,
@@ -830,17 +830,19 @@
       "ai_metadata_stripped": true,
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 3,
+      "slide_count": 4,
       "source_image_count": 2,
       "files": [
         "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_01.jpg",
         "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_02.jpg",
-        "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_03.jpg"
+        "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_03.jpg",
+        "wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_04.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_02.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_03.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_03.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/17_pt-yasunli-palm-hill-golf-cart-branding/wtk_17_pt-yasunli-palm-hill-golf-cart-branding_slide_04.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/pt-yasunli-palm-hill-golf-cart-branding",
       "deliverables": [
@@ -861,7 +863,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:42.305110+00:00"
+      "generated_at": "2026-12-27T07:32:29.558258+00:00"
     },
     {
       "index": 18,
@@ -908,7 +910,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:42.958136+00:00"
+      "generated_at": "2026-12-27T07:32:30.863063+00:00"
     },
     {
       "index": 19,
@@ -971,7 +973,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:45.054644+00:00"
+      "generated_at": "2026-12-27T07:32:34.564076+00:00"
     },
     {
       "index": 20,
@@ -1034,7 +1036,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:47.111821+00:00"
+      "generated_at": "2026-12-27T07:32:37.334488+00:00"
     },
     {
       "index": 21,
@@ -1049,21 +1051,23 @@
       "ai_metadata_stripped": true,
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 5,
+      "slide_count": 6,
       "source_image_count": 4,
       "files": [
         "wtk_21_vale-base-metals-exhibition-booth-2025_slide_01.jpg",
         "wtk_21_vale-base-metals-exhibition-booth-2025_slide_02.jpg",
         "wtk_21_vale-base-metals-exhibition-booth-2025_slide_03.jpg",
         "wtk_21_vale-base-metals-exhibition-booth-2025_slide_04.jpg",
-        "wtk_21_vale-base-metals-exhibition-booth-2025_slide_05.jpg"
+        "wtk_21_vale-base-metals-exhibition-booth-2025_slide_05.jpg",
+        "wtk_21_vale-base-metals-exhibition-booth-2025_slide_06.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_03.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_04.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_05.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_05.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/21_vale-base-metals-exhibition-booth-2025/wtk_21_vale-base-metals-exhibition-booth-2025_slide_06.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/vale-base-metals-exhibition-booth-2025",
       "deliverables": [
@@ -1085,7 +1089,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:47.872873+00:00"
+      "generated_at": "2026-12-27T07:32:38.619416+00:00"
     },
     {
       "index": 22,
@@ -1142,7 +1146,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:49.036101+00:00"
+      "generated_at": "2026-12-27T07:32:40.020134+00:00"
     },
     {
       "index": 23,
@@ -1193,7 +1197,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:49.760826+00:00"
+      "generated_at": "2026-12-27T07:32:40.828130+00:00"
     },
     {
       "index": 24,
@@ -1241,7 +1245,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:50.318587+00:00"
+      "generated_at": "2026-12-27T07:32:41.421017+00:00"
     },
     {
       "index": 25,
@@ -1285,7 +1289,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:50.412915+00:00"
+      "generated_at": "2026-12-27T07:32:41.531526+00:00"
     },
     {
       "index": 26,
@@ -1328,7 +1332,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:50.511352+00:00"
+      "generated_at": "2026-12-27T07:32:41.628683+00:00"
     },
     {
       "index": 27,
@@ -1343,21 +1347,27 @@
       "ai_metadata_stripped": true,
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 5,
+      "slide_count": 8,
       "source_image_count": 6,
       "files": [
         "wtk_27_elti-gramedia-english-curriculum-books_slide_01.jpg",
         "wtk_27_elti-gramedia-english-curriculum-books_slide_02.jpg",
         "wtk_27_elti-gramedia-english-curriculum-books_slide_03.jpg",
         "wtk_27_elti-gramedia-english-curriculum-books_slide_04.jpg",
-        "wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg"
+        "wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg",
+        "wtk_27_elti-gramedia-english-curriculum-books_slide_06.jpg",
+        "wtk_27_elti-gramedia-english-curriculum-books_slide_07.jpg",
+        "wtk_27_elti-gramedia-english-curriculum-books_slide_08.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_03.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_04.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_06.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_07.jpg",
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_08.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books",
       "deliverables": [
@@ -1380,7 +1390,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:51.156879+00:00"
+      "generated_at": "2026-12-27T07:32:42.790326+00:00"
     },
     {
       "index": 28,
@@ -1395,31 +1405,21 @@
       "ai_metadata_stripped": true,
       "format": "carousel",
       "dimensions": "1080x1350",
-      "slide_count": 10,
+      "slide_count": 5,
       "source_image_count": 4,
       "files": [
         "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_01.jpg",
         "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_02.jpg",
         "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_03.jpg",
         "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_04.jpg",
-        "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg",
-        "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_06.jpg",
-        "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_07.jpg",
-        "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_08.jpg",
-        "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_09.jpg",
-        "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_10.jpg"
+        "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg"
       ],
       "public_urls": [
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_01.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_02.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_03.jpg",
         "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_04.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_06.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_07.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_08.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_09.jpg",
-        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_10.jpg"
+        "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg"
       ],
       "website_url": "https://website-wtk.vercel.app/work/stm-stg-cultural-heritage-desk-calendar-2027",
       "deliverables": [
@@ -1441,7 +1441,7 @@
       ],
       "status": "review",
       "auto_publish": false,
-      "generated_at": "2026-12-27T06:39:53.893532+00:00"
+      "generated_at": "2026-12-27T07:32:43.551390+00:00"
     }
   ]
 }

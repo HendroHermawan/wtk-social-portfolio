@@ -11,21 +11,27 @@
   "ai_metadata_stripped": true,
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 5,
+  "slide_count": 8,
   "source_image_count": 6,
   "files": [
     "wtk_27_elti-gramedia-english-curriculum-books_slide_01.jpg",
     "wtk_27_elti-gramedia-english-curriculum-books_slide_02.jpg",
     "wtk_27_elti-gramedia-english-curriculum-books_slide_03.jpg",
     "wtk_27_elti-gramedia-english-curriculum-books_slide_04.jpg",
-    "wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg"
+    "wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg",
+    "wtk_27_elti-gramedia-english-curriculum-books_slide_06.jpg",
+    "wtk_27_elti-gramedia-english-curriculum-books_slide_07.jpg",
+    "wtk_27_elti-gramedia-english-curriculum-books_slide_08.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_01.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_02.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_03.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_04.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_05.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_06.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_07.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/27_elti-gramedia-english-curriculum-books/wtk_27_elti-gramedia-english-curriculum-books_slide_08.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/elti-gramedia-english-curriculum-books",
   "deliverables": [
@@ -48,5 +54,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-27T06:39:51.156879+00:00"
+  "generated_at": "2026-12-27T07:32:42.790326+00:00"
 }
