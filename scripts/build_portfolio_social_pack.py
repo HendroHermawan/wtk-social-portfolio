@@ -19,7 +19,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from PIL import Image, ImageEnhance
+from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter
 
 WORKSPACE = Path("/home/antigravity")
 WEBSITE_REPO = WORKSPACE / "HendroHermawan/Website-WTK"
@@ -583,19 +583,184 @@ def build_project_slides(slug: str, imgs: list[Path]) -> tuple[str, str, list[Im
         s8 = crop_4x5(imgs[4], 0.48)      # Adult: English for Active Communication (uncropped!)
         return "carousel", "1080x1350", [s_all[0], s_all[1], s3, s4, s5, s6, s7, s8]
 
-    # 28. STM & STG Cultural Heritage Desk Calendar 2027 -> 5 ULTRA-SHARP uncropped real studio photos ONLY (ZERO blurry 173px thumbnail upscales!)
+    # 28. STM & STG Cultural Heritage Desk Calendar 2027 -> COMPLETE 14-Slide Desk Calendar Mockup Collection
+    # (Cover + Jan Grid + ALL 12 Months: 5 original studio photos + 9 newly staged photorealistic desk mockups, ZERO kotak-kotak, ZERO AI metadata!)
     if slug == "stm-stg-cultural-heritage-desk-calendar-2027":
-        s1 = crop_4x5(imgs[0], 825 / 1600)
-        s2 = crop_4x5(imgs[1], 465 / 1600)
-        s3 = crop_4x5(imgs[1], 1150 / 1600)
-        s4 = crop_4x5(imgs[2], 455 / 1600)
-        s5 = crop_4x5(imgs[2], 1175 / 1600)
-        return "carousel", "1080x1350", [s1, s2, s3, s4, s5]
+        return "carousel", "1080x1350", _build_calendar2027_14_mockups(imgs)
 
     # Fallback for any future website project added later
     if len(imgs) == 1:
         return "feed_portrait", "1080x1350", [crop_4x5(imgs[0], 0.50)]
     return "carousel", "1080x1350", [crop_4x5(im, 0.50) for im in imgs[:10]]
+
+
+def _solve_homography_8(A: list[list[float]], b: list[float]) -> list[float]:
+    n = 8
+    M = [row[:] + [rhs] for row, rhs in zip(A, b)]
+    for col in range(n):
+        piv = max(range(col, n), key=lambda r: abs(M[r][col]))
+        M[col], M[piv] = M[piv], M[col]
+        div = M[col][col]
+        for j in range(col, n + 1):
+            M[col][j] /= div
+        for r in range(n):
+            if r != col:
+                f = M[r][col]
+                for j in range(col, n + 1):
+                    M[r][j] -= f * M[col][j]
+    return [M[i][n] for i in range(n)]
+
+
+def _persp_coeffs(dst_quad: list[tuple[float, float]], src_quad: list[tuple[float, float]]) -> list[float]:
+    A, b = [], []
+    for (x, y), (u, v) in zip(dst_quad, src_quad):
+        A.append([x, y, 1, 0, 0, 0, -u * x, -u * y])
+        b.append(u)
+        A.append([0, 0, 0, x, y, 1, -v * x, -v * y])
+        b.append(v)
+    return _solve_homography_8(A, b)
+
+
+def _build_calendar2027_14_mockups(imgs: list[Path]) -> list[Image.Image]:
+    """Generate all 14 pure-visual desk calendar mockups for STM & STG Calendar 2027:
+    5 original sunlit studio photos + 9 newly composited real-desk mockups (padded bicubic homography = ZERO hairline border!)."""
+    s_cover = crop_4x5(imgs[0], 825 / 1600)
+    s_pacoa = crop_4x5(imgs[1], 465 / 1600)
+    s_jan = crop_4x5(imgs[1], 1150 / 1600)
+    s_tambora = crop_4x5(imgs[2], 455 / 1600)
+    s_lakey = crop_4x5(imgs[2], 1175 / 1600)
+
+    stages = {
+        "A_travertine": {
+            "base": s_cover,
+            "wipe_quad": [(160, 224), (854, 266), (768, 1228), (85, 1134)],
+            "art_quad":  [(172, 246), (836, 286), (754, 1196), (102, 1106)],
+            "samples":   [(210, 260), (790, 295), (735, 1140), (145, 1060)],
+        },
+        "B_oak_window": {
+            "base": s_pacoa,
+            "wipe_quad": [(290, 250), (916, 234), (982, 1110), (346, 1178)],
+            "art_quad":  [(300, 262), (904, 246), (968, 1094), (356, 1158)],
+            "samples":   [(320, 256), (890, 244), (955, 1095), (370, 1155)],
+        },
+        "C_walnut_shadow": {
+            "base": s_tambora,
+            "wipe_quad": [(360, 252), (970, 238), (1034, 1110), (416, 1174)],
+            "art_quad":  [(370, 264), (958, 250), (1020, 1092), (426, 1154)],
+            "samples":   [(350, 320), (975, 320), (1008, 1092), (440, 1148)],
+        },
+        "D_walnut_plant": {
+            "base": s_lakey,
+            "wipe_quad": [(90, 236), (678, 254), (624, 1134), (30, 1072)],
+            "art_quad":  [(98, 248), (668, 266), (614, 1114), (40, 1056)],
+            "samples":   [(115, 244), (650, 260), (598, 1106), (60, 1050)],
+        },
+    }
+
+    def _sample(im: Image.Image, cx: int, cy: int) -> tuple[int, int, int]:
+        return im.crop((cx - 7, cy - 7, cx + 7, cy + 7)).resize((1, 1), Image.Resampling.BILINEAR).getpixel((0, 0))
+
+    def _paper_map(w: int, h: int, c_tl: tuple[int, int, int], c_tr: tuple[int, int, int], c_br: tuple[int, int, int], c_bl: tuple[int, int, int]) -> Image.Image:
+        tiny = Image.new("RGB", (2, 2))
+        tiny.putpixel((0, 0), c_tl)
+        tiny.putpixel((1, 0), c_tr)
+        tiny.putpixel((1, 1), c_br)
+        tiny.putpixel((0, 1), c_bl)
+        lmap = tiny.resize((w, h), Image.Resampling.BILINEAR)
+        shade = Image.new("RGB", (1, h), (255, 255, 255))
+        spx = shade.load()
+        band = max(16, int(h * 0.055))
+        for y in range(band):
+            v = int(round(234 + 21 * ((y / band) ** 0.7)))
+            spx[0, y] = (v, v, v)
+        return ImageChops.multiply(lmap, shade.resize((w, h), Image.Resampling.BILINEAR))
+
+    def _pad_edge(im: Image.Image, pad: int = 40) -> Image.Image:
+        """Replicate border pixels outward by `pad` so BICUBIC perspective warp NEVER samples black (0,0,0)!"""
+        w, h = im.size
+        out = Image.new("RGB", (w + 2 * pad, h + 2 * pad))
+        out.paste(im, (pad, pad))
+        top = im.crop((0, 0, w, 1)).resize((w, pad), Image.Resampling.NEAREST)
+        bot = im.crop((0, h - 1, w, h)).resize((w, pad), Image.Resampling.NEAREST)
+        out.paste(top, (pad, 0))
+        out.paste(bot, (pad, pad + h))
+        left = out.crop((pad, 0, pad + 1, h + 2 * pad)).resize((pad, h + 2 * pad), Image.Resampling.NEAREST)
+        right = out.crop((pad + w - 1, 0, pad + w, h + 2 * pad)).resize((pad, h + 2 * pad), Image.Resampling.NEAREST)
+        out.paste(left, (0, 0))
+        out.paste(right, (pad + w, 0))
+        return out
+
+    def _prep_card(sheet_rgb: Image.Image, box: tuple[int, int, int, int]) -> Image.Image:
+        x0, y0, x1, y1 = box
+        inner = sheet_rgb.crop((x0 + 3, y0 + 4, x1 - 3, y1 - 9))
+        up_inner = inner.resize((864, 1220), Image.Resampling.LANCZOS)
+        lut = [min(255, int(round(max(0, i - 3) * (255 / 243)))) for i in range(256)]
+        up_inner = up_inner.point(lut * 3)
+        up_inner = up_inner.filter(ImageFilter.UnsharpMask(radius=1.5, percent=135, threshold=4))
+        up_inner = ImageEnhance.Color(up_inner).enhance(1.06)
+        up_inner = ImageEnhance.Contrast(up_inner).enhance(1.04)
+        canvas = Image.new("RGB", (900, 1260), (255, 255, 255))
+        canvas.paste(up_inner, (18, 20))
+        return canvas
+
+    def _compose(stage_key: str, art_card: Image.Image) -> Image.Image:
+        st = stages[stage_key]
+        base = st["base"].convert("RGB")
+        W, H = base.size
+        c_tl, c_tr, c_br, c_bl = [_sample(base, x, y) for x, y in st["samples"]]
+        if stage_key == "A_travertine":
+            c_bl = (218, 215, 211)
+            c_br = (209, 206, 202)
+
+        pw, ph, pad = 900, 1260, 48
+        pmap = _paper_map(pw, ph, c_tl, c_tr, c_br, c_bl)
+        src_rect = [(pad, pad), (pw + pad, pad), (pw + pad, ph + pad), (pad, ph + pad)]
+
+        # 1) Wipe old printed page cleanly with edge-padded paper_map (ZERO black bicubic fringe!)
+        pmap_pad = _pad_edge(pmap, pad)
+        coeffs_wipe = _persp_coeffs(st["wipe_quad"], src_rect)
+        warped_paper = pmap_pad.transform((W, H), Image.Transform.PERSPECTIVE, coeffs_wipe, Image.Resampling.BICUBIC, fillcolor=c_tl)
+        wipe_mask = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(wipe_mask).polygon(st["wipe_quad"], fill=255)
+        wipe_mask = wipe_mask.filter(ImageFilter.GaussianBlur(radius=1.8))
+        out = Image.composite(warped_paper, base, wipe_mask)
+
+        # 2) Multiply-blend normalized artwork onto real ambient paper lighting + edge-padded warp (ZERO hairline border!)
+        lit_art_pad = _pad_edge(ImageChops.multiply(art_card, pmap), pad)
+        coeffs_art = _persp_coeffs(st["art_quad"], src_rect)
+        warped_art = lit_art_pad.transform((W, H), Image.Transform.PERSPECTIVE, coeffs_art, Image.Resampling.BICUBIC, fillcolor=c_tl)
+        art_mask = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(art_mask).polygon(st["art_quad"], fill=255)
+        art_mask = art_mask.filter(ImageFilter.GaussianBlur(radius=1.6))
+        return Image.composite(warped_art, out, art_mask)
+
+    sheet_rgb = _open_rgb(imgs[3])
+    m02 = _compose("D_walnut_plant",  _prep_card(sheet_rgb, (544, 178, 717, 424)))   # 02 Timbu Dahi
+    m03 = _compose("B_oak_window",    _prep_card(sheet_rgb, (754, 178, 927, 424)))   # 03 Rimpu
+    m04 = _compose("C_walnut_shadow", _prep_card(sheet_rgb, (964, 178, 1137, 424)))  # 04 Manca Baleba
+    m05 = _compose("A_travertine",    _prep_card(sheet_rgb, (1172, 178, 1345, 424))) # 05 Palumara
+    m06 = _compose("D_walnut_plant",  _prep_card(sheet_rgb, (1382, 178, 1555, 424))) # 06 Mpa'a Gantao
+    m07 = _compose("B_oak_window",    _prep_card(sheet_rgb, (336, 532, 509, 778)))   # 07 Muna Pa'a
+    m08 = _compose("C_walnut_shadow", _prep_card(sheet_rgb, (544, 532, 717, 778)))   # 08 Kareku Kandei
+    m10 = _compose("A_travertine",    _prep_card(sheet_rgb, (964, 532, 1137, 778)))  # 10 Sambal Doco
+    m12 = _compose("D_walnut_plant",  _prep_card(sheet_rgb, (1382, 532, 1555, 778))) # 12 Gasing
+
+    return [
+        s_cover,    # 01 Cover 2027 (real)
+        s_jan,      # 02 Januari 2027 Grid (real)
+        s_pacoa,    # 03 [01] Pacoa Jara (real)
+        m02,        # 04 [02] Timbu Dahi (new mockup)
+        m03,        # 05 [03] Rimpu (new mockup)
+        m04,        # 06 [04] Manca Baleba (new mockup)
+        m05,        # 07 [05] Palumara (new mockup)
+        m06,        # 08 [06] Mpa'a Gantao (new mockup)
+        m07,        # 09 [07] Muna Pa'a (new mockup)
+        m08,        # 10 [08] Kareku Kandei (new mockup)
+        s_tambora,  # 11 [09] Tambora (real)
+        m10,        # 12 [10] Sambal Doco (new mockup)
+        s_lakey,    # 13 [11] Pantai Lakey (real)
+        m12,        # 14 [12] Gasing (new mockup)
+    ]
 
 
 def _build_caption_txt(

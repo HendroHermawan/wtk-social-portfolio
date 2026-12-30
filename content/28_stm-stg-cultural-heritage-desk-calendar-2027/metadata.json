@@ -11,21 +11,39 @@
   "ai_metadata_stripped": true,
   "format": "carousel",
   "dimensions": "1080x1350",
-  "slide_count": 5,
+  "slide_count": 14,
   "source_image_count": 4,
   "files": [
     "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_01.jpg",
     "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_02.jpg",
     "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_03.jpg",
     "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_04.jpg",
-    "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg"
+    "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg",
+    "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_06.jpg",
+    "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_07.jpg",
+    "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_08.jpg",
+    "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_09.jpg",
+    "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_10.jpg",
+    "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_11.jpg",
+    "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_12.jpg",
+    "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_13.jpg",
+    "wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_14.jpg"
   ],
   "public_urls": [
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_01.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_02.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_03.jpg",
     "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_04.jpg",
-    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg"
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_05.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_06.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_07.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_08.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_09.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_10.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_11.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_12.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_13.jpg",
+    "https://raw.githubusercontent.com/HendroHermawan/wtk-social-portfolio/main/content/28_stm-stg-cultural-heritage-desk-calendar-2027/wtk_28_stm-stg-cultural-heritage-desk-calendar-2027_slide_14.jpg"
   ],
   "website_url": "https://website-wtk.vercel.app/work/stm-stg-cultural-heritage-desk-calendar-2027",
   "deliverables": [
@@ -47,5 +65,5 @@
   ],
   "status": "review",
   "auto_publish": false,
-  "generated_at": "2026-12-27T07:32:43.551390+00:00"
+  "generated_at": "2026-12-30T09:27:11.265436+00:00"
 }
