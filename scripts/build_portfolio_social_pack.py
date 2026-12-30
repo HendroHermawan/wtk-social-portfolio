@@ -622,144 +622,200 @@ def _persp_coeffs(dst_quad: list[tuple[float, float]], src_quad: list[tuple[floa
 
 
 def _build_calendar2027_14_mockups(imgs: list[Path]) -> list[Image.Image]:
-    """Generate all 14 pure-visual desk calendar mockups for STM & STG Calendar 2027:
-    5 original sunlit studio photos + 9 newly composited real-desk mockups (padded bicubic homography = ZERO hairline border!)."""
-    s_cover = crop_4x5(imgs[0], 825 / 1600)
-    s_pacoa = crop_4x5(imgs[1], 465 / 1600)
-    s_jan = crop_4x5(imgs[1], 1150 / 1600)
-    s_tambora = crop_4x5(imgs[2], 455 / 1600)
-    s_lakey = crop_4x5(imgs[2], 1175 / 1600)
-
+    """Generate ALL 14 hyper-realistic luxury advertising desk calendar mockups (Cover + Jan Grid + Months 01-12)
+    inside ONE unified Roman travertine & sunlit Venetian limestone studio set (4 cohesive camera angles,
+    100% original WTK artwork preserved via flat-field rectification + physical Multiply cotton-paper blend)."""
+    stage_dir = PORTFOLIO_REPO / "assets" / "calendar2027_stages"
     stages = {
-        "A_travertine": {
-            "base": s_cover,
-            "wipe_quad": [(160, 224), (854, 266), (768, 1228), (85, 1134)],
-            "art_quad":  [(172, 246), (836, 286), (754, 1196), (102, 1106)],
-            "samples":   [(210, 260), (790, 295), (735, 1140), (145, 1060)],
+        "S1_hero_left": {
+            "path": stage_dir / "stage_01.jpg",
+            "page_quad": [(292, 344), (770, 358), (712, 1052), (230, 994)],
         },
-        "B_oak_window": {
-            "base": s_pacoa,
-            "wipe_quad": [(290, 250), (916, 234), (982, 1110), (346, 1178)],
-            "art_quad":  [(300, 262), (904, 246), (968, 1094), (356, 1158)],
-            "samples":   [(320, 256), (890, 244), (955, 1095), (370, 1155)],
+        "S2_hero_right": {
+            "path": stage_dir / "stage_02.jpg",
+            "page_quad": [(310, 356), (784, 342), (852, 994), (372, 1052)],
         },
-        "C_walnut_shadow": {
-            "base": s_tambora,
-            "wipe_quad": [(360, 252), (970, 238), (1034, 1110), (416, 1174)],
-            "art_quad":  [(370, 264), (958, 250), (1020, 1092), (426, 1154)],
-            "samples":   [(350, 320), (975, 320), (1008, 1092), (440, 1148)],
+        "S3_stepped_plinth": {
+            "path": stage_dir / "stage_03.jpg",
+            "page_quad": [(312, 346), (752, 358), (694, 974), (258, 924)],
         },
-        "D_walnut_plant": {
-            "base": s_lakey,
-            "wipe_quad": [(90, 236), (678, 254), (624, 1134), (30, 1072)],
-            "art_quad":  [(98, 248), (668, 266), (614, 1114), (40, 1056)],
-            "samples":   [(115, 244), (650, 260), (598, 1106), (60, 1050)],
+        "S4_editorial_front": {
+            "path": stage_dir / "stage_04.jpg",
+            "page_quad": [(252, 284), (820, 298), (762, 1082), (192, 1020)],
         },
     }
+    loaded_stages = {k: _open_rgb(v["path"]) for k, v in stages.items()}
 
-    def _sample(im: Image.Image, cx: int, cy: int) -> tuple[int, int, int]:
-        return im.crop((cx - 7, cy - 7, cx + 7, cy + 7)).resize((1, 1), Image.Resampling.BILINEAR).getpixel((0, 0))
-
-    def _paper_map(w: int, h: int, c_tl: tuple[int, int, int], c_tr: tuple[int, int, int], c_br: tuple[int, int, int], c_bl: tuple[int, int, int]) -> Image.Image:
-        tiny = Image.new("RGB", (2, 2))
-        tiny.putpixel((0, 0), c_tl)
-        tiny.putpixel((1, 0), c_tr)
-        tiny.putpixel((1, 1), c_br)
-        tiny.putpixel((0, 1), c_bl)
-        lmap = tiny.resize((w, h), Image.Resampling.BILINEAR)
-        shade = Image.new("RGB", (1, h), (255, 255, 255))
-        spx = shade.load()
-        band = max(16, int(h * 0.055))
-        for y in range(band):
-            v = int(round(234 + 21 * ((y / band) ** 0.7)))
-            spx[0, y] = (v, v, v)
-        return ImageChops.multiply(lmap, shade.resize((w, h), Image.Resampling.BILINEAR))
-
-    def _pad_edge(im: Image.Image, pad: int = 40) -> Image.Image:
-        """Replicate border pixels outward by `pad` so BICUBIC perspective warp NEVER samples black (0,0,0)!"""
+    def _pad_white(im: Image.Image, pad: int = 48) -> Image.Image:
         w, h = im.size
-        out = Image.new("RGB", (w + 2 * pad, h + 2 * pad))
+        out = Image.new("RGB", (w + 2 * pad, h + 2 * pad), (255, 255, 255))
         out.paste(im, (pad, pad))
-        top = im.crop((0, 0, w, 1)).resize((w, pad), Image.Resampling.NEAREST)
-        bot = im.crop((0, h - 1, w, h)).resize((w, pad), Image.Resampling.NEAREST)
-        out.paste(top, (pad, 0))
-        out.paste(bot, (pad, pad + h))
-        left = out.crop((pad, 0, pad + 1, h + 2 * pad)).resize((pad, h + 2 * pad), Image.Resampling.NEAREST)
-        right = out.crop((pad + w - 1, 0, pad + w, h + 2 * pad)).resize((pad, h + 2 * pad), Image.Resampling.NEAREST)
-        out.paste(left, (0, 0))
-        out.paste(right, (pad + w, 0))
         return out
 
-    def _prep_card(sheet_rgb: Image.Image, box: tuple[int, int, int, int]) -> Image.Image:
+    def _deilluminate_page(im: Image.Image, corner_pts: list[tuple[int, int]]) -> Image.Image:
+        """Remove the original photo's uneven studio lighting by dividing by its smooth bilinear paper field,
+        leaving crisp pure-white (255,255,255) background artwork ready for Multiply compositing."""
+        w, h = im.size
+        samples = []
+        for cx, cy in corner_pts:
+            patch = im.crop((max(0, cx - 10), max(0, cy - 10), min(w, cx + 10), min(h, cy + 10)))
+            # Use 90th-percentile bright pixels inside patch to avoid any stray ink lines
+            px = sorted(patch.getdata(), key=lambda p: p[0] + p[1] + p[2])
+            top = px[int(len(px) * 0.75):]
+            r = max(160, sum(p[0] for p in top) // len(top))
+            g = max(160, sum(p[1] for p in top) // len(top))
+            b = max(160, sum(p[2] for p in top) // len(top))
+            samples.append((r, g, b))
+        tiny = Image.new("RGB", (2, 2))
+        tiny.putpixel((0, 0), samples[0])
+        tiny.putpixel((1, 0), samples[1])
+        tiny.putpixel((1, 1), samples[2])
+        tiny.putpixel((0, 1), samples[3])
+        field = tiny.resize((w, h), Image.Resampling.BILINEAR)
+        src_bytes = im.tobytes()
+        fld_bytes = field.tobytes()
+        out_bytes = bytearray(len(src_bytes))
+        for i in range(0, len(src_bytes)):
+            fv = fld_bytes[i]
+            val = (src_bytes[i] * 262) // (fv if fv > 120 else 120)
+            if val > 243:
+                val = 255
+            elif val < 0:
+                val = 0
+            out_bytes[i] = val
+        return Image.frombytes("RGB", (w, h), bytes(out_bytes))
+
+    def _rectify_master(
+        src_im: Image.Image,
+        src_quad: list[tuple[float, float]],
+        corner_pts: list[tuple[int, int]],
+        trim_edge: int = 8,
+        full_bleed_bottom: bool = False,
+    ) -> Image.Image:
+        W, H = 900, 1260
+        dst_rect = [(0, 0), (W, 0), (W, H), (0, H)]
+        coeffs = _persp_coeffs(dst_rect, src_quad)
+        flat = src_im.transform((W, H), Image.Transform.PERSPECTIVE, coeffs, Image.Resampling.BICUBIC)
+        flat = _deilluminate_page(flat, corner_pts)
+        # Clean tiny outer edge slivers from old photo frame
+        if trim_edge > 0:
+            bot_trim = 0 if full_bleed_bottom else trim_edge
+            inner = flat.crop((trim_edge, trim_edge, W - trim_edge, H - bot_trim))
+            canvas = Image.new("RGB", (W, H), (255, 255, 255))
+            canvas.paste(inner, (trim_edge, trim_edge))
+            flat = canvas
+        flat = flat.filter(ImageFilter.UnsharpMask(radius=1.2, percent=120, threshold=4))
+        flat = ImageEnhance.Color(flat).enhance(1.06)
+        flat = ImageEnhance.Contrast(flat).enhance(1.03)
+        return flat
+
+    def _prep_sheet_card(sheet_rgb: Image.Image, box: tuple[int, int, int, int]) -> Image.Image:
         x0, y0, x1, y1 = box
         inner = sheet_rgb.crop((x0 + 3, y0 + 4, x1 - 3, y1 - 9))
-        up_inner = inner.resize((864, 1220), Image.Resampling.LANCZOS)
-        lut = [min(255, int(round(max(0, i - 3) * (255 / 243)))) for i in range(256)]
+        up_inner = inner.resize((852, 1180), Image.Resampling.LANCZOS)
+        # Pure white background normalization so Multiply blend is 100% seamless
+        lut = [255 if i >= 242 else max(0, int(round((i - 4) * (255 / 238)))) for i in range(256)]
         up_inner = up_inner.point(lut * 3)
-        up_inner = up_inner.filter(ImageFilter.UnsharpMask(radius=1.5, percent=135, threshold=4))
-        up_inner = ImageEnhance.Color(up_inner).enhance(1.06)
-        up_inner = ImageEnhance.Contrast(up_inner).enhance(1.04)
+        up_inner = up_inner.filter(ImageFilter.UnsharpMask(radius=1.45, percent=140, threshold=4))
+        up_inner = ImageEnhance.Color(up_inner).enhance(1.08)
+        up_inner = ImageEnhance.Contrast(up_inner).enhance(1.05)
         canvas = Image.new("RGB", (900, 1260), (255, 255, 255))
-        canvas.paste(up_inner, (18, 20))
+        canvas.paste(up_inner, (24, 24))
         return canvas
 
-    def _compose(stage_key: str, art_card: Image.Image) -> Image.Image:
-        st = stages[stage_key]
-        base = st["base"].convert("RGB")
+    def _compose_on_stage(stage_key: str, art_900x1260: Image.Image) -> Image.Image:
+        base = loaded_stages[stage_key]
         W, H = base.size
-        c_tl, c_tr, c_br, c_bl = [_sample(base, x, y) for x, y in st["samples"]]
-        if stage_key == "A_travertine":
-            c_bl = (218, 215, 211)
-            c_br = (209, 206, 202)
+        quad = stages[stage_key]["page_quad"]
+
+        # Lift deepest ink floor subtly (0 -> 14) for authentic uncoated 300gsm matte cotton paper print realism
+        ink_lut = [int(round(14 + i * (241 / 255))) for i in range(256)]
+        printed_art = art_900x1260.point(ink_lut * 3)
 
         pw, ph, pad = 900, 1260, 48
-        pmap = _paper_map(pw, ph, c_tl, c_tr, c_br, c_bl)
+        padded = _pad_white(printed_art, pad)
         src_rect = [(pad, pad), (pw + pad, pad), (pw + pad, ph + pad), (pad, ph + pad)]
+        coeffs = _persp_coeffs(quad, src_rect)
+        warped = padded.transform(
+            (W, H),
+            Image.Transform.PERSPECTIVE,
+            coeffs,
+            Image.Resampling.BICUBIC,
+            fillcolor=(255, 255, 255),
+        )
+        # Mask strictly to page_quad so ink never bleeds past the physical paper edge
+        mask = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(mask).polygon(quad, fill=255)
+        mask = mask.filter(ImageFilter.GaussianBlur(radius=1.0))
+        warped_clean = Image.composite(warped, Image.new("RGB", (W, H), (255, 255, 255)), mask)
 
-        # 1) Wipe old printed page cleanly with edge-padded paper_map (ZERO black bicubic fringe!)
-        pmap_pad = _pad_edge(pmap, pad)
-        coeffs_wipe = _persp_coeffs(st["wipe_quad"], src_rect)
-        warped_paper = pmap_pad.transform((W, H), Image.Transform.PERSPECTIVE, coeffs_wipe, Image.Resampling.BICUBIC, fillcolor=c_tl)
-        wipe_mask = Image.new("L", (W, H), 0)
-        ImageDraw.Draw(wipe_mask).polygon(st["wipe_quad"], fill=255)
-        wipe_mask = wipe_mask.filter(ImageFilter.GaussianBlur(radius=1.8))
-        out = Image.composite(warped_paper, base, wipe_mask)
+        # True optical Multiply blend onto real sunlit blank cotton-paper studio photography!
+        return ImageChops.multiply(base, warped_clean)
 
-        # 2) Multiply-blend normalized artwork onto real ambient paper lighting + edge-padded warp (ZERO hairline border!)
-        lit_art_pad = _pad_edge(ImageChops.multiply(art_card, pmap), pad)
-        coeffs_art = _persp_coeffs(st["art_quad"], src_rect)
-        warped_art = lit_art_pad.transform((W, H), Image.Transform.PERSPECTIVE, coeffs_art, Image.Resampling.BICUBIC, fillcolor=c_tl)
-        art_mask = Image.new("L", (W, H), 0)
-        ImageDraw.Draw(art_mask).polygon(st["art_quad"], fill=255)
-        art_mask = art_mask.filter(ImageFilter.GaussianBlur(radius=1.6))
-        return Image.composite(warped_art, out, art_mask)
-
+    im_cov = _open_rgb(imgs[0])
+    im_pj = _open_rgb(imgs[1])
+    im_tl = _open_rgb(imgs[2])
     sheet_rgb = _open_rgb(imgs[3])
-    m02 = _compose("D_walnut_plant",  _prep_card(sheet_rgb, (544, 178, 717, 424)))   # 02 Timbu Dahi
-    m03 = _compose("B_oak_window",    _prep_card(sheet_rgb, (754, 178, 927, 424)))   # 03 Rimpu
-    m04 = _compose("C_walnut_shadow", _prep_card(sheet_rgb, (964, 178, 1137, 424)))  # 04 Manca Baleba
-    m05 = _compose("A_travertine",    _prep_card(sheet_rgb, (1172, 178, 1345, 424))) # 05 Palumara
-    m06 = _compose("D_walnut_plant",  _prep_card(sheet_rgb, (1382, 178, 1555, 424))) # 06 Mpa'a Gantao
-    m07 = _compose("B_oak_window",    _prep_card(sheet_rgb, (336, 532, 509, 778)))   # 07 Muna Pa'a
-    m08 = _compose("C_walnut_shadow", _prep_card(sheet_rgb, (544, 532, 717, 778)))   # 08 Kareku Kandei
-    m10 = _compose("A_travertine",    _prep_card(sheet_rgb, (964, 532, 1137, 778)))  # 10 Sambal Doco
-    m12 = _compose("D_walnut_plant",  _prep_card(sheet_rgb, (1382, 532, 1555, 778))) # 12 Gasing
+
+    # 5 high-res flat-field rectified masters from original studio photos
+    art_cover = _rectify_master(
+        im_cov,
+        [(584, 156), (1040, 186), (982, 814), (524, 752)],
+        [(90, 90), (810, 90), (820, 820), (80, 820)],
+        trim_edge=6,
+        full_bleed_bottom=True,
+    )
+    art_jan = _rectify_master(
+        im_pj,
+        [(888, 178), (1312, 188), (1264, 788), (844, 740)],
+        [(80, 80), (820, 80), (820, 1180), (80, 1180)],
+        trim_edge=18,
+    )
+    art_01 = _rectify_master(
+        im_pj,
+        [(288, 182), (720, 172), (762, 750), (330, 794)],
+        [(26, 40), (874, 40), (860, 1220), (40, 1220)],
+        trim_edge=12,
+    )
+    art_09 = _rectify_master(
+        im_tl,
+        [(322, 186), (746, 176), (792, 752), (364, 796)],
+        [(26, 40), (874, 40), (860, 1220), (40, 1220)],
+        trim_edge=12,
+    )
+    art_11 = _rectify_master(
+        im_tl,
+        [(866, 180), (1276, 192), (1238, 754), (832, 712)],
+        [(26, 40), (874, 40), (860, 1220), (40, 1220)],
+        trim_edge=18,
+    )
+
+    # 9 monthly artwork masters from 12-month system sheet
+    art_02 = _prep_sheet_card(sheet_rgb, (544, 178, 717, 424))   # 02 Timbu dan Dahi
+    art_03 = _prep_sheet_card(sheet_rgb, (754, 178, 927, 424))   # 03 Rimpu
+    art_04 = _prep_sheet_card(sheet_rgb, (964, 178, 1137, 424))  # 04 Manca Baleba
+    art_05 = _prep_sheet_card(sheet_rgb, (1172, 178, 1345, 424)) # 05 Palumara
+    art_06 = _prep_sheet_card(sheet_rgb, (1382, 178, 1555, 424)) # 06 Mpa'a Gantao
+    art_07 = _prep_sheet_card(sheet_rgb, (336, 532, 509, 778))   # 07 Muna Pa'a
+    art_08 = _prep_sheet_card(sheet_rgb, (544, 532, 717, 778))   # 08 Kareku Kandei
+    art_10 = _prep_sheet_card(sheet_rgb, (964, 532, 1137, 778))  # 10 Sambal Doco
+    art_12 = _prep_sheet_card(sheet_rgb, (1382, 532, 1555, 778)) # 12 Gasing
 
     return [
-        s_cover,    # 01 Cover 2027 (real)
-        s_jan,      # 02 Januari 2027 Grid (real)
-        s_pacoa,    # 03 [01] Pacoa Jara (real)
-        m02,        # 04 [02] Timbu Dahi (new mockup)
-        m03,        # 05 [03] Rimpu (new mockup)
-        m04,        # 06 [04] Manca Baleba (new mockup)
-        m05,        # 07 [05] Palumara (new mockup)
-        m06,        # 08 [06] Mpa'a Gantao (new mockup)
-        m07,        # 09 [07] Muna Pa'a (new mockup)
-        m08,        # 10 [08] Kareku Kandei (new mockup)
-        s_tambora,  # 11 [09] Tambora (real)
-        m10,        # 12 [10] Sambal Doco (new mockup)
-        s_lakey,    # 13 [11] Pantai Lakey (real)
-        m12,        # 14 [12] Gasing (new mockup)
+        _compose_on_stage("S1_hero_left",       art_cover),  # 01 Cover 2027
+        _compose_on_stage("S2_hero_right",      art_jan),    # 02 Januari 2027 Grid
+        _compose_on_stage("S4_editorial_front", art_01),     # 03 [01] Pacoa Jara
+        _compose_on_stage("S3_stepped_plinth",  art_02),     # 04 [02] Timbu dan Dahi
+        _compose_on_stage("S2_hero_right",      art_03),     # 05 [03] Rimpu
+        _compose_on_stage("S1_hero_left",       art_04),     # 06 [04] Manca Baleba
+        _compose_on_stage("S4_editorial_front", art_05),     # 07 [05] Palumara
+        _compose_on_stage("S3_stepped_plinth",  art_06),     # 08 [06] Mpa'a Gantao
+        _compose_on_stage("S2_hero_right",      art_07),     # 09 [07] Muna Pa'a
+        _compose_on_stage("S1_hero_left",       art_08),     # 10 [08] Kareku Kandei
+        _compose_on_stage("S4_editorial_front", art_09),     # 11 [09] Gunung Tambora
+        _compose_on_stage("S3_stepped_plinth",  art_10),     # 12 [10] Sambal Doco
+        _compose_on_stage("S2_hero_right",      art_11),     # 13 [11] Pantai Lakey
+        _compose_on_stage("S1_hero_left",       art_12),     # 14 [12] Gasing
     ]
 
 
