@@ -645,7 +645,7 @@ def _build_calendar2027_14_mockups(imgs: list[Path]) -> list[Image.Image]:
         },
         "S3_stepped_plinth": {
             "path": stage_dir / "stage_03.jpg",
-            "sheet_quad": [(302, 286), (784, 306), (722, 976), (248, 914)],
+            "sheet_quad": [(304, 250), (784, 272), (722, 958), (244, 898)],
         },
         "S4_brass_bar": {
             "path": stage_dir / "stage_04.jpg",
